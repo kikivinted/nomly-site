@@ -22,8 +22,8 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .hdr .nav-i.on,.hdr .nav-i[aria-current]{background:#F6DA94!important;color:#2E1A14!important}
 
 /* Guirlande de sapin sous l'en-tête */
-.noel-guirlande{position:absolute;left:0;right:0;bottom:-38px;height:56px;pointer-events:none;overflow:hidden;z-index:2}
-.noel-guirlande svg{display:block;width:100%;height:56px}
+.noel-guirlande{position:absolute;left:0;right:0;bottom:-54px;height:72px;pointer-events:none;overflow:hidden;z-index:2}
+.noel-guirlande svg{display:block;width:100%;height:72px}
 .noel-ampoule{animation:noelBrille 2.4s ease-in-out infinite}
 @keyframes noelBrille{0%,100%{opacity:1}50%{opacity:.35}}
 
@@ -59,13 +59,9 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 /* Houx à côté des titres */
 #apropos h2.d::after,#services h2.d::after,#realisations h2.d::after,#faq h2.d::after{content:"";display:inline-block;width:.62em;height:.62em;margin-left:.22em;vertical-align:.05em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 22C14 14 6 16 3 12c5 1 8-3 12 0 1-4 5-5 7-2-3 2-3 7-2 12Z' fill='%232E6B3F'/%3E%3Cpath d='M20 22c6-8 14-6 17-10-5 1-8-3-12 0-1-4-5-5-7-2 3 2 3 7 2 12Z' fill='%231F5233'/%3E%3Ccircle cx='16' cy='26' r='4.5' fill='%23C0392B'/%3E%3Ccircle cx='24' cy='26' r='4.5' fill='%23A62B23'/%3E%3Ccircle cx='20' cy='31' r='4.5' fill='%23C0392B'/%3E%3C/svg%3E") center/contain no-repeat}
 
-/* Neige sur les cartes */
-.plan-i,.card-i{position:relative}
-.plan-i::before,.card-i::before{content:"";position:absolute;top:-10px;height:22px;border-radius:999px;background:#FFFFFF;pointer-events:none;z-index:2;
-  -webkit-mask:radial-gradient(13px 11px at 13px 11px,#000 98%,transparent) 0 0/32px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 11px no-repeat;
-          mask:radial-gradient(13px 11px at 13px 11px,#000 98%,transparent) 0 0/32px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 11px no-repeat;filter:drop-shadow(0 2px 0 rgba(46,26,20,.18))}
-.plan-i::before{left:31%;right:31%}
-.card-i::before{left:22px;right:22px}
+/* Neige sur les cartes : dessinée par noel.js selon la forme de chaque bloc */
+.plan-i,.card-i,.arch-i{position:relative}
+.noel-cap{position:absolute;pointer-events:none;z-index:3;overflow:visible;filter:drop-shadow(0 2px 0 rgba(46,26,20,.16))}
 
 /* Réalisations : bandeau démo en rouge */
 .banner-i{background:var(--noel-rouge-fonce)!important}
@@ -75,9 +71,6 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 
 /* Pied de page */
 footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
-footer>div::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:#FFFFFF;pointer-events:none;
-  -webkit-mask:radial-gradient(16px 14px at 16px 0,#000 98%,transparent) 0 12px/40px 26px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat;
-          mask:radial-gradient(16px 14px at 16px 0,#000 98%,transparent) 0 12px/40px 26px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat}
 .noel-pied{display:flex;align-items:center;gap:16px;font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(24px,3.4vw,40px);color:#F6DA94;margin-top:10px}
 
 /* Neige */

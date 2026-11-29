@@ -2,6 +2,7 @@
 (function(){
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var INK="#2E1A14";
+  function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
   var HAT='<svg class="noel-bonnet" viewBox="0 0 40 36" aria-hidden="true"><path d="M5 27C9 14 17 4 29 5c-3 5-2 11 3 17Z" fill="#C0392B"/><rect x="2" y="24" width="32" height="9" rx="4.5" fill="#FFF6E6"/><circle cx="31" cy="6" r="5" fill="#FFF6E6"/></svg>';
   function bonhomme(cls,w,style){var h=Math.round(w*170/120);return '<svg class="noel-bonhomme '+cls+'" width="'+w+'" height="'+h+'" viewBox="0 0 120 170" aria-hidden="true" style="'+(style||'')+'">'+
     '<ellipse cx="60" cy="163" rx="44" ry="6" fill="rgba(0,0,0,.15)"/>'+
@@ -34,11 +35,11 @@
   if(hdr){
     var logo=hdr.querySelector("svg"); if(logo){var w=document.createElement("span");w.className="noel-logo";logo.parentNode.insertBefore(w,logo);w.appendChild(logo);w.insertAdjacentHTML("beforeend",HAT);}
     if(getComputedStyle(hdr).position==="static") hdr.style.position="relative";
-    var n=Math.max(10,Math.ceil(window.innerWidth/120)+1),bc=["#C0392B","#E2B33C","#DCEBF0","#F6DA94"],lc=["#F6DA94","#C0392B","#DCEBF0","#8FD3B6"],s='<svg viewBox="0 0 '+(n*120)+' 56" preserveAspectRatio="xMinYMin slice" aria-hidden="true">';
-    for(var i=0;i<n;i++){var x=i*120,d="M"+x+" 6Q"+(x+60)+" 40 "+(x+120)+" 6";
+    var n=Math.max(10,Math.ceil(window.innerWidth/120)+1),bc=["#C0392B","#E2B33C","#DCEBF0","#F6DA94"],lc=["#F6DA94","#C0392B","#DCEBF0","#8FD3B6"],s='<svg viewBox="0 0 '+(n*120)+' 72" preserveAspectRatio="xMinYMin slice" aria-hidden="true">';
+    var GR=rng(42);for(var i=0;i<n;i++){var x=i*120,dep=32+GR()*14,yb=6+dep/2,br=6+GR()*4,d="M"+x+" 6Q"+(x+60)+" "+(6+dep).toFixed(1)+" "+(x+120)+" 6";
       s+='<path d="'+d+'" stroke="#2E6B3F" stroke-width="14" stroke-linecap="round" fill="none"/><path d="'+d+'" stroke="#1F5233" stroke-width="14" stroke-dasharray="1.5 5" fill="none"/>';
-      s+='<path d="M'+(x+60)+' 23v8" stroke="#E8E1CF" stroke-width="1.5"/><rect x="'+(x+56)+'" y="29" width="8" height="5" rx="1" fill="#E2B33C"/><circle cx="'+(x+60)+'" cy="40" r="8" fill="'+bc[i%4]+'"/><circle cx="'+(x+57)+'" cy="37" r="2.2" fill="#fff" opacity=".6"/>';
-      [[30,18.75],[90,18.75]].forEach(function(pt,k){s+='<g class="noel-ampoule" style="animation-delay:'+(-((i+k)%4)*0.6)+'s"><ellipse cx="'+(x+pt[0])+'" cy="'+(pt[1]+5)+'" rx="4" ry="6" fill="'+lc[(i+k)%4]+'"/></g>';});
+      var hang=4+GR()*7;s+='<path d="M'+(x+60)+' '+yb.toFixed(1)+'v'+hang.toFixed(1)+'" stroke="#E8E1CF" stroke-width="1.5"/><rect x="'+(x+56)+'" y="'+(yb+hang-1).toFixed(1)+'" width="8" height="5" rx="1" fill="#E2B33C"/><circle cx="'+(x+60)+'" cy="'+(yb+hang+4+br).toFixed(1)+'" r="'+br.toFixed(1)+'" fill="'+bc[Math.floor(GR()*4)]+'"/><circle cx="'+(x+57)+'" cy="'+(yb+hang+1+br).toFixed(1)+'" r="2.2" fill="#fff" opacity=".6"/>';
+      [[30,6+dep*.375],[90,6+dep*.375]].forEach(function(pt,k){s+='<g class="noel-ampoule" style="animation-delay:'+(-((i+k)%4)*0.6)+'s"><ellipse cx="'+(x+pt[0])+'" cy="'+(pt[1]+5)+'" rx="4" ry="6" fill="'+lc[(i+k)%4]+'"/></g>';});
       s+='<path d="M'+x+' 6l-10-7v14ZM'+x+' 6l10-7v14Z" fill="#C0392B"/><circle cx="'+x+'" cy="6" r="3" fill="#8E1B1B"/>';}
     s+='</svg>'; var g=document.createElement("div"); g.className="noel-guirlande"; g.innerHTML=s; hdr.appendChild(g);
   }
@@ -70,6 +71,44 @@
   // 5. Pied de page
   var foot=document.querySelector("footer > div");
   if(foot){var fp=document.createElement("div");fp.className="noel-pied";fp.innerHTML=bonhomme("pied",62,"position:static")+'Joyeuses fêtes de la part de Nomly !';foot.insertBefore(fp,foot.firstChild);}
+
+
+  // 5b. Neige posée sur les blocs : suit la forme (arche, coins arrondis), jamais deux fois la même
+  function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  function radius(shape){var cs=getComputedStyle(shape),w=shape.offsetWidth,h=shape.offsetHeight;
+    function px(v,ref){return /%$/.test(v)?parseFloat(v)/100*ref:parseFloat(v)||0;}
+    var L=cs.borderTopLeftRadius.split(" "),R=cs.borderTopRightRadius.split(" "),Lb=cs.borderBottomLeftRadius.split(" ");
+    var rxL=px(L[0],w),ryL=px(L[1]||L[0],h),rxR=px(R[0],w),ryB=px(Lb[1]||Lb[0],h);
+    var f=Math.min(1,w/((rxL+rxR)||1),h/((ryL+ryB)||1)); return {rx:rxL*f,ry:ryL*f};}
+  function cap(w,rx,ry,R){
+    var base=6+R()*7,steps=Math.max(48,Math.round(w/3)),maxT=base+16;
+    var waves=[0,1,2].map(function(){return {a:1+R()*3.2,f:(1+R()*5)*Math.PI*2/w,p:R()*6.28};});
+    var lumps=[];for(var q=0,nq=2+Math.floor(R()*4);q<nq;q++)lumps.push({c:R()*w,s:8+R()*w*.12,a:2+R()*6});
+    function surf(x){var u;if(rx>0&&x<rx){u=(rx-x)/rx;return ry-ry*Math.sqrt(Math.max(0,1-u*u));}if(rx>0&&x>w-rx){u=(x-(w-rx))/rx;return ry-ry*Math.sqrt(Math.max(0,1-u*u));}return 0;}
+    var top=[],low=[],flat=[];
+    for(var i=0;i<=steps;i++){var x=w*i/steps,y=surf(x),sl=(surf(x+1)-surf(x-1))/2,f=Math.pow(Math.max(0,1-Math.abs(sl)/1.05),1.5),t=base;
+      waves.forEach(function(v){t+=v.a*Math.sin(v.f*x+v.p);});lumps.forEach(function(l){t+=l.a*Math.exp(-((x-l.c)*(x-l.c))/(2*l.s*l.s));});
+      t=Math.max(0,t*f); top.push([x,maxT+y-t]); low.push([x,maxT+y+(t>.4?1.5:0)]); if(f>.97&&t>4)flat.push([x,maxT+y]);}
+    var d="M"+top.map(function(p){return p[0].toFixed(1)+" "+p[1].toFixed(1);}).join("L")+"L"+low.reverse().map(function(p){return p[0].toFixed(1)+" "+p[1].toFixed(1);}).join("L")+"Z";
+    var drips="";for(var k=0,nd=Math.floor(R()*3);k<nd&&flat.length;k++){var p=flat[Math.floor(R()*flat.length)],dw=3+R()*4,dh=4+R()*7;
+      drips+='<path d="M'+(p[0]-dw).toFixed(1)+' '+(p[1]-1)+'Q'+(p[0]-dw).toFixed(1)+' '+(p[1]+dh).toFixed(1)+' '+p[0].toFixed(1)+' '+(p[1]+dh).toFixed(1)+'Q'+(p[0]+dw).toFixed(1)+' '+(p[1]+dh).toFixed(1)+' '+(p[0]+dw).toFixed(1)+' '+(p[1]-1)+'Z" fill="#fff"/>';}
+    var shine='<path d="'+d+'" fill="none" stroke="#DCEBF0" stroke-width="1.2" opacity=".7" transform="translate(0 2.5)" clip-path="none"/>';
+    return {svg:'<path d="'+d+'" fill="#fff" stroke="rgba(46,26,20,.28)" stroke-width="1.3" stroke-linejoin="round"/>'+drips.replace(/fill="#fff"/g,'fill="#fff" stroke="rgba(46,26,20,.28)" stroke-width="1.2"'),h:maxT+ry+16,off:maxT};}
+  function capsPlace(){
+    Array.prototype.forEach.call(document.querySelectorAll(".noel-cap"),function(e){e.remove();});
+    var list=[];
+    Array.prototype.forEach.call(document.querySelectorAll(".plan-i,.card-i,.arch-i"),function(e){list.push([e,e]);});
+    Array.prototype.forEach.call(document.querySelectorAll(".demo-i > div"),function(e){list.push([e,e.parentNode]);});
+    var ft=document.querySelector("footer > div"); if(ft) list.push([ft,ft.parentNode]);
+    list.forEach(function(pair,i){var shape=pair[0],host=pair[1],w=shape.offsetWidth; if(!w) return;
+      if(getComputedStyle(host).position==="static") host.style.position="relative";
+      var r=radius(shape),c=cap(w,r.rx,r.ry,rng(1000+i*7919)),sr=shape.getBoundingClientRect(),hr=host.getBoundingClientRect();
+      var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("class","noel-cap");s.setAttribute("aria-hidden","true");
+      s.setAttribute("width",w);s.setAttribute("height",c.h);s.setAttribute("viewBox","0 0 "+w+" "+c.h);
+      s.style.left=(sr.left-hr.left)+"px";s.style.top=(sr.top-hr.top-c.off)+"px";s.innerHTML=c.svg;host.appendChild(s);});
+  }
+  capsPlace(); var capT; window.addEventListener("resize",function(){clearTimeout(capT);capT=setTimeout(capsPlace,200);});
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(capsPlace);
 
   // 6. Neige (flocons ronds + étoiles)
   if(reduce) return;
