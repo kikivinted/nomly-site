@@ -29,7 +29,9 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 
 /* Bonnet sur le logo */
 .noel-logo{position:relative;display:inline-flex}
-.noel-bonnet{position:absolute;left:-9px;top:-17px;width:38px;height:34px;transform:rotate(-18deg);pointer-events:none}
+.noel-logo{position:relative;display:inline-block;line-height:0}
+.noel-bonnet{position:absolute;left:8%;top:-40%;width:92%;height:auto;transform:rotate(-12deg);transform-origin:45% 75%;pointer-events:none;filter:drop-shadow(0 2px 1px rgba(0,0,0,.18))}
+.hdr .noel-logo>svg:not(.noel-bonnet) path{fill:#F6DA94}.hdr .noel-logo>svg:not(.noel-bonnet) circle{fill:#C0392B}
 
 /* Intro rouge */
 .noel-intro{background:var(--noel-rouge-fonce)!important}
@@ -107,3 +109,32 @@ footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
 .noel-intro{flex-direction:column}
 @media (max-width:900px){.noel-bonhomme.hero{display:none}}
 .noel-intro .arch{fill:#F6DA94}.noel-intro .dot{fill:#C0392B}
+
+/* Intro de Noël */
+.noel-intro{overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#B2312A 0%,#8E1B1B 55%,#5E1210 100%)!important}
+.noel-intro .intro-in,.noel-intro .noel-intro-txt{position:relative;z-index:2}
+.noel-intro-deco{position:absolute;inset:0;z-index:1;pointer-events:none}
+.noel-intro-fil{position:absolute;left:0;top:0;width:100%;height:140px}
+.noel-ib{opacity:.18;animation:noelAllume .35s ease forwards}
+@keyframes noelAllume{0%{opacity:.18}60%{opacity:1}80%{opacity:.75}100%{opacity:1}}
+.noel-bokeh{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,214,130,.55) 0%,rgba(255,214,130,.18) 45%,rgba(255,214,130,0) 70%);transform:translate(-50%,-50%) scale(.6);animation:noelBokeh 1.4s ease forwards}
+@keyframes noelBokeh{to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.noel-iflocon{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.75;animation:noelIFlocon linear infinite}
+@keyframes noelIFlocon{to{transform:translate(30px,110vh)}}
+.noel-intro .noel-bonnet{animation:noelChapeau .7s cubic-bezier(.3,1.5,.5,1) .85s both}
+@keyframes noelChapeau{0%{opacity:0;transform:translateY(-140%) rotate(-40deg)}60%{opacity:1}100%{opacity:1;transform:translateY(0) rotate(-12deg)}}
+/* Nouvelles décos (moodboard) */
+.noel-vapeur{opacity:0;animation:noelVapeur 3.3s ease-in-out infinite}
+@keyframes noelVapeur{0%{transform:translateY(6px);opacity:0}35%{opacity:.75}100%{transform:translateY(-12px);opacity:0}}
+.noel-vif .noel-vapeur{animation-duration:1.6s}
+.noel-flamme{transform-box:fill-box;transform-origin:50% 100%;animation:noelFlamme 1.3s ease-in-out infinite alternate}
+@keyframes noelFlamme{0%{transform:scale(1,1) skewX(0)}40%{transform:scale(.92,1.1) skewX(4deg)}100%{transform:scale(1.04,.94) skewX(-3deg)}}
+.noel-vif .noel-flamme{animation-duration:.45s}
+.noel-halo{opacity:.6;animation:noelHalo 2.2s ease-in-out infinite alternate}
+@keyframes noelHalo{to{opacity:1}}
+.noel-chaussette{animation:noelBalance 4.5s ease-in-out infinite alternate}
+@keyframes noelBalance{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.noel-fenetre{animation:noelFenetre 2.8s ease-in-out infinite alternate}
+@keyframes noelFenetre{from{fill:#F2C14E}to{fill:#FFE79A}}
+.noel-vif .noel-fenetre{fill:#FFF3C4;animation:none;filter:drop-shadow(0 0 3px #FFD36B)}
+@media (prefers-reduced-motion:reduce){.noel-vapeur,.noel-flamme,.noel-halo,.noel-chaussette,.noel-fenetre,.noel-iflocon,.noel-intro .noel-bonnet,.noel-ib,.noel-bokeh{animation:none}.noel-vapeur{opacity:.5}.noel-ib,.noel-bokeh{opacity:1}}
