@@ -1,0 +1,47 @@
+/* ===== Nomly — thème de Noël (retirer ce fichier + noel.js pour revenir au site de base) ===== */
+:root{--noel-rouge:#B8352B;--noel-or:#E2B33C;--noel-sapin:#1F4D3F}
+
+/* Bandeau festif */
+.noel-bandeau{position:relative;z-index:51;background:var(--noel-rouge);color:#FFF6E6;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:15px;text-align:center;padding:11px 46px 11px 16px;line-height:1.4}
+.noel-bandeau::before,.noel-bandeau::after{content:"";position:absolute;left:0;right:0;height:5px;background:repeating-linear-gradient(-45deg,#FFF6E6 0 8px,var(--noel-rouge) 8px 16px)}
+.noel-bandeau::before{top:0}.noel-bandeau::after{bottom:0}
+.noel-bandeau a{color:#FFE6A3;text-underline-offset:3px}
+.noel-bandeau .noel-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:#FFF6E6;font-size:22px;line-height:1;cursor:pointer}
+.noel-bandeau .noel-x:hover{background:rgba(255,255,255,.15)}
+
+/* Guirlande sous l'en-tête */
+.noel-guirlande{position:absolute;left:0;right:0;bottom:-16px;height:26px;pointer-events:none;overflow:hidden}
+.noel-guirlande svg{display:block;width:100%;height:26px}
+.noel-ampoule{animation:noelBrille 2.4s ease-in-out infinite}
+@keyframes noelBrille{0%,100%{opacity:1;filter:drop-shadow(0 0 4px currentColor)}50%{opacity:.45;filter:none}}
+
+/* Bonnet sur le logo */
+.noel-logo{position:relative;display:inline-flex}
+.noel-bonnet{position:absolute;left:-9px;top:-17px;width:38px;height:34px;transform:rotate(-18deg);pointer-events:none}
+
+/* Boules suspendues dans le hero */
+.noel-boules{position:absolute;top:0;right:7%;display:flex;gap:42px;pointer-events:none;z-index:3}
+.noel-boule{display:flex;flex-direction:column;align-items:center;transform-origin:top center;animation:noelBalance 4s ease-in-out infinite}
+.noel-boule i{display:block;width:2px;background:#E8E1CF;opacity:.7}
+.noel-boule b{display:block;width:30px;height:30px;border-radius:50%;position:relative;box-shadow:inset -6px -6px 0 rgba(0,0,0,.18)}
+.noel-boule b::before{content:"";position:absolute;left:50%;top:-7px;width:10px;height:8px;margin-left:-5px;border-radius:2px;background:var(--noel-or)}
+.noel-boule:nth-child(2){animation-delay:-1.3s}.noel-boule:nth-child(3){animation-delay:-2.6s}
+@keyframes noelBalance{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-4deg)}}
+
+/* Badge « Édition de Noël » */
+.noel-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--noel-rouge);color:#FFF6E6;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
+
+/* Neige sur les cartes de prix */
+.plan-i{position:relative}
+.plan-i::before{content:"";position:absolute;left:31%;right:31%;top:-9px;height:24px;border-radius:999px;background:#FFFFFF;box-shadow:0 2px 0 rgba(46,26,20,.08);
+  -webkit-mask:radial-gradient(14px 12px at 14px 12px,#000 98%,transparent) 0 0/34px 24px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat;
+          mask:radial-gradient(14px 12px at 14px 12px,#000 98%,transparent) 0 0/34px 24px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat;pointer-events:none;z-index:2}
+
+/* Pied de page */
+.noel-pied{display:flex;align-items:center;gap:12px;font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(22px,3vw,34px);color:#FFE6A3}
+
+/* Neige */
+#noel-neige{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:150}
+
+@media (prefers-reduced-motion:reduce){.noel-ampoule,.noel-boule{animation:none}#noel-neige{display:none}}
+@media (max-width:900px){.noel-boules{display:none}}
