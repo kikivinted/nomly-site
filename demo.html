@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <link rel="canonical" href="https://nomly.fr/demo.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Créez l’aperçu de votre site en 1 minute — Nomly</title>
+<title>Créez votre site en 5 minutes — Nomly</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://nomly.fr/demo.html">
-<meta property="og:title" content="Créez l’aperçu de votre site en 1 minute — Nomly">
-<meta property="og:description" content="En 6 petites étapes, voyez à quoi pourrait ressembler le site de votre entreprise. Gratuit, sans inscription.">
+<meta property="og:title" content="Créez votre site en 5 minutes — Nomly">
+<meta property="og:description" content="Vos textes, vos photos, vos couleurs : construisez le site de votre entreprise en direct, puis commandez-le en un clic.">
 <meta property="og:image" content="https://nomly.fr/og-image-noel.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Nomly — Offre de Noël : 6 mois de maintenance offerts jusqu’au 25 décembre.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nomly.fr/og-image-noel.png">
-<meta name="description" content="Commerce, artisan, indépendant ? En 6 petites étapes, voyez à quoi pourrait ressembler le site de votre entreprise. Gratuit, sans inscription.">
+<meta name="description" content="Commerce, artisan, indépendant ? En 5 minutes, construisez le site de votre entreprise avec vos textes, vos photos et vos couleurs, puis commandez-le en ligne.">
 <meta name="theme-color" content="#173F2E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M4 36V20a16 16 0 0 1 32 0v16Z' fill='%23E0574A'/%3E%3Ccircle cx='20' cy='22' r='6' fill='%23F6DA94'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -291,7 +291,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .reveal{position:fixed;inset:0;z-index:50;background:#173F2E;display:flex;flex-direction:column;gap:12px;padding:14px clamp(12px,3vw,36px) 10px}
 .reveal[hidden]{display:none}
 .rv-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px}
-.rv-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F2C14E}
+.rv-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#E0574A}
 .rv-head h2{margin:2px 0 0;color:#F6DA94;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1}
 .rv-act{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .rv-toggle{background:#FBF7EF}
@@ -335,6 +335,107 @@ body.rv-open{overflow:hidden}
 .site.lay-c .s-card{display:grid;grid-template-columns:auto minmax(120px,1fr) 2fr;align-items:center;gap:6px 18px}
 .site.lay-c.st-elegant .s-card,.site.lay-c.st-peps .s-card{grid-template-columns:minmax(120px,1fr) 2fr;text-align:left}
 @container (max-width:560px){.site.lay-c .s-card,.site.lay-c.st-elegant .s-card,.site.lay-c.st-peps .s-card{grid-template-columns:1fr}.site.lay-b .s-hero-txt{margin:0 4% 4%;max-width:92%}}
+/* ===== Démo 5 minutes ===== */
+@media (min-width:1001px){.quiz{max-height:calc(100vh - 24px);overflow:auto;scrollbar-width:thin}}
+.chap{margin:-10px 0 6px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F6DA94}
+.chap b{color:#E0574A;font-weight:700}
+.progress span{min-width:0}
+.btn-sm{padding:9px 16px;min-height:38px;font-size:14px}
+.linkbtn{background:none;border:0;padding:6px 0;color:#F6DA94;text-decoration:underline;font-weight:700;font-size:14px;align-self:flex-start}
+.resume{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:#24573F;border-radius:18px;padding:12px 16px;margin:0 0 18px;font-size:15px}
+.resume[hidden]{display:none}
+.opt-l{font-weight:500;opacity:.8}
+.field textarea{resize:vertical;line-height:1.5}
+.field.inline{flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px}
+.field input[type=color]{width:56px;height:44px;min-height:0;padding:3px;border-radius:12px;cursor:pointer}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 12px}
+.font-opts .opt{font-size:20px;min-height:64px}
+.font-opts .opt small{font-family:'DM Sans',sans-serif}
+/* rubriques */
+.secs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.secs li{display:flex;align-items:center;gap:10px;background:#FBF7EF;color:#2E1A14;border-radius:16px;padding:8px 10px 8px 14px;border:3px solid transparent;transition:opacity .2s ease}
+.secs li.on{border-color:#E0574A;background:#F6DA94}
+.secs li.fixed{opacity:.75}
+.secs .sname{flex:1;font-weight:700;font-size:15px;display:flex;flex-direction:column}
+.secs .sname small{font-weight:500;font-size:12.5px;opacity:.8}
+.secs button{background:#FFFBF0;border:2px solid #2E1A14;border-radius:10px;width:34px;height:34px;padding:0;font-weight:800;font-size:15px;line-height:1;color:#2E1A14}
+.secs button[disabled]{opacity:.25;cursor:default}
+.secs .tg{width:auto;padding:0 10px;font-size:13px}
+.secs li.on .tg{background:#2E1A14;color:#F6DA94}
+/* services */
+.svc-list{display:flex;flex-direction:column;gap:10px}
+.svc{background:#24573F;border-radius:18px;padding:12px;display:grid;grid-template-columns:1fr 110px auto;gap:8px;align-items:start}
+.svc input,.svc textarea{font:inherit;font-size:15px;border:2px solid #FBF7EF;background:#FBF7EF;color:#2E1A14;border-radius:12px;padding:9px 12px;min-width:0}
+.svc input:focus,.svc textarea:focus{outline:none;border-color:#E0574A}
+.svc textarea{grid-column:1/3;resize:vertical;min-height:44px}
+.svc .del{grid-row:1/3;grid-column:3;background:none;border:0;color:#F6DA94;font-size:22px;line-height:1;padding:6px;align-self:center}
+.addbtn{margin-top:10px;background:transparent;border:2px dashed #FBF7EF;color:#FBF7EF;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px;width:100%}
+.addbtn[disabled]{opacity:.4;cursor:default}
+/* galerie miniatures */
+.gal-thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.gal-thumbs span{position:relative;width:62px;height:62px;border-radius:12px;overflow:hidden;background:#FBF7EF}
+.gal-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.gal-thumbs button{position:absolute;top:2px;right:2px;width:22px;height:22px;border-radius:50%;border:0;background:#2E1A14;color:#F6DA94;font-size:13px;line-height:1;padding:0}
+/* horaires */
+.hours-ed{display:flex;flex-direction:column;gap:6px}
+.hours-ed div{display:grid;grid-template-columns:1fr 1.3fr auto;gap:6px}
+.hours-ed input{font:inherit;font-size:15px;border:2px solid #FBF7EF;background:#FBF7EF;color:#2E1A14;border-radius:12px;padding:9px 12px;min-width:0}
+.hours-ed input:focus{outline:none;border-color:#E0574A}
+.hours-ed button{background:none;border:0;color:#F6DA94;font-size:20px;padding:0 6px}
+/* offres */
+.offer[disabled]{cursor:default;opacity:.62}
+.offer .buy{grid-column:1/-1;font-size:12.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#173F2E}
+.offer .fix{grid-column:1/-1;justify-self:start;margin-top:6px;background:#2E1A14;color:#F6DA94;border:0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px}
+/* commande */
+.recap{background:#FBF7EF;color:#2E1A14;border-radius:18px;padding:12px 16px;font-size:14.5px;line-height:1.5;margin-bottom:16px}
+.recap strong{font-size:16px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;margin:4px 0 8px}
+.check input{width:20px;height:20px;margin-top:2px;flex-shrink:0;accent-color:#E0574A}
+.check a{color:inherit}
+.hp{position:absolute;left:-9999px;width:1px;height:1px}
+.ferr{color:#FFB199;font-weight:700;font-size:14px;min-height:1em;margin:6px 0 0}
+.field input[aria-invalid="true"]{border-color:#FF8A65}
+.thx{font-size:17px;line-height:1.6;color:#E8E1CF}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#2E1A14;color:#F6DA94;font-weight:700;padding:12px 18px;border-radius:999px;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.shared{background:#E0574A;color:#2E1A14;font-weight:700;font-size:14px;padding:10px 16px;border-radius:16px;margin:0 auto 12px;max-width:1440px}
+
+/* ===== site généré : nouveautés ===== */
+.site.fd-bagel h1,.site.fd-bagel h2,.site.fd-bagel h3,.site.fd-bagel .brand,.site.fd-bagel .s-card strong{font-weight:400}
+.site.fd-cormorant h1,.site.fd-cormorant h2{font-weight:700}
+.site.rd-carre .s-btn,.site.rd-carre .s-card,.site.rd-carre .s-img,.site.rd-carre .s-gal div,.site.rd-carre .s-alt,.site.rd-carre .s-cta,.site.rd-carre .s-hours,.site.rd-carre .s-map,.site.rd-carre .s-slots span,.site.rd-carre .s-hero,.site.rd-carre .s-hero-txt,.site.rd-carre .s-rev,.site.rd-carre .s-faq details,.site.rd-carre .s-about-img,.site.rd-carre .s-price{border-radius:2px!important}
+.site.rd-rond .s-btn,.site.rd-rond .s-slots span{border-radius:999px!important}
+.site.rd-rond .s-card,.site.rd-rond .s-gal div,.site.rd-rond .s-hours,.site.rd-rond .s-map,.site.rd-rond .s-cta,.site.rd-rond .s-rev,.site.rd-rond .s-faq details,.site.rd-rond .s-about-img,.site.rd-rond .s-hero-txt{border-radius:28px!important}
+.site.rd-rond .s-img{border-radius:32px}
+.s-card .pz{font-weight:800;font-size:14px;color:var(--accent);opacity:1}
+.s-gal div img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s-gal div.ph{color:inherit}
+.s-gal div.ph span{position:relative;z-index:1;background:var(--bg);color:var(--ink);padding:4px 8px;border-radius:6px}
+.s-about{display:flex;flex-wrap:wrap;gap:28px;align-items:center}
+.s-about-txt{flex:1.3 1 280px;display:flex;flex-direction:column;gap:14px}
+.s-about-txt p{font-size:16px;line-height:1.7;opacity:.88;white-space:pre-line}
+.s-about-img{flex:1 1 220px;min-height:240px;background:var(--soft);position:relative;overflow:hidden;border-radius:var(--r)}
+.s-about-img img,.s-about-img svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s-prices{display:flex;flex-direction:column;max-width:680px}
+.st-elegant .s-prices{margin:0 auto}
+.s-price{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px dashed color-mix(in srgb,var(--ink) 30%,transparent);font-size:15px}
+.s-price strong{font-family:var(--fd);font-size:17px}
+.s-price b{white-space:nowrap;color:var(--accent)}
+.s-revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.s-rev{background:var(--soft2);padding:18px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.5;border-radius:calc(var(--r) * .8)}
+.s-rev i{display:block;height:8px;border-radius:4px;background:color-mix(in srgb,var(--ink) 15%,transparent)}
+.s-rev i.s{width:60%}
+.s-rev small{font-weight:800;opacity:.7}
+.st-peps .s-rev{border:3px solid var(--ink)}
+.s-faq{display:flex;flex-direction:column;gap:10px;max-width:760px}
+.st-elegant .s-faq{margin:0 auto}
+.s-faq details{background:var(--soft2);padding:14px 18px;border-radius:calc(var(--r) * .8)}
+.s-faq summary{font-weight:800;cursor:pointer;font-family:var(--fd)}
+.s-faq p{margin-top:8px;font-size:14px;line-height:1.6;opacity:.85}
+.st-peps .s-faq details{border:3px solid var(--ink)}
+.s-coord .adr{line-height:1.4}
+
+.fab{display:none}
+@media (max-width:1000px){.fab{display:inline-flex;position:fixed;right:14px;bottom:16px;z-index:40;background:#E0574A;color:#2E1A14;border:3px solid #2E1A14;border-radius:999px;padding:12px 18px;font-weight:800;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25)}.fab[hidden]{display:none}body.rv-open .fab{display:none}}
 </style>
 <link rel="stylesheet" href="noel.css">
 </head>
@@ -348,64 +449,135 @@ body.rv-open{overflow:hidden}
 <main class="wrap">
 <section class="quiz" id="quiz" aria-labelledby="quiz-title">
 <div class="intro">
-<h1 class="d" id="quiz-title">Votre site en 1 minute</h1>
-<p>6 petites étapes : votre site se construit en direct sous vos yeux. Gratuit, sans inscription.</p>
+<h1 class="d" id="quiz-title">Votre site en 5 minutes</h1>
+<p>Quelques étapes, vos vrais textes, vos photos : votre site se construit en direct sous vos yeux. Gratuit, sans inscription.</p>
 </div>
-<div class="progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="resume" id="resume" hidden><span>Vous aviez commencé votre site.</span><button type="button" class="btn btn-main btn-sm" id="resume-go">Reprendre</button><button type="button" class="linkbtn" id="resume-no">Recommencer</button></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<p class="chap" id="chap" aria-live="polite"></p>
 
+<!-- 0 · Activité -->
 <div class="step" data-step="0">
-<p class="q">Étape 1 sur 6</p>
 <h2 class="d">Quelle est votre activité ?</h2>
 <div class="opts" data-group="metier" role="group" aria-label="Votre activité"></div>
 </div>
 
+<!-- 1 · Identité -->
 <div class="step" data-step="1">
-<p class="q">Étape 2 sur 6</p>
-<h2 class="d">Comment s’appelle votre entreprise ?</h2>
-<div class="field"><label for="f-nom">Nom de l’entreprise</label><input id="f-nom" type="text" maxlength="40" autocomplete="organization" placeholder="Ex. : Martin Plomberie"></div>
+<h2 class="d">Votre entreprise</h2>
+<div class="field"><label for="f-nom">Nom de l’entreprise</label><input id="f-nom" type="text" maxlength="40" autocomplete="organization" placeholder="Ex. : Le Comptoir"></div>
 <div class="field"><label for="f-ville">Votre ville</label><input id="f-ville" type="text" maxlength="40" placeholder="Ex. : Nantes"></div>
 <div class="field"><span class="lab">Votre logo (facultatif)</span><div class="upload"><input type="file" id="f-logo" accept="image/*"><label class="up" for="f-logo">Ajouter mon logo</label><img class="thumb" id="logo-thumb" alt="Aperçu du logo"><button type="button" class="rm" id="logo-rm">Retirer</button></div></div>
 </div>
 
+<!-- 2 · Actions -->
 <div class="step" data-step="2">
-<p class="q">Étape 3 sur 6</p>
+<h2 class="d">Que doivent pouvoir faire vos clients ?</h2>
+<p class="hint">Ce seront les boutons principaux de votre site. Plusieurs choix possibles.</p>
+<div class="opts" data-group="actions" role="group" aria-label="Actions de vos clients"></div>
+</div>
+
+<!-- 3 · Style -->
+<div class="step" data-step="3">
 <h2 class="d">Quel style vous ressemble ?</h2>
 <div class="opts" data-group="style" role="group" aria-label="Le style de votre site"></div>
 </div>
 
-<div class="step" data-step="3">
-<p class="q">Étape 4 sur 6</p>
-<h2 class="d">Que doivent pouvoir faire vos clients ?</h2>
-<p class="hint">Plusieurs choix possibles.</p>
-<div class="opts" data-group="actions" role="group" aria-label="Fonctionnalités souhaitées"></div>
-</div>
-
+<!-- 4 · Couleurs -->
 <div class="step" data-step="4">
-<p class="q">Étape 5 sur 6</p>
-<h2 class="d">Votre phrase d’accueil</h2>
-<div class="opts" data-group="accroche" role="group" aria-label="Phrases d’accueil proposées" style="grid-template-columns:1fr"></div>
-<div class="field" style="margin-top:14px"><label for="f-accroche">Ou écrivez la vôtre</label><input id="f-accroche" type="text" maxlength="70" placeholder="Votre phrase…"></div>
-<div class="field"><span class="lab">Une photo de vos réalisations (facultatif)</span><div class="upload"><input type="file" id="f-photo" accept="image/*"><label class="up" for="f-photo">Ajouter une photo</label><img class="thumb" id="photo-thumb" alt="Aperçu de la photo"><button type="button" class="rm" id="photo-rm">Retirer</button></div><p class="small-note">Vos images restent sur votre appareil : rien n’est envoyé.</p></div>
-</div>
-
-<div class="step" data-step="5">
-<p class="q">Étape 6 sur 6</p>
-<h2 class="d">Les finitions</h2>
-<div class="field"><span class="lab">La disposition</span><div class="opts" data-group="layout" role="group" aria-label="Disposition de votre site"></div></div>
-<div class="field" style="margin-top:6px"><span class="lab">La palette de couleurs</span><div class="opts pal-opts" data-group="palette" role="group" aria-label="Palette de couleurs"></div></div>
+<h2 class="d">Vos couleurs</h2>
+<div class="field"><span class="lab">Une palette toute prête</span><div class="opts pal-opts" data-group="palette" role="group" aria-label="Palette de couleurs"></div></div>
 <div class="field"><span class="lab" id="col-lab">Ou la couleur de votre marque</span><div class="colors" role="group" aria-labelledby="col-lab" id="colors"></div></div>
+<div class="field inline"><label for="f-color">Couleur exacte</label><input id="f-color" type="color" value="#D9692E"><span class="small-note" style="margin:0">Le code de couleur de votre logo, si vous l’avez.</span></div>
 </div>
 
+<!-- 5 · Typo, formes, disposition -->
+<div class="step" data-step="5">
+<h2 class="d">Le caractère de votre site</h2>
+<div class="field"><span class="lab">La police des titres</span><div class="opts font-opts" data-group="font" role="group" aria-label="Police des titres"></div></div>
+<div class="field"><span class="lab">Les formes</span><div class="opts" data-group="radius" role="group" aria-label="Arrondis"></div></div>
+<div class="field"><span class="lab">La disposition de l’accueil</span><div class="opts" data-group="layout" role="group" aria-label="Disposition"></div></div>
+</div>
+
+<!-- 6 · Rubriques -->
 <div class="step" data-step="6">
-<p class="q">Votre site</p>
-<h2 class="d">Il vous plaît ? Choisissez la suite.</h2>
+<h2 class="d">Les rubriques de votre site</h2>
+<p class="hint">Activez celles que vous voulez et changez leur ordre avec les flèches.</p>
+<ul class="secs" id="secs" aria-label="Rubriques du site"></ul>
+</div>
+
+<!-- 7 · Accroche + présentation -->
+<div class="step" data-step="7">
+<h2 class="d">Vos mots</h2>
+<div class="field"><span class="lab">Votre phrase d’accueil</span><div class="opts" data-group="accroche" role="group" aria-label="Phrases d’accueil proposées" style="grid-template-columns:1fr"></div></div>
+<div class="field"><label for="f-accroche">Ou écrivez la vôtre</label><input id="f-accroche" type="text" maxlength="70" placeholder="Votre phrase…"></div>
+<div class="field"><label for="f-about">Quelques mots sur vous <span class="opt-l">(rubrique « Qui sommes-nous »)</span></label><textarea id="f-about" rows="5" maxlength="600"></textarea><button type="button" class="linkbtn" id="about-suggest">Me proposer un texte</button></div>
+</div>
+
+<!-- 8 · Services -->
+<div class="step" data-step="8">
+<h2 class="d">Vos services</h2>
+<p class="hint">Modifiez, ajoutez ou supprimez. Le prix est facultatif (ex. : « dès 80 € »).</p>
+<div class="svc-list" id="svc-list"></div>
+<button type="button" class="addbtn" id="svc-add">+ Ajouter un service</button>
+</div>
+
+<!-- 9 · Photos -->
+<div class="step" data-step="9">
+<h2 class="d">Vos photos</h2>
+<div class="field"><span class="lab">La photo principale</span><div class="upload"><input type="file" id="f-photo" accept="image/*"><label class="up" for="f-photo">Choisir une photo</label><img class="thumb" id="photo-thumb" alt="Aperçu de la photo"><button type="button" class="rm" id="photo-rm">Retirer</button></div></div>
+<div class="field"><span class="lab">Votre galerie (jusqu’à 6 photos)</span><div class="upload"><input type="file" id="f-gal" accept="image/*" multiple><label class="up" for="f-gal">Ajouter des photos</label></div><div class="gal-thumbs" id="gal-thumbs"></div></div>
+<p class="small-note">Vos photos restent sur votre appareil pendant la démo : rien n’est envoyé. Je vous les redemanderai pour votre vrai site.</p>
+</div>
+
+<!-- 10 · Infos pratiques -->
+<div class="step" data-step="10">
+<h2 class="d">Vos infos pratiques</h2>
+<div class="field"><span class="lab">Vos horaires</span><div class="hours-ed" id="hours-ed"></div><button type="button" class="addbtn" id="hours-add">+ Ajouter une ligne</button></div>
+<div class="grid2">
+<div class="field"><label for="f-tel">Téléphone affiché</label><input id="f-tel" type="tel" maxlength="20" placeholder="06 12 34 56 78"></div>
+<div class="field"><label for="f-mail">E-mail affiché</label><input id="f-mail" type="email" maxlength="60" placeholder="contact@…"></div>
+</div>
+<div class="field"><label for="f-adr">Adresse</label><input id="f-adr" type="text" maxlength="80" placeholder="12 rue de la Paix, 44000 Nantes"></div>
+<div class="field"><label for="f-zone">Zone desservie (facultatif)</label><input id="f-zone" type="text" maxlength="90" placeholder="Nantes, Rezé, Vertou…"></div>
+</div>
+
+<!-- 11 · Offres -->
+<div class="step" data-step="11">
+<h2 class="d">Votre site est prêt. On le lance ?</h2>
 <div class="offers" id="offers" role="radiogroup" aria-label="Choisissez votre formule"></div>
 <div class="host">
 <span class="lab" id="host-lab">Hébergement et maintenance</span>
 <div class="host-opts" id="host" role="radiogroup" aria-labelledby="host-lab"></div>
 </div>
 <div class="total" id="total" aria-live="polite"></div>
-<div class="links"><button type="button" id="to-reveal">Revoir mon site en grand</button><button type="button" id="to-finish">Changer la disposition ou les couleurs</button><button type="button" id="restart">Essayer un autre style</button></div>
+<div class="links"><button type="button" id="to-reveal">Revoir mon site en grand</button><button type="button" id="copy-link">Copier le lien de mon site</button></div>
+</div>
+
+<!-- 12 · Commande / demande -->
+<div class="step" data-step="12">
+<h2 class="d" id="order-title">Vos coordonnées</h2>
+<div class="recap" id="recap"></div>
+<form id="order" novalidate>
+<div class="grid2">
+<div class="field"><label for="o-nom">Prénom et nom *</label><input id="o-nom" name="name" type="text" required autocomplete="name"></div>
+<div class="field"><label for="o-tel">Téléphone *</label><input id="o-tel" name="telephone" type="tel" required autocomplete="tel"></div>
+</div>
+<div class="field"><label for="o-mail">E-mail *</label><input id="o-mail" name="email" type="email" required autocomplete="email"></div>
+<div class="field" id="o-siret-f"><label for="o-siret">SIRET <span class="opt-l">(facultatif, pour la facture)</span></label><input id="o-siret" name="siret" type="text" inputmode="numeric" maxlength="17"></div>
+<div class="field"><label for="o-msg" id="o-msg-l">Un message ? <span class="opt-l">(facultatif)</span></label><textarea id="o-msg" name="message" rows="3"></textarea></div>
+<label class="check" id="o-cgv-f"><input type="checkbox" id="o-cgv"> <span>J’ai lu les <a href="cgv.html" target="_blank" rel="noopener">conditions de vente</a>. Je recevrai la confirmation et la facture d’acompte (30 %) ; la commande devient ferme à son règlement.</span></label>
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="ferr" id="o-err" role="alert"></p>
+</form>
+<p class="small-note">Vos informations servent uniquement à traiter votre demande (<a href="confidentialite.html" style="color:inherit">confidentialité</a>).</p>
+</div>
+
+<!-- 13 · Merci -->
+<div class="step" data-step="13">
+<h2 class="d" id="thx-title">Merci, c’est bien reçu !</h2>
+<p class="thx" id="thx-txt"></p>
+<div class="links"><button type="button" id="copy-link2">Copier le lien de mon site</button><a href="./" class="linkbtn" style="color:#F6DA94">Retour à l’accueil</a></div>
 </div>
 
 <div class="nav">
@@ -452,6 +624,7 @@ body.rv-open{overflow:hidden}
 
 <script>
 (function(){
+var fab=null;
 var METIERS={"restaurant": {"label": "Restaurant / café", "sub": "Restaurant, bar, traiteur", "tag": "Restaurant", "services": [["La carte", "Une cuisine maison, de saison."], ["Menu du jour", "Change chaque semaine."], ["Privatisation", "Pour vos repas de groupe."], ["À emporter", "Commandez, on prépare."]], "gal": "Nos assiettes", "galMenu": "Galerie", "galItems": ["Entrées", "Plats", "Desserts"], "acc": ["Une cuisine maison, au cœur de {ville}.", "Votre table à {ville}.", "On cuisine, vous vous régalez."], "intro": "Des produits frais, une cuisine maison et un accueil chaleureux.", "badge": "Fait maison", "servTitle": "À découvrir", "ctaTitle": "Une table pour ce soir ?", "stats": [["Cuisine", "maison"], ["Produits", "de saison"], ["Réservation", "en ligne"]], "hours": [["Mar – Sam", "12 h – 14 h · 19 h – 22 h"], ["Dimanche", "12 h – 14 h"], ["Lundi", "Fermé"]]}, "boutique": {"label": "Boutique / commerce", "sub": "Mode, déco, épicerie, fleuriste…", "tag": "Boutique", "services": [["Nouveautés", "Les arrivages de la semaine."], ["Conseil", "On vous aide à choisir."], ["Click & collect", "Réservez, venez chercher."], ["Cartes cadeaux", "L’idée qui fait toujours plaisir."]], "gal": "La boutique", "galMenu": "Boutique", "galItems": ["Vitrine", "Nouveautés", "Coups de cœur"], "acc": ["Votre boutique à {ville}.", "Des coups de cœur, toute l’année.", "Le commerce de proximité qui vous ressemble."], "intro": "Une sélection choisie avec soin et des conseils personnalisés.", "badge": "Click & collect", "servTitle": "Nos services", "ctaTitle": "Passez nous voir !", "stats": [["Conseil", "personnalisé"], ["Retrait", "en boutique"], ["Cartes", "cadeaux"]], "hours": [["Mar – Sam", "10 h – 19 h"], ["Dimanche", "Fermé"], ["Lundi", "14 h – 19 h"]]}, "beaute": {"label": "Coiffure / esthétique", "sub": "Salon, institut, barbier", "tag": "Salon", "services": [["Coupes", "Femme, homme, enfant."], ["Couleur", "Balayage, coloration, reflets."], ["Soins", "Visage, mains, bien-être."], ["Conseils", "On prend le temps de vous écouter."]], "gal": "Le salon", "galMenu": "Le salon", "galItems": ["Coupes", "Couleurs", "Le salon"], "acc": ["Votre style, notre savoir-faire.", "Prenez soin de vous à {ville}.", "Le salon où l’on se sent bien."], "intro": "Un moment pour vous, entre de bonnes mains.", "badge": "Sur rendez-vous", "servTitle": "Nos prestations", "ctaTitle": "Envie d’un changement ?", "stats": [["Rendez-vous", "en ligne"], ["Produits", "professionnels"], ["Accueil", "sur mesure"]], "hours": [["Mar – Ven", "9 h – 19 h"], ["Samedi", "8 h 30 – 17 h"], ["Dim – Lun", "Fermé"]]}, "liberal": {"label": "Indépendant / cabinet", "sub": "Coach, consultant, thérapeute, avocat…", "tag": "Cabinet", "services": [["Accompagnement", "Un suivi adapté à votre situation."], ["Premier rendez-vous", "Pour faire connaissance."], ["Ateliers", "Seul ou en groupe."], ["Tarifs", "Clairs et affichés."]], "gal": "Le cabinet", "galMenu": "Le cabinet", "galItems": ["Le cabinet", "Les séances", "L’équipe"], "acc": ["Un accompagnement à votre écoute.", "Votre professionnel à {ville}.", "Avancer, à votre rythme."], "intro": "Un accompagnement sérieux, humain et sur rendez-vous.", "badge": "Sur rendez-vous", "servTitle": "Mes prestations", "ctaTitle": "On en parle ?", "stats": [["Rendez-vous", "en ligne"], ["Écoute", "bienveillante"], ["Tarifs", "affichés"]], "hours": [["Lun – Ven", "9 h – 19 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}, "plombier": {"label": "Plombier / chauffagiste", "sub": "Dépannage, sanitaire, chauffage", "tag": "Plombier", "services": [["Dépannage", "Fuite, panne, débouchage : on intervient vite."], ["Salle de bain", "Rénovation complète, clé en main."], ["Chauffage", "Chaudière, pompe à chaleur, entretien."], ["Devis gratuit", "Un prix clair avant de commencer."]], "gal": "Nos chantiers", "galMenu": "Chantiers", "galItems": ["Salle de bain", "Chaufferie", "Cuisine"], "acc": ["Votre plombier de confiance à {ville}.", "Dépannage rapide, travaux soignés.", "L’eau, le chauffage : on s’occupe de tout."], "intro": "Dépannage, rénovation et chauffage, avec un devis clair.", "badge": "Intervention rapide", "servTitle": "Nos interventions", "ctaTitle": "Une fuite, un projet ?", "stats": [["Devis", "gratuit"], ["Intervention", "rapide"], ["Travail", "soigné"]], "hours": [["Lun – Ven", "8 h – 18 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}, "electricien": {"label": "Électricien", "sub": "Installation, dépannage, mise aux normes", "tag": "Électricien", "services": [["Dépannage", "Panne, court-circuit, disjoncteur."], ["Rénovation", "Mise aux normes de votre installation."], ["Éclairage", "Intérieur, extérieur, LED."], ["Borne de recharge", "Pour votre véhicule électrique."]], "gal": "Nos réalisations", "galMenu": "Réalisations", "galItems": ["Tableau électrique", "Éclairage", "Borne"], "acc": ["Votre électricien à {ville}.", "Une installation sûre, aux normes.", "Du dépannage à la rénovation complète."], "intro": "Installations sûres et aux normes, du dépannage à la rénovation.", "badge": "Devis gratuit", "servTitle": "Nos prestations", "ctaTitle": "Un projet électrique ?", "stats": [["Mise", "aux normes"], ["Devis", "gratuit"], ["Intervention", "rapide"]], "hours": [["Lun – Ven", "8 h – 18 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}, "menuisier": {"label": "Menuisier / charpentier", "sub": "Sur mesure, agencement, bois", "tag": "Menuisier", "services": [["Sur mesure", "Placards, dressings, bibliothèques."], ["Agencement", "Cuisines et intérieurs en bois."], ["Extérieur", "Terrasses, pergolas, bardage."], ["Fenêtres & portes", "Pose et remplacement."]], "gal": "Nos réalisations", "galMenu": "Réalisations", "galItems": ["Dressing", "Terrasse", "Escalier"], "acc": ["Le bois, travaillé sur mesure.", "Votre menuisier à {ville}.", "Des réalisations faites pour durer."], "intro": "Du sur-mesure en bois, pensé pour votre intérieur et votre extérieur.", "badge": "Fait sur mesure", "servTitle": "Notre savoir-faire", "ctaTitle": "Parlons de votre projet.", "stats": [["Fabrication", "sur mesure"], ["Bois", "de qualité"], ["Devis", "gratuit"]], "hours": [["Lun – Ven", "8 h – 18 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}, "peintre": {"label": "Peintre / plaquiste", "sub": "Peinture, décoration, isolation", "tag": "Peintre", "services": [["Peinture intérieure", "Murs, plafonds, boiseries."], ["Façades", "Ravalement et protection."], ["Plâtrerie", "Cloisons, isolation, faux plafonds."], ["Décoration", "Conseils couleurs et finitions."]], "gal": "Avant / après", "galMenu": "Avant / après", "galItems": ["Salon", "Façade", "Chambre"], "acc": ["Des finitions impeccables.", "Votre peintre à {ville}.", "Redonnez des couleurs à votre intérieur."], "intro": "Peinture, plâtrerie et décoration, avec des finitions soignées.", "badge": "Chantier propre", "servTitle": "Nos prestations", "ctaTitle": "Envie de changement ?", "stats": [["Chantier", "propre"], ["Finitions", "soignées"], ["Devis", "gratuit"]], "hours": [["Lun – Ven", "8 h – 18 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}, "macon": {"label": "Maçon / couvreur", "sub": "Gros œuvre, toiture, extension", "tag": "Maçon", "services": [["Maçonnerie", "Murs, fondations, dalles."], ["Extension", "Agrandir votre maison."], ["Toiture", "Réparation, rénovation, zinguerie."], ["Rénovation", "Du sol au toit."]], "gal": "Nos chantiers", "galMenu": "Chantiers", "galItems": ["Extension", "Toiture", "Mur en pierre"], "acc": ["Des fondations solides pour vos projets.", "Votre maçon à {ville}.", "Construire, rénover, protéger."], "intro": "Gros œuvre, extensions et toitures, avec un suivi de chantier sérieux.", "badge": "Suivi de chantier", "servTitle": "Notre savoir-faire", "ctaTitle": "Un projet de travaux ?", "stats": [["Suivi", "de chantier"], ["Devis", "gratuit"], ["Travaux", "soignés"]], "hours": [["Lun – Ven", "8 h – 18 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}, "paysagiste": {"label": "Paysagiste", "sub": "Création, entretien de jardins", "tag": "Paysagiste", "services": [["Création", "Jardins, massifs, gazon."], ["Entretien", "Tonte, taille, désherbage."], ["Aménagement", "Terrasses, allées, clôtures."], ["Élagage", "Arbres et haies en sécurité."]], "gal": "Avant / après", "galMenu": "Avant / après", "galItems": ["Jardin", "Terrasse", "Haie"], "acc": ["Un jardin qui vous ressemble.", "Votre paysagiste à {ville}.", "Créer, entretenir, embellir."], "intro": "Création et entretien de jardins, pour les particuliers et les pros.", "badge": "Devis gratuit", "servTitle": "Nos prestations", "ctaTitle": "On imagine votre jardin ?", "stats": [["Entretien", "à l’année"], ["Devis", "gratuit"], ["Conseils", "personnalisés"]], "hours": [["Lun – Ven", "8 h – 18 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}, "boulangerie": {"label": "Artisan de bouche", "sub": "Boulanger, pâtissier, boucher…", "tag": "Artisan", "services": [["Fait maison", "Tout est préparé sur place."], ["Spécialités", "Les incontournables de la maison."], ["Commandes", "Pour vos fêtes et événements."], ["Produits locaux", "Des fournisseurs de la région."]], "gal": "Nos produits", "galMenu": "Produits", "galItems": ["Pains", "Pâtisseries", "Spécialités"], "acc": ["Le goût du fait maison.", "Votre artisan à {ville}.", "Fait sur place, chaque jour."], "intro": "Des produits faits sur place, chaque jour.", "badge": "Fait maison", "servTitle": "Notre savoir-faire", "ctaTitle": "À très vite !", "stats": [["Fait", "maison"], ["Produits", "locaux"], ["Commandes", "la veille"]], "hours": [["Mar – Sam", "7 h – 19 h 30"], ["Dimanche", "7 h – 13 h"], ["Lundi", "Fermé"]]}, "autre": {"label": "Autre activité", "sub": "Carreleur, photographe, association…", "tag": "Entreprise", "services": [["Nos prestations", "Ce que nous faisons de mieux."], ["Conseil", "Un accompagnement sur mesure."], ["Réactivité", "Une réponse rapide à vos demandes."], ["Devis gratuit", "Un prix clair avant de commencer."]], "gal": "Nos réalisations", "galMenu": "Réalisations", "galItems": ["Projet 1", "Projet 2", "Projet 3"], "acc": ["Un professionnel sérieux, près de chez vous.", "Votre partenaire à {ville}.", "Un savoir-faire, un interlocuteur."], "intro": "Un savoir-faire reconnu et un interlocuteur unique.", "badge": "Devis gratuit", "servTitle": "Nos prestations", "ctaTitle": "Parlons de votre besoin.", "stats": [["Réponse", "rapide"], ["Devis", "gratuit"], ["Interlocuteur", "unique"]], "hours": [["Lun – Ven", "8 h – 18 h"], ["Samedi", "Sur rendez-vous"], ["Dimanche", "Fermé"]]}};
 var STYLES={
  chaleureux:{label:"Chaleureux",sub:"Naturel et accueillant",sw:["#FBF5EA","#D9692E","#3B2418"],v:{bg:"#FBF5EA",ink:"#3B2418",accent:"#D9692E",soft:"#F3D9A4",soft2:"#EFE3CD",onaccent:"#FFFFFF",fd:"'Fraunces',serif",fb:"'Manrope',sans-serif",r:"18px"}},
@@ -459,39 +632,17 @@ var STYLES={
  elegant:{label:"Élégant",sub:"Sobre et raffiné",sw:["#F3EEE6","#8C2F39","#2B1E17"],v:{bg:"#F3EEE6",ink:"#2B1E17",accent:"#8C2F39",soft:"#EAD7D1",soft2:"#E8E0D3",onaccent:"#FFFFFF",fd:"'Cormorant Garamond',serif",fb:"'Manrope',sans-serif",r:"4px"}},
  peps:{label:"Coloré",sub:"Joyeux et mémorable",sw:["#FFFFFF","#FF6B4A","#8FE3C2"],v:{bg:"#FFFFFF",ink:"#1A1A1A",accent:"#FF6B4A",soft:"#8FE3C2",soft2:"#FFE27A",onaccent:"#1A1A1A",fd:"'Bagel Fat One',sans-serif",fb:"'DM Sans',sans-serif",r:"24px"}}
 };
-var ACTIONS={
- appeler:{label:"M’appeler",sub:"Bouton d’appel direct",btn:"Appeler"},
- devis:{label:"Demander un devis",sub:"Formulaire de contact",btn:"Demander un devis"},
- reserver:{label:"Réserver / prendre RDV",sub:"Créneaux en ligne",btn:"Réserver"},
- commander:{label:"Commander",sub:"Restaurants, commerces de bouche",btn:"Commander"},
- horaires:{label:"Voir mes horaires et ma zone",sub:"Avec une carte",btn:null},
- galerie:{label:"Voir mes réalisations",sub:"Photos, produits, plats",btn:null}
-};
-var state={step:0,metier:null,style:"chaleureux",actions:["appeler","devis","horaires"],acc:0,customAcc:"",nom:"",ville:"",color:null,logo:null,photo:null,layout:"a",palette:0,offer:null,hosting:"serenite"};
-var LAST=6;
+
 var PALETTES={
  chaleureux:[["Terre cuite",{}],["Sauge",{bg:"#F6F3EA",ink:"#24332B",accent:"#56794F",soft:"#D8E3C9",soft2:"#ECE8DA",onaccent:"#FFFFFF"}],["Ardoise",{bg:"#F7F4EF",ink:"#1F2A36",accent:"#3D5A80",soft:"#D6E0EA",soft2:"#ECE7DF",onaccent:"#FFFFFF"}],["Miel",{bg:"#FFF8EC",ink:"#3A2A12",accent:"#A86A06",soft:"#F6DFA6",soft2:"#F3E9D2",onaccent:"#FFFFFF"}]],
  moderne:[["Bleu",{}],["Vert forêt",{bg:"#FFFFFF",ink:"#10241C",accent:"#1F7A5C",soft:"#D5EBE1",soft2:"#F1F6F3",onaccent:"#FFFFFF"}],["Orange chantier",{bg:"#FFFFFF",ink:"#1C1C1C",accent:"#D9540B",soft:"#FDE3D2",soft2:"#F5F5F4",onaccent:"#FFFFFF"}],["Nuit",{bg:"#0F172A",ink:"#F1F5F9",accent:"#38BDF8",soft:"#1E293B",soft2:"#16213A",onaccent:"#0F172A"}]],
  elegant:[["Bordeaux",{}],["Vert anglais",{bg:"#F2F0E8",ink:"#1E2A22",accent:"#2F5D46",soft:"#D9E2D6",soft2:"#E6E4D8",onaccent:"#FFFFFF"}],["Bleu nuit",{bg:"#F4F2EE",ink:"#18213A",accent:"#2C3E6B",soft:"#D9DEEA",soft2:"#E7E4DD",onaccent:"#FFFFFF"}],["Noir & or",{bg:"#161412",ink:"#F2EBDD",accent:"#C9A45C",soft:"#2A2520",soft2:"#1F1C19",onaccent:"#161412"}]],
  peps:[["Corail",{}],["Citron",{bg:"#FFFFFF",ink:"#1A1A1A",accent:"#FFD23F",soft:"#A0C4FF",soft2:"#FFD9E8",onaccent:"#1A1A1A"}],["Violet",{bg:"#FFFFFF",ink:"#1A1A1A",accent:"#7B4FD6",soft:"#FFC6E0",soft2:"#C8F2DC",onaccent:"#FFFFFF"}],["Menthe",{bg:"#FFFDF6",ink:"#1A1A1A",accent:"#0F8F6A",soft:"#FFD6A5",soft2:"#CDEBFF",onaccent:"#FFFFFF"}]]
 };
-var LAYOUTS={
- a:{label:"Classique",sub:"Le style tel quel"},
- b:{label:"Grande image",sub:"Votre photo en plein écran"},
- c:{label:"Image à gauche",sub:"Services en liste"}
-};
-var OFFERS={
- essentiel:{name:"Ce site, tel quel",formule:"Essentiel",price:490,txt:"Exactement ce que vous voyez, sur 1 page, avec vos vrais textes, photos et coordonnées. En ligne en 1 semaine."},
- pro:{name:"Je veux le personnaliser plus",formule:"Pro",price:890,txt:"On part de ce site et on l’ajuste ensemble : jusqu’à 5 pages, mise en page et couleurs retouchées, référencement local et fiche Google."},
- surmesure:{name:"Un site 100 % unique",formule:"Sur-mesure",price:1290,txt:"Un design créé de A à Z pour vous, jusqu’à 8 pages, réservation ou commande en ligne, textes rédigés pour vous."}
-};
-var HOSTING={
- serenite:{label:"Sérénité",price:29,sub:"Hébergement, nom de domaine, sauvegardes, sécurité, 1 petite modification par mois"},
- croissance:{label:"Croissance",price:59,sub:"Tout Sérénité + 1 h de modifications par mois + rapport de visites"},
- aucun:{label:"Je m’occupe moi-même de l’hébergement",price:0,sub:"Vous avez déjà un hébergeur : je vous remets les fichiers du site"}
-};
+
 var COLORS=["#D9692E","#C0392B","#2F6BFF","#1F7A5C","#7B4FD6","#E0A21B","#D6457A","#14213D"];
 function onColor(hex){var c=hex.replace("#",""),r=parseInt(c.substr(0,2),16),g=parseInt(c.substr(2,2),16),b=parseInt(c.substr(4,2),16);return (0.299*r+0.587*g+0.114*b)>160?"#1A1A1A":"#FFFFFF";}
+
 var SCENES={
  plombier:"<rect width=\"400\" height=\"300\" class=\"f-s\"/><rect y=\"236\" width=\"400\" height=\"64\" class=\"f-s2\"/><path d=\"M40 60h120v60h80\" class=\"st-i\" fill=\"none\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 60h120v60h80\" class=\"st-a\" fill=\"none\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"236\" y=\"104\" width=\"24\" height=\"34\" rx=\"4\" class=\"f-i\"/><path d=\"M248 150c-10 16-10 26 0 30 10-4 10-14 0-30z\" class=\"f-b st-i\" stroke-width=\"4\"/><path d=\"M200 196h170l-14 40H214z\" class=\"f-b st-i\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M60 236l50-90 18 10-50 90z\" class=\"f-i\"/><circle cx=\"118\" cy=\"140\" r=\"22\" class=\"f-a st-i\" stroke-width=\"6\"/><circle cx=\"118\" cy=\"140\" r=\"8\" class=\"f-s\"/>",
  electricien:"<rect width=\"400\" height=\"300\" class=\"f-s\"/><rect y=\"244\" width=\"400\" height=\"56\" class=\"f-s2\"/><path d=\"M200 0v60\" class=\"st-i\" stroke-width=\"6\"/><circle cx=\"200\" cy=\"120\" r=\"56\" class=\"f-b st-i\" stroke-width=\"6\"/><path d=\"M184 168h32v26h-32z\" class=\"f-i\"/><path d=\"M190 100l16 20-12 4 14 22\" class=\"st-a\" fill=\"none\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 120H80M320 120h-30M136 62l-20-20M264 62l20-20M136 178l-20 20M264 178l20 20\" class=\"st-a\" stroke-width=\"8\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"190\" width=\"70\" height=\"54\" rx=\"8\" class=\"f-a st-i\" stroke-width=\"5\"/><circle cx=\"64\" cy=\"217\" r=\"6\" class=\"f-i\"/><circle cx=\"86\" cy=\"217\" r=\"6\" class=\"f-i\"/><path d=\"M110 217c40 0 40 40 90 40h120\" class=\"st-i\" fill=\"none\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
@@ -505,79 +656,6 @@ var SCENES={
  boutique:'<rect width="400" height="300" class="f-s"/><rect x="60" y="70" width="280" height="190" class="f-b st-i" stroke-width="5"/><path d="M50 70h300v34H50z" class="f-a"/><path d="M50 104a17 17 0 0 0 34 0a17 17 0 0 0 34 0a17 17 0 0 0 34 0a17 17 0 0 0 34 0a17 17 0 0 0 34 0a17 17 0 0 0 34 0a17 17 0 0 0 34 0a17 17 0 0 0 34 0a17 17 0 0 0 30 0" class="f-a"/><path d="M84 70v34M118 70v34M152 70v34M186 70v34M220 70v34M254 70v34M288 70v34M322 70v34" class="st-b" stroke-width="8"/><rect x="82" y="138" width="130" height="96" class="f-s2 st-i" stroke-width="4"/><rect x="236" y="138" width="80" height="122" class="f-i"/><circle cx="300" cy="202" r="5" class="f-b"/><path d="M106 234v-40h30v40M150 234v-56h34v56" class="f-a st-i" stroke-width="3"/><path d="M118 194v-10a6 6 0 0 1 12 0v10M160 178v-10a7 7 0 0 1 14 0v10" class="st-i" fill="none" stroke-width="3"/><rect y="260" width="400" height="40" class="f-s2"/>',
  autre:'<rect width="400" height="300" class="f-s"/><rect y="220" width="400" height="80" class="f-s2"/><rect x="60" y="200" width="280" height="14" rx="7" class="f-i"/><path d="M120 200l14-90h132l14 90z" class="f-b st-i" stroke-width="5" stroke-linejoin="round"/><rect x="146" y="124" width="108" height="60" rx="4" class="f-a"/><path d="M160 144h60M160 160h40" class="st-b" stroke-width="6" stroke-linecap="round"/><rect x="296" y="164" width="30" height="36" rx="6" class="f-a st-i" stroke-width="4"/><path d="M326 174c12 0 12 18 0 18" class="st-i" fill="none" stroke-width="4"/><path d="M78 200c0-28 6-56 22-74M92 200c2-22 14-40 30-48" class="st-i" fill="none" stroke-width="6" stroke-linecap="round"/><rect x="66" y="180" width="40" height="22" rx="4" class="f-a"/>'
 };
-function scene(){var k=state.metier||"autre";var sc=SCENES[k]||(k==="macon"?SCENES.artisan:SCENES.autre);return '<svg class="scene" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+sc+'</svg>';}
-
-function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
-function slug(s){return (s||"votre-entreprise").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"votre-entreprise";}
-
-function mini(k){var v=STYLES[k].v,a=v.accent,i=v.ink,s2=v.soft;
-  var ln='<span class="ln"><b style="background:'+i+'"></b><b style="background:'+i+';opacity:.4"></b><b style="background:'+a+'"></b></span>';
-  if(k==="chaleureux")return '<span class="mini" style="background:'+v.bg+'">'+ln+'<b style="width:36%;background:'+v.soft+';border-radius:99px 99px 4px 4px"></b></span>';
-  if(k==="moderne")return '<span class="mini" style="background:'+v.bg+';flex-direction:column"><b style="height:7px;width:70%;background:'+i+';border-radius:2px"></b><b style="flex:1;background:'+v.soft+';border-radius:4px"></b></span>';
-  if(k==="elegant")return '<span class="mini" style="background:'+v.bg+';flex-direction:column;align-items:center"><b style="height:6px;width:50%;background:'+i+'"></b><b style="flex:1;width:60%;background:'+v.soft+';outline:1px solid '+i+';outline-offset:2px"></b></span>';
-  return '<span class="mini" style="background:'+v.soft2+';border:2px solid '+i+'">'+ln+'<b style="width:34px;height:34px;align-self:center;border-radius:50%;background:'+v.soft+';border:2px solid '+i+'"></b></span>';}
-function palSw(k,i){var v=pal(k,i);return '<span class="pal" aria-hidden="true"><i style="background:'+v.bg+'"></i><i style="background:'+v.accent+'"></i><i style="background:'+v.soft+'"></i><i style="background:'+v.ink+'"></i></span>';}
-function laySw(k){var a="#EC6A33",i="#2E1A14",s="#F3D9A4",b;
-  if(k==="a")b='<b style="left:8%;top:30%;width:38%;height:8px;background:'+i+'"></b><b style="left:8%;top:50%;width:26%;height:5px;background:'+i+';opacity:.4"></b><b style="left:8%;top:66%;width:16%;height:7px;background:'+a+'"></b><b style="right:8%;top:14%;width:36%;height:72%;background:'+s+'"></b>';
-  else if(k==="b")b='<b style="inset:0;background:'+s+';border-radius:0"></b><b style="left:8%;bottom:12%;width:50%;height:46%;background:#FFFBF0"></b><b style="left:13%;bottom:40%;width:34%;height:6px;background:'+i+'"></b><b style="left:13%;bottom:22%;width:14%;height:7px;background:'+a+'"></b>';
-  else b='<b style="left:8%;top:14%;width:36%;height:72%;background:'+s+'"></b><b style="right:8%;top:30%;width:38%;height:8px;background:'+i+'"></b><b style="right:20%;top:50%;width:26%;height:5px;background:'+i+';opacity:.4"></b><b style="right:30%;top:66%;width:16%;height:7px;background:'+a+'"></b>';
-  return '<span class="lay" aria-hidden="true">'+b+'</span>';}
-function opt(group,key,o,pressed){
-  var sw=group==="style"?mini(key):group==="palette"?palSw(state.style,+key):group==="layout"?laySw(key):o.sw?'<span class="sw" aria-hidden="true">'+o.sw.map(function(c){return '<i style="background:'+c+'"></i>';}).join("")+'</span>':"";
-  return '<button type="button" class="opt" data-group="'+group+'" data-key="'+key+'" aria-pressed="'+(pressed?"true":"false")+'">'+sw+esc(o.label)+(o.sub?'<small>'+esc(o.sub)+'</small>':"")+'</button>';
-}
-function buildOptions(){
-  var g=document.querySelector('[data-group="metier"].opts');
-  g.innerHTML=Object.keys(METIERS).map(function(k){return opt("metier",k,METIERS[k],state.metier===k);}).join("");
-  g=document.querySelector('[data-group="style"].opts');
-  g.innerHTML=Object.keys(STYLES).map(function(k){return opt("style",k,STYLES[k],state.style===k);}).join("");
-  g=document.querySelector('[data-group="actions"].opts');
-  g.innerHTML=Object.keys(ACTIONS).map(function(k){return opt("actions",k,ACTIONS[k],state.actions.indexOf(k)>-1);}).join("");
-  buildAcc(); buildColors(); buildFinish();
-}
-function pal(k,i){var base=STYLES[k].v,o={};Object.keys(base).forEach(function(x){o[x]=base[x];});var p=PALETTES[k][i||0][1];Object.keys(p).forEach(function(x){o[x]=p[x];});return o;}
-function buildFinish(){
-  var g=document.querySelector('[data-group="layout"].opts');
-  g.innerHTML=Object.keys(LAYOUTS).map(function(k){return opt("layout",k,LAYOUTS[k],state.layout===k);}).join("");
-  g=document.querySelector('[data-group="palette"].opts');
-  g.innerHTML=PALETTES[state.style].map(function(p,i){return opt("palette",String(i),{label:p[0]},!state.color&&state.palette===i);}).join("");
-}
-function buildColors(){
-  var g=document.getElementById("colors");
-  g.innerHTML=COLORS.map(function(c){return '<button type="button" data-color="'+c+'" style="background:'+c+'" aria-label="Couleur '+c+'" aria-pressed="'+(state.color===c?"true":"false")+'"></button>';}).join("")+(state.color?'<button type="button" class="reset" data-color="">Revenir à la palette</button>':'');
-}
-function m(){return METIERS[state.metier||"autre"];}
-function villeTxt(){return state.ville.trim()||"votre ville";}
-function nomTxt(){return state.nom.trim()||"Votre entreprise";}
-function accText(i){var t=m().acc[i];if(!state.ville.trim())return t.replace(" à {ville}"," près de chez vous").replace("{ville}","votre ville");return t.replace("{ville}",state.ville.trim());}
-function buildAcc(){
-  var g=document.querySelector('[data-group="accroche"].opts');
-  g.innerHTML=m().acc.map(function(_,i){return opt("accroche",String(i),{label:accText(i)},!state.customAcc&&state.acc===i);}).join("");
-}
-function headline(){return state.customAcc.trim()||accText(state.acc);}
-
-function recKey(){var a=state.actions;if(a.indexOf("reserver")>-1||a.indexOf("commander")>-1)return "surmesure";if(a.indexOf("galerie")>-1||a.length>=3)return "pro";return "essentiel";}
-function eur(n){return n.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g," ")+" €";}
-function buildOffers(){
-  var rk=recKey(),A=state.actions,needOnline=A.indexOf("reserver")>-1||A.indexOf("commander")>-1;
-  if(!state.offer)state.offer=rk;
-  document.getElementById("offers").innerHTML=Object.keys(OFFERS).map(function(k){var o=OFFERS[k],tags="";
-    if(k==="surmesure")tags+='<span class="tagb best">Le plus complet</span>';
-    if(k===rk)tags+='<span class="tagb">Conseillé pour vous</span>';
-    var note=(needOnline&&k!=="surmesure")?'<span class="note">Sans la '+(A.indexOf("reserver")>-1?"réservation":"commande")+' en ligne (incluse dans Sur-mesure).</span>':"";
-    return '<button type="button" class="offer" role="radio" data-offer="'+k+'" aria-checked="'+(state.offer===k?"true":"false")+'">'+tags+'<strong>'+esc(o.name)+'</strong><span class="pr">'+eur(o.price)+'</span><p><b>Formule '+esc(o.formule)+'.</b> '+esc(o.txt)+'</p>'+note+'</button>';}).join("");
-  document.getElementById("host").innerHTML=Object.keys(HOSTING).map(function(k){var h=HOSTING[k];
-    return '<button type="button" role="radio" data-host="'+k+'" aria-checked="'+(state.hosting===k?"true":"false")+'"><span>'+esc(h.label)+'<small>'+esc(h.sub)+'</small></span><b>'+(h.price?h.price+" €/mois":"")+'</b></button>';}).join("");
-  var o=OFFERS[state.offer],h=HOSTING[state.hosting];
-  document.getElementById("total").innerHTML='<strong>'+eur(o.price)+'</strong> pour la création'+(h.price?' <strong>+ '+h.price+' €/mois</strong> d’hébergement et maintenance (sans engagement)':'')+'<br><span style="font-size:13px">Rien à payer maintenant : je vous recontacte sous 48 h pour valider ensemble. Acompte de 30 % au lancement. TVA non applicable.</span>';
-  document.getElementById("next").textContent=state.offer==="essentiel"?"Commander ce site →":state.offer==="pro"?"Commander et personnaliser →":"Demander mon site sur-mesure →";
-}
-function recommend(){
-  var a=state.actions, S=STYLES[state.style].label;
-  if(a.indexOf("reserver")>-1||a.indexOf("commander")>-1) return {name:"Sur-mesure",price:"1 290 €",why:"Vous voulez que vos clients puissent réserver ou commander en ligne : c’est inclus dans Sur-mesure, avec un design 100 % unique créé pour vous et les textes rédigés.",alt:"Sans la réservation en ligne, ce style « "+S+" » existe aussi en Pro à 890 €."};
-  if(a.indexOf("galerie")>-1||a.length>=3) return {name:"Pro",price:"890 €",why:"Plusieurs pages pour présenter vos services et vos réalisations, avec le style « "+S+" » adapté à vos couleurs, plus votre fiche Google.",alt:"Envie d’un design 100 % unique ? C’est la formule Sur-mesure, à 1 290 €."};
-  return {name:"Essentiel",price:"490 €",why:"Une page claire avec l’essentiel pour être trouvé et contacté, dans le style « "+S+" » à vos couleurs.",alt:"Besoin de plus de pages ou d’un design 100 % unique ? Voir Pro (890 €) et Sur-mesure (1 290 €)."};
-}
 
 var ILL={
  artisan:'<path d="M22 70l40-40" stroke-width="10"/><path d="M50 14l22 22 10-10L60 4z" fill="currentColor"/><path d="M60 78l18-18 14 14-18 18z"/><circle cx="26" cy="74" r="6" fill="currentColor"/>',
@@ -587,142 +665,413 @@ var ILL={
  boutique:'<path d="M18 34h64l-6 56H24z" fill="currentColor" fill-opacity=".18"/><path d="M18 34h64l-6 56H24z"/><path d="M36 42V26a14 14 0 0 1 28 0v16"/>',
  autre:'<path d="M50 8l11 26 28 3-21 19 6 28-24-14-24 14 6-28L11 37l28-3z" fill="currentColor" fill-opacity=".18"/><path d="M50 8l11 26 28 3-21 19 6 28-24-14-24 14 6-28L11 37l28-3z"/>'
 };
-function illu(){return '<svg class="ill" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ILL[state.metier]||(state.metier==="liberal"?ILL.autre:state.metier==="boulangerie"?ILL.boulangerie:state.metier==="beaute"?ILL.beaute:ILL.artisan))+'</svg>';}
-function logo(){if(state.logo)return '<img src="'+state.logo+'" alt="">';return '<svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="'+({chaleureux:18,moderne:8,elegant:0,peps:12}[state.style]||10)+'" fill="var(--accent)"/><text x="20" y="27" text-anchor="middle" font-size="18" font-weight="800" fill="var(--onaccent)" font-family="sans-serif">'+esc(nomTxt().charAt(0).toUpperCase())+'</text></svg>';}
-function render(){
-  var st=STYLES[state.style].v, site=document.getElementById("site"), mt=m(), A=state.actions;
-  st=pal(state.style,state.palette);
-  site.className="site st-"+state.style+" lay-"+state.layout;
-  Object.keys(st).forEach(function(k){site.style.setProperty("--"+k,st[k]);});
-  if(state.color){site.style.setProperty("--accent",state.color);site.style.setProperty("--onaccent",onColor(state.color));}
-  var btns=A.filter(function(a){return ACTIONS[a].btn;});
-  var menu=["Accueil","Services"];
-  if(A.indexOf("galerie")>-1) menu.push(mt.galMenu);
-  if(A.indexOf("reserver")>-1) menu.push("Réserver");
-  if(A.indexOf("horaires")>-1) menu.push("Horaires");
-  menu.push("Contact");
-  var ctaHtml=btns.length?btns.slice(0,2).map(function(b,i){return '<span class="s-btn'+(i?" alt":"")+'">'+esc(ACTIONS[b].btn)+'</span>';}).join(""):'<span class="s-btn">Nous contacter</span>';
-  var h='';
-  h+='<header class="s-head"><span class="brand">'+logo()+esc(nomTxt())+'</span><nav class="s-menu">'+menu.map(function(x){return '<span>'+esc(x)+'</span>';}).join("")+'</nav>'+(btns[0]?'<span class="s-btn">'+esc(ACTIONS[btns[0]].btn)+'</span>':'')+'<span class="burger" aria-hidden="true"><svg width="18" height="14" viewBox="0 0 18 14"><path d="M1 1h16M1 7h16M1 13h16" class="st-i" stroke-width="2.4" stroke-linecap="round"/></svg></span></header>';
-  var intro=esc(nomTxt())+(state.ville.trim()?", à "+esc(state.ville.trim())+" et alentours. ":", près de chez vous. ")+esc(mt.intro);
-  var img='<div class="s-img" aria-hidden="true">'+(state.photo?'<img class="photo" src="'+state.photo+'" alt="">':scene())+'<span class="s-badge">'+esc(mt.badge)+'</span></div>';
-  if(state.style==="moderne"){
-    h+='<section class="s-hero"><div class="s-hero-txt"><span class="s-eyebrow">'+esc(mt.tag)+' — '+esc(villeTxt())+'</span><h1>'+esc(headline())+'</h1><p>'+intro+'</p><div class="s-ctas">'+ctaHtml+'</div></div>'+img+
-       '<div class="s-stats">'+mt.stats.map(function(x){return '<div><strong>'+esc(x[0])+'</strong>'+esc(x[1])+'</div>';}).join("")+'</div></section>';
-  } else if(state.style==="elegant"){
-    h+='<section class="s-hero"><div class="s-hero-txt"><span class="s-eyebrow">'+esc(mt.tag)+' · '+esc(villeTxt())+'</span><h1>'+esc(headline())+'</h1><p>'+intro+'</p><div class="s-ctas">'+ctaHtml+'</div></div>'+img+'</section>';
-  } else {
-    h+='<section class="s-hero"><div class="s-hero-txt"><span class="s-tag">'+esc(mt.tag)+' · '+esc(villeTxt())+'</span><h1>'+esc(headline())+'</h1><p>'+intro+'</p><div class="s-ctas">'+ctaHtml+'</div></div>'+img+'</section>';
-  }
-  h+='<section class="s-sec s-alt"><div class="s-sec-head"><h2>'+esc(mt.servTitle)+'</h2></div><div class="s-cards">'+mt.services.map(function(x,i){return '<div class="s-card"><i>'+(state.style==="moderne"?"0"+(i+1):(i+1))+'</i><strong>'+esc(x[0])+'</strong><span>'+esc(x[1])+'</span></div>';}).join("")+'</div></section>';
-  if(A.indexOf("galerie")>-1){h+='<section class="s-sec"><div class="s-sec-head"><h2>'+esc(mt.gal)+'</h2></div><div class="s-gal">'+mt.galItems.map(function(g){return '<div>'+illu()+esc(g)+'</div>';}).join("")+'</div></section>';}
-  if(A.indexOf("reserver")>-1||A.indexOf("commander")>-1){
-    var res=A.indexOf("reserver")>-1;
-    h+='<section class="s-sec s-alt"><div class="s-sec-head"><h2>'+(res?"Réservez en ligne":"Commandez, on prépare")+'</h2></div><div class="s-slots">'+(res?["Mar. 10 h","Mar. 14 h 30","Mer. 9 h","Jeu. 16 h","Sam. 11 h"]:["Demain 7 h","Demain 9 h","Demain 12 h","Samedi 8 h"]).map(function(t,i){return '<span'+(i===1?' class="on"':'')+'>'+t+'</span>';}).join("")+'</div></section>';
-  }
-  h+='<section class="s-sec s-whysec"><div class="s-why">'+mt.stats.map(function(x){return '<div><strong>'+esc(x[0])+'</strong>'+esc(x[1])+'</div>';}).join("")+'</div></section>';
-  h+='<section class="s-sec" style="padding-top:0"><div class="s-reviews"><span class="s-stars">★★★★★</span><span>Vos avis Google s’afficheront ici</span></div></section>';
-  if(A.indexOf("horaires")>-1){h+='<section class="s-sec" style="padding-top:0"><div class="s-sec-head"><h2>Horaires &amp; zone d’intervention</h2></div><div class="s-info"><div class="s-hours">'+mt.hours.map(function(x){return '<div><span>'+x[0]+'</span><strong>'+x[1]+'</strong></div>';}).join("")+'</div><div class="s-map" aria-hidden="true"><b></b><span>'+esc(villeTxt())+'</span></div></div></section>';}
-  h+='<section class="s-sec s-alt"><div class="s-sec-head"><h2>Contact</h2></div><div class="s-contact"><div class="s-coord"><span><i></i>06 •• •• •• ••</span><span><i></i>contact@'+esc(slug(state.nom))+'.fr</span><span><i></i>'+esc(villeTxt())+'</span></div><div class="s-form" aria-hidden="true"><div>Votre nom</div><div>Votre téléphone</div><div class="big">Votre message</div><span class="s-btn" style="align-self:flex-start">Envoyer</span></div></div></section>';
-  h+='<div class="s-cta"><h2>'+esc(mt.ctaTitle)+'</h2>'+(btns[0]?'<span class="s-btn">'+esc(ACTIONS[btns[0]].btn)+'</span>':'<span class="s-btn">Nous contacter</span>')+'</div>';
-  h+='<footer class="s-foot"><span>© '+esc(nomTxt())+' — '+esc(villeTxt())+'</span><span>Site réalisé par Nomly</span></footer>';
-  site.innerHTML=h;
-  document.getElementById("url").textContent=slug(state.nom)+".fr";
-}
 
-function showStep(){
-  document.querySelectorAll(".step").forEach(function(s){s.classList.toggle("on",+s.dataset.step===state.step);});
-  document.querySelectorAll(".progress span").forEach(function(s,i){s.classList.toggle("on",i<=Math.min(state.step,5));});
-  var prev=document.getElementById("prev"),next=document.getElementById("next");
-  prev.style.visibility=state.step===0?"hidden":"visible";
-  next.disabled=(state.step===0&&!state.metier);
-  if(state.step===4){buildAcc();}
-  if(state.step===5){buildFinish();buildColors();}
-  if(state.step===LAST){buildOffers();
-  } else next.textContent=state.step===5?"Voir mon site →":"Suivant →";
-  var q=document.getElementById("quiz");
-  if(q.getBoundingClientRect().top<0) q.scrollIntoView({behavior:"smooth"});
-}
+var FORM_KEY="0ad4bbaf-2c34-49f8-b075-f9c4b1a5aee3";
+var ACTIONS={
+ appeler:{label:"M’appeler",sub:"Bouton d’appel direct",btn:"Appeler"},
+ devis:{label:"Demander un devis",sub:"Formulaire de contact",btn:"Demander un devis"},
+ reserver:{label:"Réserver / prendre RDV",sub:"Créneaux en ligne",btn:"Réserver"},
+ commander:{label:"Commander en ligne",sub:"Click & collect, plats, produits",btn:"Commander"},
+ venir:{label:"Venir sur place",sub:"Adresse et itinéraire",btn:"Itinéraire"}
+};
+var FONTS={
+ auto:{label:"Celle du style",sub:"Recommandé",f:null},
+ fraunces:{label:"Fraunces",sub:"Chaleureuse",f:"'Fraunces',serif"},
+ manrope:{label:"Manrope",sub:"Moderne",f:"'Manrope',sans-serif"},
+ cormorant:{label:"Cormorant",sub:"Élégante",f:"'Cormorant Garamond',serif"},
+ bagel:{label:"Bagel",sub:"Ludique",f:"'Bagel Fat One',sans-serif"},
+ dmsans:{label:"DM Sans",sub:"Simple",f:"'DM Sans',sans-serif"}
+};
+var RADIUS={auto:{label:"Celles du style",sub:"Recommandé"},carre:{label:"Droites",sub:"Angles nets"},doux:{label:"Douces",sub:"Légèrement arrondies"},rond:{label:"Rondes",sub:"Très arrondies"}};
+var LAYOUTS={a:{label:"Classique",sub:"Texte et image côte à côte"},b:{label:"Grande image",sub:"Votre photo en plein écran"},c:{label:"Image à gauche",sub:"Services en liste"}};
+var SECDEF={
+ services:{label:"Services",sub:"Ce que vous proposez",menu:"Services"},
+ about:{label:"Qui sommes-nous",sub:"Votre histoire, votre façon de travailler",menu:"À propos"},
+ gallery:{label:"Galerie",sub:"Vos réalisations, produits ou plats en photos",menu:"Galerie"},
+ prices:{label:"Tarifs",sub:"Vos prix, clairement affichés",menu:"Tarifs"},
+ reviews:{label:"Avis clients",sub:"Vos avis Google mis en avant",menu:"Avis"},
+ booking:{label:"Réservation / commande",sub:"Liée à votre bouton « Réserver » ou « Commander »",menu:"Réserver"},
+ hours:{label:"Horaires et accès",sub:"Horaires, adresse et carte",menu:"Horaires"},
+ faq:{label:"Questions fréquentes",sub:"Les réponses aux questions qu’on vous pose",menu:"FAQ"},
+ contact:{label:"Contact",sub:"Toujours présent, en bas de page",menu:"Contact",fixed:true}
+};
+var OFFERS={
+ essentiel:{name:"Ce site, en 1 page",formule:"Essentiel",price:490,txt:"Exactement ce que vous voyez, sur une page, avec vos textes, photos et coordonnées. En ligne en 1 semaine."},
+ pro:{name:"Ce site, en plusieurs pages",formule:"Pro",price:890,txt:"Jusqu’à 5 pages, votre style ajusté à votre image, référencement local et fiche Google. En ligne en 2 semaines."},
+ surmesure:{name:"Un site 100 % unique",formule:"Sur-mesure",price:1290,txt:"Un design créé de A à Z pour vous, jusqu’à 8 pages, réservation ou commande en ligne, textes rédigés pour vous."}
+};
+var HOSTING={
+ serenite:{label:"Sérénité",price:29,sub:"Hébergement, nom de domaine, sauvegardes, sécurité, 1 petite modification par mois"},
+ croissance:{label:"Croissance",price:59,sub:"Tout Sérénité + 1 h de modifications par mois + rapport de visites"},
+ aucun:{label:"Je m’occupe moi-même de l’hébergement",price:0,sub:"Vous avez déjà un hébergeur : je vous remets les fichiers du site"}
+};
+var CHAP=["Votre entreprise","Votre entreprise","Votre entreprise","Le look","Le look","Le look","Vos pages","Vos textes","Vos textes","Vos photos","Infos pratiques","Votre formule","Envoi"];
+var NOEL=!!document.querySelector('link[href="noel.css"]')&&new Date()<new Date(2026,11,26);
+var NSTEPS=11, LAST=11, ORDER=12, THANKS=13;
+var VISUAL=["menuisier","peintre","macon","paysagiste","beaute","restaurant","boutique","boulangerie"];
 
-document.addEventListener("click",function(e){
-  var b=e.target.closest(".opt"); if(!b) return;
-  var g=b.dataset.group,k=b.dataset.key;
-  if(g==="metier"){state.metier=k;state.acc=0;}
-  else if(g==="style"){state.style=k;state.palette=0;}
-  else if(g==="layout"){state.layout=k;}
-  else if(g==="palette"){state.palette=+k;state.color=null;buildColors();}
-  else if(g==="actions"){state.offer=null;var i=state.actions.indexOf(k);if(i>-1)state.actions.splice(i,1);else state.actions.push(k);}
-  else if(g==="accroche"){state.acc=+k;state.customAcc="";document.getElementById("f-accroche").value="";}
-  document.querySelectorAll('.opt[data-group="'+g+'"]').forEach(function(x){
-    var on=g==="layout"?x.dataset.key===state.layout:g==="palette"?(!state.color&&+x.dataset.key===state.palette):g==="actions"?state.actions.indexOf(x.dataset.key)>-1:g==="accroche"?(!state.customAcc&&+x.dataset.key===state.acc):(x.dataset.key===(g==="metier"?state.metier:state.style));
-    x.setAttribute("aria-pressed",on?"true":"false");
-  });
-  render(); showStep();
-  if(g==="metier"&&state.step===0){setTimeout(function(){if(state.step===0){state.step=1;showStep();setTimeout(function(){document.getElementById("f-nom").focus();},50);}},280);}
+var state={step:0,metier:null,nom:"",ville:"",logo:null,actions:["appeler","devis"],style:"chaleureux",palette:0,color:null,font:"auto",radius:"auto",layout:"a",
+  sections:[],acc:0,customAcc:"",about:"",services:[],photo:null,gallery:[],hours:[],tel:"",mail:"",adr:"",zone:"",offer:null,hosting:"serenite",touched:{},sent:false};
+var SHARE=["metier","nom","ville","actions","style","palette","color","font","radius","layout","sections","acc","customAcc","about","services","hours","tel","mail","adr","zone","offer","hosting","touched"];
+
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function slug(s){return (s||"votre-entreprise").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"votre-entreprise";}
+function eur(n){return n.toLocaleString("fr-FR").replace(/ | /g," ")+" €";}
+function m(){return METIERS[state.metier||"autre"];}
+function villeTxt(){return state.ville.trim()||"votre ville";}
+function nomTxt(){return state.nom.trim()||"Votre entreprise";}
+function has(a){return state.actions.indexOf(a)>-1;}
+function needBooking(){return has("reserver")||has("commander");}
+function secOn(k){if(k==="booking")return needBooking();var s=state.sections.filter(function(x){return x.k===k;})[0];return !!(s&&s.on);}
+function onSecs(){return state.sections.filter(function(s){return s.k==="booking"?needBooking():s.on;}).map(function(s){return s.k;});}
+
+/* ---------- valeurs par défaut selon l'activité ---------- */
+function defaultSections(k){var vis=VISUAL.indexOf(k)>-1;
+  return [{k:"services",on:true},{k:"about",on:true},{k:"gallery",on:vis},{k:"prices",on:k==="beaute"||k==="restaurant"},{k:"reviews",on:true},{k:"booking",on:true},{k:"hours",on:true},{k:"faq",on:false},{k:"contact",on:true}];}
+function applyMetier(k){state.metier=k;state.acc=0;var mt=m();
+  if(!state.touched.services) state.services=mt.services.map(function(x){return {t:x[0],d:x[1],p:""};});
+  if(!state.touched.hours) state.hours=mt.hours.map(function(x){return [x[0],x[1]];});
+  if(!state.touched.sections) state.sections=defaultSections(k);
+  if(!state.touched.actions){state.actions=k==="restaurant"?["reserver","appeler","venir"]:k==="beaute"||k==="liberal"?["reserver","appeler"]:k==="boutique"||k==="boulangerie"?["venir","appeler"]:["appeler","devis"];}
+  if(!state.touched.about) state.about="";
+}
+function aboutSuggest(){var mt=m(),n=nomTxt(),v=state.ville.trim();
+  return n+(v?", c’est une entreprise installée à "+v+".":", c’est une entreprise près de chez vous.")+" "+mt.intro+"\nNotre priorité : un travail soigné, des conseils honnêtes et une vraie disponibilité pour chacun de nos clients.";}
+function accText(i){var t=m().acc[i];if(!state.ville.trim())return t.replace(" à {ville}"," près de chez vous").replace("{ville}","votre ville");return t.replace("{ville}",state.ville.trim());}
+function headline(){return state.customAcc.trim()||accText(state.acc);}
+
+/* ---------- options (boutons) ---------- */
+function mini(k){var v=STYLES[k].v,a=v.accent,i=v.ink;
+  var ln='<span class="ln"><b style="background:'+i+'"></b><b style="background:'+i+';opacity:.4"></b><b style="background:'+a+'"></b></span>';
+  if(k==="chaleureux")return '<span class="mini" style="background:'+v.bg+'">'+ln+'<b style="width:36%;background:'+v.soft+';border-radius:99px 99px 4px 4px"></b></span>';
+  if(k==="moderne")return '<span class="mini" style="background:'+v.bg+';flex-direction:column"><b style="height:7px;width:70%;background:'+i+';border-radius:2px"></b><b style="flex:1;background:'+v.soft+';border-radius:4px"></b></span>';
+  if(k==="elegant")return '<span class="mini" style="background:'+v.bg+';flex-direction:column;align-items:center"><b style="height:6px;width:50%;background:'+i+'"></b><b style="flex:1;width:60%;background:'+v.soft+';outline:1px solid '+i+';outline-offset:2px"></b></span>';
+  return '<span class="mini" style="background:'+v.soft2+';border:2px solid '+i+'">'+ln+'<b style="width:34px;height:34px;align-self:center;border-radius:50%;background:'+v.soft+';border:2px solid '+i+'"></b></span>';}
+function pal(k,i){var base=STYLES[k].v,o={};Object.keys(base).forEach(function(x){o[x]=base[x];});var p=PALETTES[k][i||0][1];Object.keys(p).forEach(function(x){o[x]=p[x];});return o;}
+function palSw(k,i){var v=pal(k,i);return '<span class="pal" aria-hidden="true"><i style="background:'+v.bg+'"></i><i style="background:'+v.accent+'"></i><i style="background:'+v.soft+'"></i><i style="background:'+v.ink+'"></i></span>';}
+function laySw(k){var a="#EC6A33",i="#2E1A14",s="#F3D9A4",b;
+  if(k==="a")b='<b style="left:8%;top:30%;width:38%;height:8px;background:'+i+'"></b><b style="left:8%;top:50%;width:26%;height:5px;background:'+i+';opacity:.4"></b><b style="left:8%;top:66%;width:16%;height:7px;background:'+a+'"></b><b style="right:8%;top:14%;width:36%;height:72%;background:'+s+'"></b>';
+  else if(k==="b")b='<b style="inset:0;background:'+s+';border-radius:0"></b><b style="left:8%;bottom:12%;width:50%;height:46%;background:#FFFBF0"></b><b style="left:13%;bottom:40%;width:34%;height:6px;background:'+i+'"></b><b style="left:13%;bottom:22%;width:14%;height:7px;background:'+a+'"></b>';
+  else b='<b style="left:8%;top:14%;width:36%;height:72%;background:'+s+'"></b><b style="right:8%;top:30%;width:38%;height:8px;background:'+i+'"></b><b style="right:20%;top:50%;width:26%;height:5px;background:'+i+';opacity:.4"></b><b style="right:30%;top:66%;width:16%;height:7px;background:'+a+'"></b>';
+  return '<span class="lay" aria-hidden="true">'+b+'</span>';}
+function opt(group,key,o,pressed,extraStyle){
+  var sw=group==="style"?mini(key):group==="palette"?palSw(state.style,+key):group==="layout"?laySw(key):"";
+  return '<button type="button" class="opt" data-group="'+group+'" data-key="'+key+'" aria-pressed="'+(pressed?"true":"false")+'"'+(extraStyle?' style="'+extraStyle+'"':'')+'>'+sw+esc(o.label)+(o.sub?'<small>'+esc(o.sub)+'</small>':"")+'</button>';}
+function fill(group,html){var g=document.querySelector('.opts[data-group="'+group+'"]');if(g)g.innerHTML=html;}
+function buildOpts(){
+  fill("metier",Object.keys(METIERS).map(function(k){return opt("metier",k,METIERS[k],state.metier===k);}).join(""));
+  fill("actions",Object.keys(ACTIONS).map(function(k){return opt("actions",k,ACTIONS[k],has(k));}).join(""));
+  fill("style",Object.keys(STYLES).map(function(k){return opt("style",k,STYLES[k],state.style===k);}).join(""));
+  fill("palette",PALETTES[state.style].map(function(p,i){return opt("palette",String(i),{label:p[0]},!state.color&&state.palette===i);}).join(""));
+  var deff=(STYLES[state.style].v.fd||"").split(",")[0];
+  fill("font",Object.keys(FONTS).map(function(k){var f=FONTS[k].f||STYLES[state.style].v.fd;return opt("font",k,FONTS[k],state.font===k,"font-family:"+f.replace(/"/g,"'")+(k==="bagel"||(k==="auto"&&state.style==="peps")?";font-weight:400":""));}).join(""));
+  fill("radius",Object.keys(RADIUS).map(function(k){return opt("radius",k,RADIUS[k],state.radius===k);}).join(""));
+  fill("layout",Object.keys(LAYOUTS).map(function(k){return opt("layout",k,LAYOUTS[k],state.layout===k);}).join(""));
+  fill("accroche",m().acc.map(function(_,i){return opt("accroche",String(i),{label:accText(i)},!state.customAcc&&state.acc===i);}).join(""));
+  buildColors();
+}
+function buildColors(){
+  $("colors").innerHTML=COLORS.map(function(c){return '<button type="button" data-color="'+c+'" style="background:'+c+'" aria-label="Couleur '+c+'" aria-pressed="'+(state.color===c?"true":"false")+'"></button>';}).join("")+(state.color?'<button type="button" class="reset" data-color="">Revenir à la palette</button>':'');
+  if(state.color)$("f-color").value=state.color;
+}
+/* rubriques */
+function buildSecs(){
+  var list=state.sections.filter(function(s){return s.k!=="booking"||needBooking();});
+  $("secs").innerHTML=list.map(function(s,i){var d=SECDEF[s.k],on=s.k==="booking"?true:s.on,fixed=d.fixed||s.k==="booking";
+    var upOk=i>0&&!d.fixed,dnOk=i<list.length-1&&!d.fixed&&!(list[i+1]&&SECDEF[list[i+1].k].fixed);
+    return '<li class="'+(on?"on":"")+(d.fixed?" fixed":"")+'" data-k="'+s.k+'"><span class="sname">'+esc(d.label)+'<small>'+esc(d.sub)+'</small></span>'+
+      (d.fixed?'':'<button type="button" data-mv="-1" aria-label="Monter '+esc(d.label)+'"'+(upOk?'':' disabled')+'>↑</button><button type="button" data-mv="1" aria-label="Descendre '+esc(d.label)+'"'+(dnOk?'':' disabled')+'>↓</button>')+
+      (fixed?'':'<button type="button" class="tg" data-tg="1" aria-pressed="'+(on?"true":"false")+'">'+(on?"Affichée":"Masquée")+'</button>')+'</li>';}).join("");
+}
+$("secs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var li=b.closest("li"),k=li.dataset.k;state.touched.sections=true;
+  var idx=state.sections.findIndex(function(s){return s.k===k;});
+  if(b.dataset.tg){state.sections[idx].on=!state.sections[idx].on;}
+  else if(b.dataset.mv){var dir=+b.dataset.mv,j=idx+dir;
+    while(j>=0&&j<state.sections.length&&state.sections[j].k==="booking"&&!needBooking())j+=dir;
+    if(j<0||j>=state.sections.length||SECDEF[state.sections[j].k].fixed)return;
+    var t=state.sections[idx];state.sections[idx]=state.sections[j];state.sections[j]=t;}
+  buildSecs();render();
+  var nb=$("secs").querySelector('li[data-k="'+k+'"] button[data-'+(b.dataset.tg?"tg":"mv")+'="'+(b.dataset.tg||b.dataset.mv)+'"]');if(nb&&!nb.disabled)nb.focus();
 });
-document.getElementById("colors").addEventListener("click",function(e){
-  var b=e.target.closest("button"); if(!b) return;
-  state.color=b.dataset.color||null; buildColors(); buildFinish(); render();
-});
-function bindUpload(inputId,thumbId,rmId,key){
-  var inp=document.getElementById(inputId),th=document.getElementById(thumbId),rm=document.getElementById(rmId);
-  inp.addEventListener("change",function(){
-    var f=inp.files&&inp.files[0]; if(!f||!/^image\//.test(f.type)) return;
-    var rd=new FileReader(); rd.onload=function(){state[key]=rd.result;th.src=rd.result;th.style.display="block";rm.style.display="inline";render();}; rd.readAsDataURL(f);
-  });
+/* services */
+function buildSvc(){
+  $("svc-list").innerHTML=state.services.map(function(s,i){return '<div class="svc" data-i="'+i+'"><input data-f="t" maxlength="40" value="'+esc(s.t)+'" aria-label="Nom du service '+(i+1)+'" placeholder="Nom du service"><input data-f="p" maxlength="18" value="'+esc(s.p)+'" aria-label="Prix du service '+(i+1)+'" placeholder="Prix"><button type="button" class="del" aria-label="Supprimer ce service">×</button><textarea data-f="d" rows="2" maxlength="140" aria-label="Description du service '+(i+1)+'" placeholder="Une phrase pour le décrire">'+esc(s.d)+'</textarea></div>';}).join("");
+  $("svc-add").disabled=state.services.length>=6;
+}
+$("svc-list").addEventListener("input",function(e){var f=e.target.dataset.f;if(!f)return;var i=+e.target.closest(".svc").dataset.i;state.services[i][f]=e.target.value;state.touched.services=true;render();});
+$("svc-list").addEventListener("click",function(e){if(!e.target.classList.contains("del"))return;var i=+e.target.closest(".svc").dataset.i;state.services.splice(i,1);state.touched.services=true;buildSvc();render();});
+$("svc-add").addEventListener("click",function(){if(state.services.length>=6)return;state.services.push({t:"",d:"",p:""});state.touched.services=true;buildSvc();var ins=$("svc-list").querySelectorAll('input[data-f="t"]');ins[ins.length-1].focus();render();});
+/* horaires */
+function buildHours(){
+  $("hours-ed").innerHTML=state.hours.map(function(h,i){return '<div data-i="'+i+'"><input data-f="0" maxlength="20" value="'+esc(h[0])+'" aria-label="Jours, ligne '+(i+1)+'" placeholder="Lun – Ven"><input data-f="1" maxlength="30" value="'+esc(h[1])+'" aria-label="Horaires, ligne '+(i+1)+'" placeholder="9 h – 18 h"><button type="button" aria-label="Supprimer cette ligne">×</button></div>';}).join("");
+  $("hours-add").disabled=state.hours.length>=7;
+}
+$("hours-ed").addEventListener("input",function(e){var f=e.target.dataset.f;if(f==null)return;var i=+e.target.parentNode.dataset.i;state.hours[i][+f]=e.target.value;state.touched.hours=true;render();});
+$("hours-ed").addEventListener("click",function(e){if(e.target.tagName!=="BUTTON")return;state.hours.splice(+e.target.parentNode.dataset.i,1);state.touched.hours=true;buildHours();render();});
+$("hours-add").addEventListener("click",function(){state.hours.push(["",""]);state.touched.hours=true;buildHours();var r=$("hours-ed").lastElementChild;if(r)r.querySelector("input").focus();});
+
+/* ---------- images ---------- */
+function readImg(file,max,cb){var rd=new FileReader();rd.onload=function(){var im=new Image();im.onload=function(){var k=Math.min(1,max/Math.max(im.width,im.height));if(k===1&&file.size<350000){cb(rd.result);return;}
+  var c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);cb(c.toDataURL(file.type==="image/png"?"image/png":"image/jpeg",.85));};im.onerror=function(){cb(rd.result);};im.src=rd.result;};rd.readAsDataURL(file);}
+function bindUpload(inputId,thumbId,rmId,key,max){
+  var inp=$(inputId),th=$(thumbId),rm=$(rmId);
+  inp.addEventListener("change",function(){var f=inp.files&&inp.files[0];if(!f||!/^image\//.test(f.type))return;
+    readImg(f,max,function(url){state[key]=url;th.src=url;th.style.display="block";rm.style.display="inline";render();});});
   rm.addEventListener("click",function(){state[key]=null;inp.value="";th.style.display="none";rm.style.display="none";render();});
 }
-bindUpload("f-logo","logo-thumb","logo-rm","logo");
-bindUpload("f-photo","photo-thumb","photo-rm","photo");
-document.querySelectorAll(".field input[type=text]").forEach(function(i){i.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();document.getElementById("next").click();}});});
-document.getElementById("restart").addEventListener("click",function(){state.step=2;showStep();});
-document.getElementById("to-finish").addEventListener("click",function(){state.step=5;showStep();});
-document.getElementById("offers").addEventListener("click",function(e){var b=e.target.closest("[data-offer]");if(!b)return;state.offer=b.dataset.offer;buildOffers();});
-document.getElementById("host").addEventListener("click",function(e){var b=e.target.closest("[data-host]");if(!b)return;state.hosting=b.dataset.host;buildOffers();});
-document.getElementById("f-nom").addEventListener("input",function(e){state.nom=e.target.value;render();});
-document.getElementById("f-ville").addEventListener("input",function(e){state.ville=e.target.value;render();});
-document.getElementById("f-accroche").addEventListener("input",function(e){state.customAcc=e.target.value;
-  document.querySelectorAll('.opt[data-group="accroche"]').forEach(function(x){x.setAttribute("aria-pressed",(!state.customAcc&&+x.dataset.key===state.acc)?"true":"false");});render();});
-document.getElementById("prev").addEventListener("click",function(){if(state.step>0){state.step--;showStep();}});
-document.getElementById("next").addEventListener("click",function(){
-  if(state.step===5){openReveal();return;}
-  if(state.step<LAST){state.step++;showStep();return;}
-  var o=OFFERS[state.offer],h=HOSTING[state.hosting];
-  var msg="Bonjour, je souhaite commander mon site créé avec la démo.\nEntreprise : "+nomTxt()+" ("+m().label+") à "+villeTxt()+"\nStyle : "+STYLES[state.style].label+" · Disposition : "+LAYOUTS[state.layout].label+" · Couleurs : "+(state.color?"couleur "+state.color:PALETTES[state.style][state.palette][0])+"\nFonctionnalités : "+state.actions.map(function(a){return ACTIONS[a].label;}).join(", ")+"\nPhrase d’accueil : "+headline()+"\nFormule choisie : "+o.formule+" ("+eur(o.price)+")\nHébergement : "+h.label+(h.price?" ("+h.price+" €/mois)":"");
-  try{sessionStorage.setItem("nomlyDemo",JSON.stringify({nom:state.nom,message:msg}));}catch(err){}
-  window.location.href="index.html#contact";
-});
-function setView(mob){document.getElementById("browser").classList.toggle("mobile",mob);
-  ["v-desk","rv-desk"].forEach(function(id){document.getElementById(id).setAttribute("aria-pressed",mob?"false":"true");});
-  ["v-mob","rv-mob"].forEach(function(id){document.getElementById(id).setAttribute("aria-pressed",mob?"true":"false");});}
-document.getElementById("rv-desk").addEventListener("click",function(){setView(false);});
-document.getElementById("rv-mob").addEventListener("click",function(){setView(true);});
-var rvReturn=null;
-function openReveal(){
-  var br=document.getElementById("browser"),rv=document.getElementById("reveal");
-  document.getElementById("rv-title").textContent="Voici le site de "+nomTxt();
-  if(window.innerWidth<700)setView(true);
-  document.getElementById("rv-stage").appendChild(br);
-  document.getElementById("viewport").scrollTop=0;
-  rv.hidden=false;document.body.classList.add("rv-open");
-  rvReturn=document.activeElement;document.getElementById("rv-go").focus();
-}
-function closeReveal(toStep){
-  var br=document.getElementById("browser"),rv=document.getElementById("reveal");
-  document.querySelector(".stage").appendChild(br);
-  rv.hidden=true;document.body.classList.remove("rv-open");
-  if(typeof toStep==="number"){state.step=toStep;showStep();}
-  var q=document.getElementById("quiz");q.scrollIntoView({behavior:"smooth"});
-  setTimeout(function(){var n=document.getElementById("next");if(n)n.focus({preventScroll:true});},50);
-}
-document.getElementById("rv-go").addEventListener("click",function(){closeReveal(LAST);});
-document.getElementById("rv-back").addEventListener("click",function(){closeReveal(5);});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!document.getElementById("reveal").hidden)closeReveal(5);});
-document.getElementById("to-reveal").addEventListener("click",openReveal);
-document.getElementById("v-desk").addEventListener("click",function(){setView(false);});
-document.getElementById("v-mob").addEventListener("click",function(){setView(true);});
+bindUpload("f-logo","logo-thumb","logo-rm","logo",500);
+bindUpload("f-photo","photo-thumb","photo-rm","photo",1600);
+function buildGal(){$("gal-thumbs").innerHTML=state.gallery.map(function(u,i){return '<span><img src="'+u+'" alt="Photo '+(i+1)+'"><button type="button" data-i="'+i+'" aria-label="Retirer la photo '+(i+1)+'">×</button></span>';}).join("");}
+$("f-gal").addEventListener("change",function(){var fs=[].slice.call(this.files||[]).filter(function(f){return /^image\//.test(f.type);});var inp=this;
+  fs.slice(0,6-state.gallery.length).forEach(function(f){readImg(f,1000,function(u){if(state.gallery.length<6){state.gallery.push(u);buildGal();render();}});});inp.value="";});
+$("gal-thumbs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;state.gallery.splice(+b.dataset.i,1);buildGal();render();});
 
-buildOptions(); render(); showStep();
+/* ---------- rendu du site ---------- */
+function scene(){var k=state.metier||"autre";var sc=SCENES[k]||(k==="macon"?SCENES.artisan:SCENES.autre);return '<svg class="scene" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+sc+'</svg>';}
+function illu(){return '<svg class="ill" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ILL[state.metier]||(state.metier==="liberal"?ILL.autre:ILL.artisan))+'</svg>';}
+function logoHtml(){if(state.logo)return '<img src="'+state.logo+'" alt="">';return '<svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="'+({chaleureux:18,moderne:8,elegant:0,peps:12}[state.style]||10)+'" fill="var(--accent)"/><text x="20" y="27" text-anchor="middle" font-size="18" font-weight="800" fill="var(--onaccent)" font-family="sans-serif">'+esc(nomTxt().charAt(0).toUpperCase())+'</text></svg>';}
+function btnsList(){return state.actions.filter(function(a){return ACTIONS[a]&&ACTIONS[a].btn;});}
+function secHtml(k){var mt=m(),h="";
+  if(k==="services"){var sv=state.services.filter(function(s){return s.t.trim()||s.d.trim();});if(!sv.length)return "";
+    return '<section class="s-sec s-alt"><div class="s-sec-head"><h2>'+esc(mt.servTitle)+'</h2></div><div class="s-cards">'+sv.map(function(x,i){return '<div class="s-card"><i>'+(state.style==="moderne"?"0"+(i+1):(i+1))+'</i><strong>'+esc(x.t||"Votre service")+'</strong><span>'+esc(x.d)+'</span>'+(x.p.trim()?'<span class="pz">'+esc(x.p)+'</span>':'')+'</div>';}).join("")+'</div></section>';}
+  if(k==="about"){var img=state.gallery[1]||state.gallery[0];
+    return '<section class="s-sec"><div class="s-about"><div class="s-about-txt"><h2>Qui sommes-nous ?</h2><p>'+esc(state.about.trim()||aboutSuggest())+'</p></div><div class="s-about-img">'+(img?'<img src="'+img+'" alt="">':scene())+'</div></div></section>';}
+  if(k==="gallery"){var g=state.gallery.length?state.gallery.map(function(u){return '<div><img src="'+u+'" alt=""></div>';}).join(""):mt.galItems.map(function(t){return '<div class="ph">'+illu()+'<span>'+esc(t)+'</span></div>';}).join("");
+    return '<section class="s-sec"><div class="s-sec-head"><h2>'+esc(mt.gal)+'</h2></div><div class="s-gal">'+g+'</div></section>';}
+  if(k==="prices"){var rows=state.services.filter(function(s){return s.t.trim();});if(!rows.length)return "";
+    return '<section class="s-sec s-alt"><div class="s-sec-head"><h2>Nos tarifs</h2></div><div class="s-prices">'+rows.map(function(s){return '<div class="s-price"><strong>'+esc(s.t)+'</strong><b>'+esc(s.p.trim()||"Sur devis")+'</b></div>';}).join("")+'</div></section>';}
+  if(k==="reviews"){return '<section class="s-sec"><div class="s-sec-head"><h2>Ils nous font confiance</h2><span class="s-stars">★★★★★</span></div><div class="s-revs">'+[0,1,2].map(function(i){return '<div class="s-rev"><span class="s-stars">★★★★★</span><i></i><i></i><i class="s"></i><small>Avis Google</small></div>';}).join("")+'</div></section>';}
+  if(k==="booking"){var res=has("reserver");
+    return '<section class="s-sec s-alt"><div class="s-sec-head"><h2>'+(res?"Réservez en ligne":"Commandez, on prépare")+'</h2></div><div class="s-slots">'+(res?["Mar. 10 h","Mar. 14 h 30","Mer. 9 h","Jeu. 16 h","Sam. 11 h"]:["Aujourd’hui 12 h","Aujourd’hui 19 h","Demain 12 h","Samedi 11 h"]).map(function(t,i){return '<span'+(i===1?' class="on"':'')+'>'+t+'</span>';}).join("")+'</div></section>';}
+  if(k==="hours"){var hr=state.hours.filter(function(x){return (x[0]+x[1]).trim();});
+    return '<section class="s-sec"><div class="s-sec-head"><h2>Horaires &amp; accès</h2></div><div class="s-info">'+(hr.length?'<div class="s-hours">'+hr.map(function(x){return '<div><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong></div>';}).join("")+'</div>':'')+'<div class="s-map" aria-hidden="true"><b></b><span>'+esc(state.adr.trim()||villeTxt())+'</span></div></div></section>';}
+  if(k==="faq"){var qs=[["Où vous trouver ?",(state.adr.trim()?state.adr.trim():"À "+villeTxt())+(state.zone.trim()?". Nous intervenons aussi à "+state.zone.trim()+".":".")],
+      ["Comment vous contacter ?","Par téléphone"+(state.tel.trim()?" au "+state.tel.trim():"")+", ou directement depuis ce site : nous répondons rapidement."],
+      [has("devis")?"Le devis est-il gratuit ?":"Faut-il réserver à l’avance ?",has("devis")?"Oui, nos devis sont gratuits et sans engagement.":"C’est conseillé, surtout en fin de semaine : réservez en quelques clics."]];
+    return '<section class="s-sec"><div class="s-sec-head"><h2>Questions fréquentes</h2></div><div class="s-faq">'+qs.map(function(q,i){return '<details'+(i===0?' open':'')+'><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>';}).join("")+'</div></section>';}
+  if(k==="contact"){var tel=state.tel.trim()||"06 •• •• •• ••",mail=state.mail.trim()||("contact@"+slug(state.nom)+".fr");
+    return '<section class="s-sec s-alt"><div class="s-sec-head"><h2>Contact</h2></div><div class="s-contact"><div class="s-coord"><span><i></i>'+esc(tel)+'</span><span><i></i>'+esc(mail)+'</span><span class="adr"><i></i>'+esc(state.adr.trim()||villeTxt())+'</span></div><div class="s-form" aria-hidden="true"><div>Votre nom</div><div>Votre téléphone</div><div class="big">Votre message</div><span class="s-btn" style="align-self:flex-start">Envoyer</span></div></div></section>';}
+  return h;
+}
+function render(){
+  var st=pal(state.style,state.palette),site=$("site"),mt=m(),btns=btnsList();
+  site.className="site st-"+state.style+" lay-"+state.layout+(state.font!=="auto"?" fd-"+state.font:"")+(state.radius!=="auto"?" rd-"+state.radius:"");
+  site.removeAttribute("style");
+  Object.keys(st).forEach(function(k){site.style.setProperty("--"+k,st[k]);});
+  if(state.color){site.style.setProperty("--accent",state.color);site.style.setProperty("--onaccent",onColor(state.color));}
+  if(state.font!=="auto")site.style.setProperty("--fd",FONTS[state.font].f);
+  if(state.radius==="doux")site.style.setProperty("--r","12px");
+  var secs=onSecs();
+  var menu=["Accueil"].concat(secs.filter(function(k){return k!=="contact";}).slice(0,4).map(function(k){return k==="booking"?(has("reserver")?"Réserver":"Commander"):SECDEF[k].menu;})).concat(["Contact"]);
+  var ctaHtml=btns.length?btns.slice(0,2).map(function(b,i){return '<span class="s-btn'+(i?" alt":"")+'">'+esc(ACTIONS[b].btn)+'</span>';}).join(""):'<span class="s-btn">Nous contacter</span>';
+  var h='<header class="s-head"><span class="brand">'+logoHtml()+esc(nomTxt())+'</span><nav class="s-menu">'+menu.map(function(x){return '<span>'+esc(x)+'</span>';}).join("")+'</nav>'+(btns[0]?'<span class="s-btn">'+esc(ACTIONS[btns[0]].btn)+'</span>':'')+'<span class="burger" aria-hidden="true"><svg width="18" height="14" viewBox="0 0 18 14"><path d="M1 1h16M1 7h16M1 13h16" class="st-i" stroke-width="2.4" stroke-linecap="round"/></svg></span></header>';
+  var intro=esc(nomTxt())+(state.ville.trim()?", à "+esc(state.ville.trim())+" et alentours. ":", près de chez vous. ")+esc(mt.intro);
+  var img='<div class="s-img" aria-hidden="true">'+(state.photo?'<img class="photo" src="'+state.photo+'" alt="">':scene())+'<span class="s-badge">'+esc(mt.badge)+'</span></div>';
+  var lab=state.style==="moderne"?'<span class="s-eyebrow">'+esc(mt.tag)+' — '+esc(villeTxt())+'</span>':state.style==="elegant"?'<span class="s-eyebrow">'+esc(mt.tag)+' · '+esc(villeTxt())+'</span>':'<span class="s-tag">'+esc(mt.tag)+' · '+esc(villeTxt())+'</span>';
+  h+='<section class="s-hero"><div class="s-hero-txt">'+lab+'<h1>'+esc(headline())+'</h1><p>'+intro+'</p><div class="s-ctas">'+ctaHtml+'</div></div>'+img+
+     (state.style==="moderne"?'<div class="s-stats">'+mt.stats.map(function(x){return '<div><strong>'+esc(x[0])+'</strong>'+esc(x[1])+'</div>';}).join("")+'</div>':'')+'</section>';
+  secs.forEach(function(k){if(k!=="contact")h+=secHtml(k);});
+  h+='<div class="s-cta"><h2>'+esc(mt.ctaTitle)+'</h2>'+(btns[0]?'<span class="s-btn">'+esc(ACTIONS[btns[0]].btn)+'</span>':'<span class="s-btn">Nous contacter</span>')+'</div>';
+  h+=secHtml("contact");
+  h+='<footer class="s-foot"><span>© '+esc(nomTxt())+' — '+esc(villeTxt())+'</span><span>Site réalisé par Nomly</span></footer>';
+  site.innerHTML=h;
+  $("url").textContent=slug(state.nom)+".fr";
+  save();
+}
+
+/* ---------- formules ---------- */
+function custom(){return state.font!=="auto"||state.radius!=="auto";}
+function contentSecs(){return onSecs().filter(function(k){return k!=="contact"&&k!=="booking";});}
+function recKey(){if(needBooking())return "surmesure";var c=contentSecs();if(c.indexOf("gallery")<0&&c.length<=3&&!custom())return "essentiel";return "pro";}
+function whyNot(k){var rk=recKey();
+  if(k==="essentiel"&&rk!=="essentiel"){if(rk==="surmesure")return {txt:"La "+(has("reserver")?"réservation":"commande")+" en ligne demande la formule Sur-mesure.",fix:"booking"};
+    var r=[],c=contentSecs();if(c.indexOf("gallery")>-1)r.push("une galerie photo");if(c.length>3)r.push(c.length+" rubriques");if(custom())r.push("une police ou des formes personnalisées");
+    return {txt:"Votre site comprend "+r.join(", ")+" : c’est plus qu’une page.",fix:null};}
+  if(k==="pro"&&rk==="surmesure")return {txt:"La "+(has("reserver")?"réservation":"commande")+" en ligne demande la formule Sur-mesure.",fix:"booking"};
+  return null;}
+function buildOffers(){
+  var rk=recKey();if(!state.offer||whyNot(state.offer))state.offer=rk;
+  $("offers").innerHTML=Object.keys(OFFERS).map(function(k){var o=OFFERS[k],w=whyNot(k),direct=k!=="surmesure",tags="";
+    if(k===rk)tags+='<span class="tagb">Conseillé pour votre site</span>';
+    return '<button type="button" class="offer" role="radio" data-offer="'+k+'" aria-checked="'+(state.offer===k?"true":"false")+'"'+(w?' aria-disabled="true" disabled':'')+'>'+tags+
+      '<span class="buy">'+(direct?"Achat direct":"Sur demande")+'</span><strong>'+esc(o.name)+'</strong><span class="pr">'+(direct?"":"dès ")+eur(o.price)+'</span><p><b>Formule '+esc(o.formule)+'.</b> '+esc(o.txt)+'</p>'+
+      (w?'<span class="note">'+esc(w.txt)+'</span>':'')+'</button>'+(w&&w.fix==="booking"&&k==="pro"?'<button type="button" class="fix" id="fix-booking">Retirer la '+(has("reserver")?"réservation":"commande")+' en ligne pour commander en Pro</button>':'');}).join("");
+  $("host").innerHTML=Object.keys(HOSTING).map(function(k){var h=HOSTING[k];return '<button type="button" role="radio" data-host="'+k+'" aria-checked="'+(state.hosting===k?"true":"false")+'"><span>'+esc(h.label)+'<small>'+esc(h.sub)+'</small></span><b>'+(h.price?h.price+" €/mois":"")+'</b></button>';}).join("");
+  var o=OFFERS[state.offer],h=HOSTING[state.hosting],sm=state.offer==="surmesure";
+  $("total").innerHTML=(sm?'<strong>Sur devis</strong>, à partir de '+eur(o.price)+' pour la création':'<strong>'+eur(o.price)+'</strong> pour la création')+(h.price?' <strong>+ '+h.price+' €/mois</strong> d’hébergement et maintenance (sans engagement)':'')+
+    '<br><span style="font-size:13px">'+(sm?"Je vous recontacte sous 48 h pour en parler et vous envoyer un devis détaillé.":"Rien à payer maintenant : je vous envoie la confirmation et la facture d’acompte de 30 %.")+' TVA non applicable.</span>'+(NOEL&&h.price?'<br><span style="font-size:13px;font-weight:700;color:#A62B23">🎁 Offre de Noël : vos 6 premiers mois de maintenance sont offerts.</span>':'');
+}
+$("offers").addEventListener("click",function(e){var f=e.target.closest("#fix-booking");if(f){state.actions=state.actions.filter(function(a){return a!=="reserver"&&a!=="commander";});state.touched.actions=true;state.offer=null;buildOpts();render();buildOffers();return;}
+  var b=e.target.closest("[data-offer]");if(!b||b.disabled)return;state.offer=b.dataset.offer;buildOffers();showStep();});
+$("host").addEventListener("click",function(e){var b=e.target.closest("[data-host]");if(!b)return;state.hosting=b.dataset.host;buildOffers();save();});
+
+/* ---------- résumé + lien ---------- */
+function shareObj(){var o={v:1};SHARE.forEach(function(k){o[k]=state[k];});o.img={logo:!!state.logo,photo:!!state.photo,gal:state.gallery.length};return o;}
+function b64u(bytes){var s="";for(var i=0;i<bytes.length;i++)s+=String.fromCharCode(bytes[i]);return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
+function unb64u(str){str=str.replace(/-/g,"+").replace(/_/g,"/");while(str.length%4)str+="=";var s=atob(str),b=new Uint8Array(s.length);for(var i=0;i<s.length;i++)b[i]=s.charCodeAt(i);return b;}
+function pack(obj){var txt=new TextEncoder().encode(JSON.stringify(obj));
+  if(window.CompressionStream){try{return new Response(new Blob([txt]).stream().pipeThrough(new CompressionStream("deflate-raw"))).arrayBuffer().then(function(ab){return "z"+b64u(new Uint8Array(ab));}).catch(function(){return "j"+b64u(txt);});}catch(e){}}
+  return Promise.resolve("j"+b64u(txt));}
+function unpack(s){var bytes=unb64u(s.slice(1));
+  if(s[0]==="z")return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text().then(JSON.parse);
+  return Promise.resolve(JSON.parse(new TextDecoder().decode(bytes)));}
+function baseUrl(){var l=location;return (/^https?:$/.test(l.protocol)&&/nomly\.fr$/.test(l.hostname))?l.origin+l.pathname:"https://nomly.fr/demo.html";}
+function makeLink(){return pack(shareObj()).then(function(p){return baseUrl()+"#d="+p;});}
+function summary(){var o=OFFERS[state.offer]||OFFERS[recKey()],h=HOSTING[state.hosting],L=[];
+  L.push("ENTREPRISE : "+nomTxt()+" ("+m().label+") — "+villeTxt());
+  L.push("FORMULE : "+o.formule+(state.offer==="surmesure"?" (sur demande, dès ":" (")+eur(o.price)+") · Hébergement : "+h.label+(h.price?" ("+h.price+" €/mois)":""));
+  if(NOEL&&h.price)L.push("OFFRE DE NOËL : 6 mois de maintenance offerts");
+  L.push("");L.push("LOOK : style "+STYLES[state.style].label+" · couleurs "+(state.color?state.color:PALETTES[state.style][state.palette][0])+" · police "+FONTS[state.font].label+" · formes "+RADIUS[state.radius].label+" · disposition "+LAYOUTS[state.layout].label);
+  L.push("BOUTONS : "+state.actions.map(function(a){return ACTIONS[a].label;}).join(", "));
+  L.push("RUBRIQUES (dans l’ordre) : "+onSecs().map(function(k){return SECDEF[k].label;}).join(" → "));
+  L.push("");L.push("ACCROCHE : "+headline());
+  L.push("PRÉSENTATION : "+(state.about.trim()||"(texte proposé par défaut)"));
+  L.push("SERVICES :");state.services.forEach(function(s){if(s.t.trim()||s.d.trim())L.push(" • "+s.t+(s.p.trim()?" — "+s.p:"")+(s.d.trim()?" : "+s.d:""));});
+  L.push("HORAIRES : "+state.hours.filter(function(x){return (x[0]+x[1]).trim();}).map(function(x){return x[0]+" "+x[1];}).join(" / "));
+  L.push("COORDONNÉES AFFICHÉES : "+[state.tel,state.mail,state.adr].filter(function(x){return x.trim();}).join(" · ")+(state.zone.trim()?" · Zone : "+state.zone:""));
+  L.push("PHOTOS IMPORTÉES (non transmises, à demander) : logo "+(state.logo?"oui":"non")+", photo principale "+(state.photo?"oui":"non")+", galerie "+state.gallery.length);
+  return L.join("\n");}
+function toast(t){var d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove();},2600);}
+function copyLink(){makeLink().then(function(u){
+  (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(u):Promise.reject()).then(function(){toast("Lien copié : gardez-le pour retrouver votre site");},function(){
+    var ta=document.createElement("textarea");ta.value=u;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Lien copié");}catch(e){prompt("Copiez ce lien :",u);}ta.remove();});});}
+$("copy-link").addEventListener("click",copyLink);$("copy-link2").addEventListener("click",copyLink);
+
+/* ---------- sauvegarde locale ---------- */
+var saveT;function save(){if(state.sent||SHARED)return;clearTimeout(saveT);saveT=setTimeout(function(){try{var o=shareObj();o.step=state.step;localStorage.setItem("nomlyDemo5",JSON.stringify(o));}catch(e){}},400);}
+function load(o){SHARE.forEach(function(k){if(o[k]!==undefined)state[k]=o[k];});state.touched=state.touched||{};if(!state.sections||!state.sections.length)state.sections=defaultSections(state.metier);}
+
+/* ---------- navigation ---------- */
+function syncInputs(){$("f-nom").value=state.nom;$("f-ville").value=state.ville;$("f-accroche").value=state.customAcc;$("f-about").value=state.about;["tel","mail","adr","zone"].forEach(function(k){$("f-"+k).value=state[k];});}
+function showStep(){
+  var s=state.step;
+  document.querySelectorAll(".step").forEach(function(x){x.classList.toggle("on",+x.dataset.step===s);});
+  $("progress").innerHTML=Array.apply(null,Array(NSTEPS+1)).map(function(_,i){return '<span class="'+(i<=Math.min(s,NSTEPS)?"on":"")+'"></span>';}).join("");
+  $("progress").style.display=s>=THANKS?"none":"";
+  $("chap").innerHTML=s<LAST?"Étape "+(s+1)+" sur "+NSTEPS+" · <b>"+CHAP[s]+"</b>":s===LAST?"Dernière étape · <b>Votre formule</b>":s===ORDER?"<b>"+(state.offer==="surmesure"?"Demande de devis":"Commande")+"</b>":"";
+  var prev=$("prev"),next=$("next");
+  prev.style.visibility=s===0?"hidden":"visible";
+  $("quiz").querySelector(".nav").style.display=s===THANKS?"none":"";
+  next.disabled=(s===0&&!state.metier);
+  if(s===6)buildSecs();
+  if(s===7){buildOpts();if(!state.about.trim()&&!state.touched.about){$("f-about").value="";$("f-about").placeholder=aboutSuggest();}}
+  if(s===8)buildSvc();
+  if(s===10)buildHours();
+  if(s===LAST){buildOffers();next.textContent=state.offer==="surmesure"?"Demander mon devis →":"Commander ce site →";}
+  else if(s===ORDER){var sm=state.offer==="surmesure",o=OFFERS[state.offer];
+    $("order-title").textContent=sm?"Votre demande de devis":"Votre commande";
+    $("recap").innerHTML='<strong>'+esc(nomTxt())+'</strong> · Formule '+esc(o.formule)+' — '+(sm?"sur devis, dès ":"")+eur(o.price)+(HOSTING[state.hosting].price?' + '+HOSTING[state.hosting].price+' €/mois ('+HOSTING[state.hosting].label+')':'')+'<br><span style="font-size:13px">Le site que vous avez créé est joint automatiquement à votre '+(sm?"demande":"commande")+'.</span>';
+    $("o-cgv-f").style.display=sm?"none":"";$("o-siret-f").style.display=sm?"none":"";
+    $("o-msg-l").innerHTML=sm?'Votre projet en quelques mots <span class="opt-l">(ce que vous aimeriez en plus)</span>':'Un message ? <span class="opt-l">(facultatif)</span>';
+    next.textContent=sm?"Envoyer ma demande →":"Valider ma commande →";}
+  else next.textContent=s===10?"Voir mon site →":"Suivant →";
+  var q=$("quiz");if(q.getBoundingClientRect().top<0)q.scrollIntoView({behavior:"smooth"});
+  q.scrollTop=0;
+  if(fab)fab.hidden=!(s>=1&&s<=10);
+  save();
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest(".opt");if(!b||!b.dataset.group)return;
+  var g=b.dataset.group,k=b.dataset.key;
+  if(g==="metier"){applyMetier(k);}
+  else if(g==="style"){state.style=k;state.palette=0;}
+  else if(g==="palette"){state.palette=+k;state.color=null;}
+  else if(g==="font"){state.font=k;}
+  else if(g==="radius"){state.radius=k;}
+  else if(g==="layout"){state.layout=k;}
+  else if(g==="actions"){state.offer=null;state.touched.actions=true;var i=state.actions.indexOf(k);if(i>-1)state.actions.splice(i,1);else state.actions.push(k);}
+  else if(g==="accroche"){state.acc=+k;state.customAcc="";$("f-accroche").value="";}
+  buildOpts();render();
+  var nb=document.querySelector('.opt[data-group="'+g+'"][data-key="'+k+'"]');if(nb)nb.focus();
+  if(g==="metier"&&state.step===0){setTimeout(function(){if(state.step===0){state.step=1;showStep();setTimeout(function(){$("f-nom").focus();},50);}},280);}
+});
+$("colors").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;state.color=b.dataset.color||null;buildOpts();render();});
+$("f-color").addEventListener("input",function(e){state.color=e.target.value.toUpperCase();buildOpts();render();});
+[["f-nom","nom"],["f-ville","ville"],["f-tel","tel"],["f-mail","mail"],["f-adr","adr"],["f-zone","zone"]].forEach(function(p){$(p[0]).addEventListener("input",function(e){state[p[1]]=e.target.value;render();});});
+$("f-accroche").addEventListener("input",function(e){state.customAcc=e.target.value;document.querySelectorAll('.opt[data-group="accroche"]').forEach(function(x){x.setAttribute("aria-pressed",(!state.customAcc&&+x.dataset.key===state.acc)?"true":"false");});render();});
+$("f-about").addEventListener("input",function(e){state.about=e.target.value;state.touched.about=true;render();});
+$("about-suggest").addEventListener("click",function(){state.about=aboutSuggest();state.touched.about=true;$("f-about").value=state.about;render();});
+document.querySelectorAll(".field input[type=text],.field input[type=tel],.field input[type=email]").forEach(function(i){if(i.closest("#order"))return;i.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();$("next").click();}});});
+$("prev").addEventListener("click",function(){if(state.step>0){state.step--;showStep();}});
+$("next").addEventListener("click",function(){
+  if(state.step===10){openReveal(false);return;}
+  if(state.step<ORDER){state.step++;showStep();return;}
+  if(state.step===ORDER)submitOrder();
+});
+$("order").addEventListener("submit",function(e){e.preventDefault();submitOrder();});
+$("order").addEventListener("input",function(e){if(e.target.getAttribute("aria-invalid")){e.target.removeAttribute("aria-invalid");$("o-err").textContent="";}});
+$("o-cgv").addEventListener("change",function(){if(this.checked&&/conditions/.test($("o-err").textContent))$("o-err").textContent="";});
+
+/* ---------- envoi ---------- */
+var sending=false;
+function submitOrder(){if(sending)return;
+  var sm=state.offer==="surmesure",err=$("o-err"),f={nom:$("o-nom"),tel:$("o-tel"),mail:$("o-mail")},bad=null;
+  Object.keys(f).forEach(function(k){f[k].removeAttribute("aria-invalid");});
+  if(!f.nom.value.trim())bad=[f.nom,"Indiquez votre nom."];
+  else if(!/^[+0-9 .()-]{8,}$/.test(f.tel.value.trim()))bad=[f.tel,"Indiquez un numéro de téléphone valide."];
+  else if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.mail.value.trim()))bad=[f.mail,"Indiquez une adresse e-mail valide."];
+  else if(!sm&&!$("o-cgv").checked)bad=[$("o-cgv"),"Cochez la case des conditions de vente pour commander."];
+  if(bad){err.textContent=bad[1];bad[0].setAttribute("aria-invalid","true");bad[0].focus();return;}
+  err.textContent="";
+  if(document.querySelector("#order .hp").checked){thanks();return;}
+  sending=true;var nx=$("next");nx.disabled=true;nx.textContent="Envoi…";
+  var o=OFFERS[state.offer],h=HOSTING[state.hosting];
+  makeLink().then(function(link){
+    var body={access_key:FORM_KEY,subject:(sm?"Demande Sur-mesure":"Nouvelle commande "+o.formule)+" — "+nomTxt()+" (démo)",from_name:"Démo Nomly",
+      name:f.nom.value.trim(),email:f.mail.value.trim(),telephone:f.tel.value.trim(),entreprise:nomTxt(),activite:m().label,ville:villeTxt(),
+      type:sm?"Demande de devis Sur-mesure":"Commande directe (achat sans paiement en ligne)",formule:o.formule+" — "+(sm?"dès ":"")+eur(o.price),hebergement:h.label+(h.price?" — "+h.price+" €/mois":""),
+      siret:sm?"":$("o-siret").value.trim(),message:$("o-msg").value.trim(),cgv_acceptees:sm?"—":"oui",lien_du_site:link,resume:summary()};
+    return fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)}).then(function(r){return r.json();});
+  }).then(function(d){if(d&&d.success){thanks();}else throw 0;}).catch(function(){
+    err.innerHTML='L’envoi n’a pas fonctionné. Réessayez, ou écrivez-moi à <a href="mailto:contact@nomly.fr" style="color:inherit">contact@nomly.fr</a>.';
+  }).then(function(){sending=false;nx.disabled=false;if(state.step===ORDER)nx.textContent=sm?"Envoyer ma demande →":"Valider ma commande →";});
+}
+function thanks(){var sm=state.offer==="surmesure";state.sent=true;try{localStorage.removeItem("nomlyDemo5");}catch(e){}
+  $("thx-title").textContent=sm?"Merci, votre demande est bien reçue !":"Merci, votre commande est bien reçue !";
+  $("thx-txt").textContent=sm?"J’ai bien reçu le site que vous avez imaginé. Je vous recontacte sous 48 h pour en parler et vous envoyer un devis détaillé.":"J’ai bien reçu le site que vous avez créé. Je vous envoie sous 48 h la confirmation de commande et la facture d’acompte de 30 %. Préparez vos photos et votre logo : je vous les demanderai par e-mail.";
+  state.step=THANKS;showStep();}
+
+/* ---------- grand aperçu ---------- */
+function setView(mob){$("browser").classList.toggle("mobile",mob);
+  ["v-desk","rv-desk"].forEach(function(id){$(id).setAttribute("aria-pressed",mob?"false":"true");});
+  ["v-mob","rv-mob"].forEach(function(id){$(id).setAttribute("aria-pressed",mob?"true":"false");});}
+$("rv-desk").addEventListener("click",function(){setView(false);});$("rv-mob").addEventListener("click",function(){setView(true);});
+$("v-desk").addEventListener("click",function(){setView(false);});$("v-mob").addEventListener("click",function(){setView(true);});
+var rvMid=false;
+function openReveal(mid){var br=$("browser"),rv=$("reveal");rvMid=mid===true;$("rv-go").textContent=rvMid?"Continuer →":"Il me plaît : voir les offres →";$("rv-back").style.display=rvMid?"none":"";var k=document.querySelector(".rv-k");if(k)k.textContent=rvMid?"Aperçu de votre site":"Votre site est prêt ✦";
+  $("rv-title").textContent="Voici le site de "+nomTxt();
+  if(window.innerWidth<700)setView(true);
+  $("rv-stage").appendChild(br);$("viewport").scrollTop=0;
+  rv.hidden=false;document.body.classList.add("rv-open");$("rv-go").focus();}
+function closeReveal(toStep){var br=$("browser"),rv=$("reveal");
+  document.querySelector(".stage").appendChild(br);rv.hidden=true;document.body.classList.remove("rv-open");
+  if(typeof toStep==="number"){state.step=toStep;showStep();}
+  $("quiz").scrollIntoView({behavior:"smooth"});setTimeout(function(){var n=$("next");if(n)n.focus({preventScroll:true});},50);}
+$("rv-go").addEventListener("click",function(){closeReveal(rvMid||state.step>=LAST?state.step:LAST);});
+$("rv-back").addEventListener("click",function(){closeReveal(state.step>=LAST?state.step:10);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("reveal").hidden)closeReveal(rvMid||state.step>=LAST?state.step:10);});
+$("to-reveal").addEventListener("click",function(){openReveal();});
+fab=document.createElement("button");fab.type="button";fab.className="fab";fab.textContent="Voir mon site";document.body.appendChild(fab);
+fab.addEventListener("click",function(){openReveal(true);});
+
+/* ---------- démarrage ---------- */
+var SHARED=false;
+function start(){buildOpts();syncInputs();render();showStep();}
+var hash=location.hash||"";
+if(hash.indexOf("#d=")===0){SHARED=true;
+  unpack(hash.slice(3)).then(function(o){load(o);state.step=LAST;
+    var bar=document.createElement("p");bar.className="shared";var im=o.img||{};
+    bar.textContent="Site imaginé par "+(o.nom||"un visiteur")+" avec la démo Nomly."+((im.logo||im.photo||im.gal)?" Ses photos ne sont pas incluses dans le lien.":"");
+    var w=document.querySelector(".wrap");w.parentNode.insertBefore(bar,w);
+    start();openReveal(false);SHARED=false;}).catch(function(){SHARED=false;state.metier=null;start();});
+} else {
+  var saved=null;try{saved=JSON.parse(localStorage.getItem("nomlyDemo5")||"null");}catch(e){}
+  if(saved&&saved.metier){$("resume").hidden=false;
+    $("resume-go").addEventListener("click",function(){load(saved);state.step=Math.min(saved.step||1,LAST);$("resume").hidden=true;start();});
+    $("resume-no").addEventListener("click",function(){try{localStorage.removeItem("nomlyDemo5");}catch(e){}$("resume").hidden=true;});}
+  state.sections=defaultSections("autre");start();
+}
 })();
 </script>
 <script src="noel.js" defer></script>
