@@ -63,6 +63,19 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .plan-i,.card-i,.arch-i{position:relative}
 .noel-cap{position:absolute;pointer-events:none;z-index:3;overflow:visible;filter:drop-shadow(0 2px 0 rgba(46,26,20,.16))}
 .noel-cap-g{transform-box:fill-box;transform-origin:50% 100%}
+.noel-glisse-d{animation:noelGlisseD .7s cubic-bezier(.3,1.4,.5,1)}.noel-glisse-g{animation:noelGlisseG .7s cubic-bezier(.3,1.4,.5,1)}
+@keyframes noelGlisseD{30%{transform:translateX(7px) skewX(-8deg)}100%{transform:none}}@keyframes noelGlisseG{30%{transform:translateX(-7px) skewX(8deg)}100%{transform:none}}
+.noel-souffle{animation:noelSouffle .6s ease}@keyframes noelSouffle{25%{transform:scale(1.06,.7)}60%{transform:scale(.97,1.05)}100%{transform:none}}
+.noel-frise{animation:noelFrise .7s ease;transform-origin:50% 60%}@keyframes noelFrise{20%{rotate:-14deg}45%{rotate:10deg}70%{rotate:-5deg}100%{rotate:0deg}}
+.noel-rebond{animation:noelRebond .6s cubic-bezier(.3,1.8,.5,1);transform-origin:50% 30%}@keyframes noelRebond{30%{transform:scale(1.2,.85)}60%{transform:scale(.92,1.08)}100%{transform:none}}
+.noel-tremble{animation:noelTremble .45s linear;transform-origin:50% 0}@keyframes noelTremble{20%{transform:translateX(-1.5px)}40%{transform:translateX(1.5px)}60%{transform:translateX(-1px)}80%{transform:translateX(1px)}100%{transform:none}}
+.noel-bulbe{animation:noelBrille 2.4s ease-in-out infinite}
+.noel-chenille .noel-bulbe{animation-duration:.5s}
+.noel-tombe i.goutte{border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;background:#DCEBF0;box-shadow:0 0 0 1px #9DBFCB}
+.noel-toggle{position:fixed;left:16px;bottom:16px;z-index:160;display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 12px;min-height:44px;border-radius:999px;border:2px solid #FFF6E6;background:#173F2E;color:#FFF6E6;font:700 14px 'DM Sans',system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.noel-toggle:hover{background:#24573F}.noel-toggle.off{background:#FFF6E6;color:#173F2E;border-color:#173F2E}
+.noel-toggle:focus-visible{outline:3px solid #E2B33C;outline-offset:3px}
+@media (max-width:600px){.noel-toggle-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.noel-toggle{padding:10px}}
 .noel-secoue{animation:noelSecoue .65s cubic-bezier(.3,1.6,.5,1)}
 @keyframes noelSecoue{0%{transform:scale(1,1)}22%{transform:scale(1.04,.78)}55%{transform:scale(.98,1.1)}100%{transform:scale(1,1)}}
 .noel-tombe{position:fixed;inset:0;pointer-events:none;z-index:149}
@@ -82,7 +95,7 @@ footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
 /* Neige */
 #noel-neige{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:150}
 
-@media (prefers-reduced-motion:reduce){.noel-secoue{animation:none}.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
+@media (prefers-reduced-motion:reduce){.noel-secoue,.noel-glisse-d,.noel-glisse-g,.noel-souffle,.noel-frise,.noel-rebond,.noel-tremble,.noel-bulbe{animation:none}.noel-toggle{display:none}.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
 @media (max-width:1100px){.noel-sapin,.noel-cadeaux{display:none}}
 @media (max-width:900px){.noel-boules{display:none}.noel-bonhomme.hero{width:96px!important;height:auto!important}}
 .noel-intro{flex-direction:column}
