@@ -74,6 +74,8 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .noel-rebond{animation:noelRebond .9s ease-in-out}@keyframes noelRebond{35%{transform:scale(1.07)}70%{transform:scale(.99)}100%{transform:none}}
 .noel-tremble{animation:noelTremble .8s ease-in-out}@keyframes noelTremble{20%{transform:translateX(-.7px)}45%{transform:translateX(.7px)}70%{transform:translateX(-.4px)}100%{transform:none}}
 .noel-bulbe{animation:noelBrille 2.4s ease-in-out infinite}
+.noel-houx{animation:noelHoux 6s ease-in-out infinite}
+@keyframes noelHoux{0%,100%{rotate:0deg}50%{rotate:2.5deg}}
 .noel-chenille .noel-bulbe{animation-duration:.5s}
 .noel-tombe i.goutte{border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;background:#DCEBF0;box-shadow:0 0 0 1px #9DBFCB}
 .noel-toggle{position:fixed;left:16px;bottom:16px;z-index:160;display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 12px;min-height:44px;border-radius:999px;border:2px solid #FFF6E6;background:#173F2E;color:#FFF6E6;font:700 14px 'DM Sans',system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
@@ -99,7 +101,7 @@ footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
 /* Neige */
 #noel-neige{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:150}
 
-@media (prefers-reduced-motion:reduce){.demo-i:hover>.noel-deco{transform:none}.noel-secoue,.noel-glisse-d,.noel-glisse-g,.noel-souffle,.noel-frise,.noel-rebond,.noel-tremble,.noel-bulbe{animation:none}.noel-toggle{display:none}.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
+@media (prefers-reduced-motion:reduce){.noel-houx{animation:none}.demo-i:hover>.noel-deco{transform:none}.noel-secoue,.noel-glisse-d,.noel-glisse-g,.noel-souffle,.noel-frise,.noel-rebond,.noel-tremble,.noel-bulbe{animation:none}.noel-toggle{display:none}.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
 @media (max-width:1100px){.noel-sapin,.noel-cadeaux{display:none}}
 @media (max-width:900px){.noel-boules{display:none}.noel-bonhomme.hero{width:96px!important;height:auto!important}}
 .noel-intro{flex-direction:column}
