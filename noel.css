@@ -1,47 +1,91 @@
-/* ===== Nomly — thème de Noël (retirer ce fichier + noel.js pour revenir au site de base) ===== */
-:root{--noel-rouge:#A62B23;--noel-or:#E2B33C;--noel-sapin:#173F2E}
+/* ===== Nomly — thème de Noël (retirer noel.css + noel.js pour revenir au site de base) ===== */
+:root{--noel-rouge:#A62B23;--noel-rouge-fonce:#8E1B1B;--noel-or:#E2B33C;--noel-sapin:#173F2E;--noel-sapin-fonce:#0F2F22;--noel-neige:#FFFFFF}
 
-/* Bandeau festif */
-.noel-bandeau{position:relative;z-index:51;background:var(--noel-rouge);color:#FFF6E6;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:15px;text-align:center;padding:11px 46px 11px 16px;line-height:1.4}
-.noel-bandeau::before,.noel-bandeau::after{content:"";position:absolute;left:0;right:0;height:5px;background:repeating-linear-gradient(-45deg,#FFF6E6 0 8px,var(--noel-rouge) 8px 16px)}
+/* Fond : motif de flocons */
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg stroke='%23173F2E' stroke-width='1.6' stroke-linecap='round' opacity='.09' fill='none'%3E%3Cg transform='translate(35 35)'%3E%3Cpath d='M0-12V12M-10.4-6 10.4 6M-10.4 6 10.4-6M0-12l-3-3M0-12l3-3M0 12l-3 3M0 12l3 3'/%3E%3C/g%3E%3Cg transform='translate(105 100) scale(.7)'%3E%3Cpath d='M0-12V12M-10.4-6 10.4 6M-10.4 6 10.4-6'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")!important;background-attachment:fixed}
+
+/* Bandeau festif (vert sapin, liseré sucre d'orge) */
+.noel-bandeau{position:relative;z-index:51;background:var(--noel-sapin);color:#FFF6E6;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:15px;text-align:center;padding:12px 48px 12px 16px;line-height:1.4}
+.noel-bandeau::before,.noel-bandeau::after{content:"";position:absolute;left:0;right:0;height:6px;background:repeating-linear-gradient(-45deg,#FFF6E6 0 8px,var(--noel-rouge) 8px 16px)}
 .noel-bandeau::before{top:0}.noel-bandeau::after{bottom:0}
-.noel-bandeau a{color:#FFE6A3;text-underline-offset:3px}
+.noel-bandeau a{color:#F6DA94;text-underline-offset:3px}
 .noel-bandeau .noel-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:#FFF6E6;font-size:22px;line-height:1;cursor:pointer}
 .noel-bandeau .noel-x:hover{background:rgba(255,255,255,.15)}
 
-/* Guirlande sous l'en-tête */
-.noel-guirlande{position:absolute;left:0;right:0;bottom:-16px;height:26px;pointer-events:none;overflow:hidden}
-.noel-guirlande svg{display:block;width:100%;height:26px}
+/* En-tête rouge */
+.hdr{background:var(--noel-rouge)!important}
+.hdr a,.hdr .nav-i{color:#FFF6E6!important}
+.hdr .d{color:#FFF6E6!important}
+.hdr .nav-i[style*="background"]{background:#F6DA94!important;color:#2E1A14!important}
+.hdr .nav-i[style*="dashed"]{border-color:#FFF6E6!important}
+.hdr .nav-i:hover{background:rgba(255,255,255,.14)}
+.hdr .nav-i.on,.hdr .nav-i[aria-current]{background:#F6DA94!important;color:#2E1A14!important}
+
+/* Guirlande de sapin sous l'en-tête */
+.noel-guirlande{position:absolute;left:0;right:0;bottom:-38px;height:56px;pointer-events:none;overflow:hidden;z-index:2}
+.noel-guirlande svg{display:block;width:100%;height:56px}
 .noel-ampoule{animation:noelBrille 2.4s ease-in-out infinite}
-@keyframes noelBrille{0%,100%{opacity:1;filter:drop-shadow(0 0 4px currentColor)}50%{opacity:.45;filter:none}}
+@keyframes noelBrille{0%,100%{opacity:1}50%{opacity:.35}}
 
 /* Bonnet sur le logo */
 .noel-logo{position:relative;display:inline-flex}
 .noel-bonnet{position:absolute;left:-9px;top:-17px;width:38px;height:34px;transform:rotate(-18deg);pointer-events:none}
 
-/* Boules suspendues dans le hero */
+/* Intro rouge */
+.intro{background:var(--noel-rouge-fonce)!important}
+.noel-intro-txt{display:block;margin-top:18px;text-align:center;font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(26px,4vw,44px);color:#F6DA94;opacity:0;animation:noelFade .6s ease .9s forwards}
+@keyframes noelFade{to{opacity:1}}
+
+/* Hero : sol enneigé, boules, bonhomme */
+.noel-hero>div:not(.noel-sol):not(.noel-boules){z-index:1}
+#tarifs>div{position:relative}
+.noel-sol{position:absolute;left:0;right:0;bottom:0;height:64px;pointer-events:none;z-index:0}
+.noel-sol svg{display:block;width:100%;height:100%}
 .noel-boules{position:absolute;top:0;right:7%;display:flex;gap:42px;pointer-events:none;z-index:3}
 .noel-boule{display:flex;flex-direction:column;align-items:center;transform-origin:top center;animation:noelBalance 4s ease-in-out infinite}
 .noel-boule i{display:block;width:2px;background:#E8E1CF;opacity:.7}
-.noel-boule b{display:block;width:30px;height:30px;border-radius:50%;position:relative;box-shadow:inset -6px -6px 0 rgba(0,0,0,.18)}
+.noel-boule b{display:block;width:32px;height:32px;border-radius:50%;position:relative;box-shadow:inset -7px -7px 0 rgba(0,0,0,.2)}
 .noel-boule b::before{content:"";position:absolute;left:50%;top:-7px;width:10px;height:8px;margin-left:-5px;border-radius:2px;background:var(--noel-or)}
-.noel-boule:nth-child(2){animation-delay:-1.3s}.noel-boule:nth-child(3){animation-delay:-2.6s}
+.noel-boule:nth-child(2){animation-delay:-1.3s}.noel-boule:nth-child(3){animation-delay:-2.6s}.noel-boule:nth-child(4){animation-delay:-.7s}
 @keyframes noelBalance{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-4deg)}}
+.noel-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--noel-rouge);color:#FFF6E6;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;border:2px dashed #F6DA94}
+.noel-bonhomme{position:absolute;pointer-events:none;z-index:4}
+.noel-bonhomme .bras{transform-origin:84px 70px;animation:noelSalut 1.6s ease-in-out infinite}
+@keyframes noelSalut{0%,100%{transform:rotate(0)}50%{transform:rotate(-22deg)}}
 
-/* Badge « Édition de Noël » */
-.noel-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--noel-rouge);color:#FFF6E6;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px}
+/* Boutons sucre d'orge */
+.btn-i[style*="#E0574A"]{background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.22) 0 9px,transparent 9px 18px)!important}
 
-/* Neige sur les cartes de prix */
-.plan-i{position:relative}
-.plan-i::before{content:"";position:absolute;left:31%;right:31%;top:-9px;height:24px;border-radius:999px;background:#FFFFFF;box-shadow:0 2px 0 rgba(46,26,20,.08);
-  -webkit-mask:radial-gradient(14px 12px at 14px 12px,#000 98%,transparent) 0 0/34px 24px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat;
-          mask:radial-gradient(14px 12px at 14px 12px,#000 98%,transparent) 0 0/34px 24px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat;pointer-events:none;z-index:2}
+/* Houx à côté des titres */
+#apropos h2.d::after,#services h2.d::after,#realisations h2.d::after,#faq h2.d::after{content:"";display:inline-block;width:.62em;height:.62em;margin-left:.22em;vertical-align:.05em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 22C14 14 6 16 3 12c5 1 8-3 12 0 1-4 5-5 7-2-3 2-3 7-2 12Z' fill='%232E6B3F'/%3E%3Cpath d='M20 22c6-8 14-6 17-10-5 1-8-3-12 0-1-4-5-5-7-2 3 2 3 7 2 12Z' fill='%231F5233'/%3E%3Ccircle cx='16' cy='26' r='4.5' fill='%23C0392B'/%3E%3Ccircle cx='24' cy='26' r='4.5' fill='%23A62B23'/%3E%3Ccircle cx='20' cy='31' r='4.5' fill='%23C0392B'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* Neige sur les cartes */
+.plan-i,.card-i{position:relative}
+.plan-i::before,.card-i::before{content:"";position:absolute;top:-10px;height:22px;border-radius:999px;background:#FFFFFF;pointer-events:none;z-index:2;
+  -webkit-mask:radial-gradient(13px 11px at 13px 11px,#000 98%,transparent) 0 0/32px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 11px no-repeat;
+          mask:radial-gradient(13px 11px at 13px 11px,#000 98%,transparent) 0 0/32px 22px repeat-x,linear-gradient(#000 0 0) 0 0/100% 11px no-repeat;filter:drop-shadow(0 2px 0 rgba(46,26,20,.18))}
+.plan-i::before{left:31%;right:31%}
+.card-i::before{left:22px;right:22px}
+
+/* Réalisations : bandeau démo en rouge */
+.banner-i{background:var(--noel-rouge-fonce)!important}
+
+/* Décors de la section tarifs */
+.noel-sapin,.noel-cadeaux,.noel-sucres{position:absolute;pointer-events:none;z-index:3}
 
 /* Pied de page */
-.noel-pied{display:flex;align-items:center;gap:12px;font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(22px,3vw,34px);color:#FFE6A3}
+footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
+footer>div::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:#FFFFFF;pointer-events:none;
+  -webkit-mask:radial-gradient(16px 14px at 16px 0,#000 98%,transparent) 0 12px/40px 26px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat;
+          mask:radial-gradient(16px 14px at 16px 0,#000 98%,transparent) 0 12px/40px 26px repeat-x,linear-gradient(#000 0 0) 0 0/100% 12px no-repeat}
+.noel-pied{display:flex;align-items:center;gap:16px;font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(24px,3.4vw,40px);color:#F6DA94;margin-top:10px}
 
 /* Neige */
 #noel-neige{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:150}
 
-@media (prefers-reduced-motion:reduce){.noel-ampoule,.noel-boule{animation:none}#noel-neige{display:none}}
-@media (max-width:900px){.noel-boules{display:none}}
+@media (prefers-reduced-motion:reduce){.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
+@media (max-width:1100px){.noel-sapin,.noel-cadeaux{display:none}}
+@media (max-width:900px){.noel-boules{display:none}.noel-bonhomme.hero{width:96px!important;height:auto!important}}
+.intro{flex-direction:column}
+@media (max-width:900px){.noel-bonhomme.hero{display:none}}
+.intro .arch{fill:#F6DA94}.intro .dot{fill:#C0392B}
