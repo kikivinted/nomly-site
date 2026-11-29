@@ -160,3 +160,9 @@ footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
 
 .noel-fissure{opacity:0;animation:noelFissure .55s ease forwards}
 @keyframes noelFissure{0%{opacity:0}35%{opacity:1}70%{opacity:.8}100%{opacity:0}}
+
+.noel-offre{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;padding:18px 22px;border-radius:24px;background:repeating-linear-gradient(135deg,#A62B23 0 18px,#8E1B1B 18px 36px);border:2px solid #E2B33C;color:#FBF7EF;font-size:15px;line-height:1.5;box-shadow:0 0 0 4px rgba(226,179,60,.18)}
+.noel-offre strong{font-size:18px;color:#F6DA94}
+.noel-offre>span:nth-child(2){flex:1 1 300px}
+.noel-offre-ico{font-size:34px;line-height:1}
+.noel-offre a{background:#F6DA94;color:#2E1A14;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px;white-space:nowrap}

@@ -2,6 +2,7 @@
 (function(){
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var INK="#2E1A14",regrowAll=function(){};
+  var OFFRE=new Date()<new Date(2026,11,26);
   function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
   var HAT='<svg class="noel-bonnet" viewBox="0 0 40 36" aria-hidden="true"><path d="M6 26C9 13 18 3 30 6c-3 5-2.5 11 2 17Z" fill="#D63A2F" stroke="#5E1210" stroke-width="1.6" stroke-linejoin="round"/><path d="M11 22c3-7 8-12 14-14" fill="none" stroke="#fff" stroke-width="1.4" opacity=".3" stroke-linecap="round"/><rect x="3" y="22" width="32" height="9" rx="4.5" fill="#FFF6E6" stroke="#5E1210" stroke-width="1.4"/><circle cx="31.5" cy="6.5" r="4.8" fill="#FFF6E6" stroke="#5E1210" stroke-width="1.4"/></svg>';
   var HATG='<g class="noel-bonnet-g"><g class="noel-bonnet-in"><path d="M7 10.5C7.5 0 13.5-6.8 21.5-6.8c7 0 12 4 14.3 10.2-3-1.5-4.8 0-4.3 3l1.6 4.2Z" fill="#C0392B" stroke="#5E1210" stroke-width="1.2" stroke-linejoin="round"/><path d="M11.5 7.5c1.2-6 5-10.5 10.5-11.3" fill="none" stroke="#fff" stroke-width="1.2" opacity=".28" stroke-linecap="round"/><path d="M24 -3c3 1.5 6 4 7.6 8" fill="none" stroke="#5E1210" stroke-width=".9" opacity=".45" stroke-linecap="round"/><circle cx="36.2" cy="5.4" r="3.4" fill="#FFF6E6" stroke="#5E1210" stroke-width="1.1"/><path d="M6.5 15.6Q20 21.6 33.5 15.6" fill="none" stroke="#5E1210" stroke-width="2" opacity=".22" stroke-linecap="round"/><path d="M4.6 10.6c0-1.6 1.4-2.6 3-2Q20 13 32.4 8.6c1.6-.6 3 .4 3 2v2.2c0 1.4-.8 2.3-2.2 2.9Q20 21.2 6.8 15.7c-1.4-.6-2.2-1.5-2.2-2.9Z" fill="#FFF6E6" stroke="#5E1210" stroke-width="1.15" stroke-linejoin="round"/><path d="M9 13.6Q20 18.2 31 13.6" fill="none" stroke="#E6D6BC" stroke-width="1" stroke-linecap="round" stroke-dasharray=".1 2.6"/></g></g>';
@@ -27,7 +28,7 @@
   var closed=false; try{closed=sessionStorage.getItem("nomlyNoelBandeau")==="1";}catch(e){}
   if(!closed){
     var b=document.createElement("div"); b.className="noel-bandeau"; b.setAttribute("role","note");
-    b.innerHTML='Joyeuses fêtes ! Offre de lancement : <strong>3 mois de maintenance offerts</strong> aux 5 premiers clients · <a href="index.html#tarifs">Voir les tarifs</a><button type="button" class="noel-x" aria-label="Fermer le bandeau">×</button>';
+    b.innerHTML=(OFFRE?'Joyeuses fêtes ! <strong>6 mois de maintenance offerts</strong> pour toute commande jusqu’au 25 décembre · <a href="index.html#tarifs">Voir les tarifs</a>':'Joyeuses fêtes ! Toute l’équipe Nomly vous souhaite de belles fêtes de fin d’année.')+'<button type="button" class="noel-x" aria-label="Fermer le bandeau">×</button>';
     document.body.insertBefore(b,document.body.firstChild);
     b.querySelector(".noel-x").addEventListener("click",function(){b.remove();try{sessionStorage.setItem("nomlyNoelBandeau","1");}catch(e){}});
   }
@@ -79,6 +80,10 @@
   });
   var tar=document.querySelector("#tarifs > div"); if(tar){tar.insertAdjacentHTML("beforeend",SAPIN+CADEAUX);}
 
+  // 4b. Offre de Noël dans les tarifs (jusqu'au 25 décembre inclus)
+  if(OFFRE){var opt=document.getElementById("options");if(opt){var of=document.createElement("div");of.className="noel-offre";
+    of.innerHTML='<span class="noel-offre-ico" aria-hidden="true">🎁</span><span><strong>Offre de Noël : 6 mois de maintenance offerts</strong><br>Pour toute création de site commandée jusqu’au 25 décembre. Sérénité ou Croissance, au choix.</span><a class="btn-i" href="#contact">J’en profite</a>';
+    opt.parentNode.insertBefore(of,opt);}}
   // 5. Pied de page
   var foot=document.querySelector("footer > div");
   if(foot){var fp=document.createElement("div");fp.className="noel-pied";fp.innerHTML=bonhomme("pied",62,"position:static")+'Joyeuses fêtes de la part de Nomly !';foot.insertBefore(fp,foot.firstChild);}
