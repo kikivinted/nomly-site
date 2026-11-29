@@ -78,7 +78,7 @@
   Array.prototype.forEach.call(document.querySelectorAll("main h2"),function(h){
     if(/Comment ça se passe/.test(h.textContent)){var blk=h.parentNode;blk.insertAdjacentHTML("beforeend",sucre("right:150px;top:26px;transform:rotate(-14deg)")+sucre("right:110px;top:34px;transform:rotate(12deg) scaleX(-1)"));}
   });
-  var tar=document.querySelector("#tarifs > div"); if(tar){tar.insertAdjacentHTML("beforeend",SAPIN+CADEAUX);}
+  var tar=document.querySelector("#tarifs > div"); if(tar){tar.insertAdjacentHTML("beforeend",SAPIN);}
 
   // 4b. Offre de Noël dans les tarifs (jusqu'au 25 décembre inclus)
   if(OFFRE){var opt=document.getElementById("options");if(opt){var of=document.createElement("div");of.className="noel-offre";
