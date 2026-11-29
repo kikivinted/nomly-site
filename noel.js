@@ -35,6 +35,7 @@
   if(hdr){
     var logo=hdr.querySelector("svg"); if(logo){var w=document.createElement("span");w.className="noel-logo";logo.parentNode.insertBefore(w,logo);w.appendChild(logo);w.insertAdjacentHTML("beforeend",HAT);}
     if(getComputedStyle(hdr).position==="static") hdr.style.position="relative";
+    if(!hdr.classList.contains("hdr")) hdr.style.marginBottom="46px";
     var n=Math.max(10,Math.ceil(window.innerWidth/120)+1),bc=["#C0392B","#E2B33C","#DCEBF0","#F6DA94"],lc=["#F6DA94","#C0392B","#DCEBF0","#8FD3B6"],s='<svg viewBox="0 0 '+(n*120)+' 72" preserveAspectRatio="xMinYMin slice" aria-hidden="true">';
     var GR=rng(42);for(var i=0;i<n;i++){var x=i*120,dep=32+GR()*14,yb=6+dep/2,br=6+GR()*4,d="M"+x+" 6Q"+(x+60)+" "+(6+dep).toFixed(1)+" "+(x+120)+" 6";
       s+='<path d="'+d+'" stroke="#2E6B3F" stroke-width="14" stroke-linecap="round" fill="none"/><path d="'+d+'" stroke="#1F5233" stroke-width="14" stroke-dasharray="1.5 5" fill="none"/>';
@@ -46,7 +47,7 @@
   // Intro
   var intro=document.querySelector(".intro"),il=document.querySelector(".intro-logo");
   if(il){var w2=document.createElement("span");w2.className="noel-logo";w2.style.width=getComputedStyle(il).width;il.parentNode.insertBefore(w2,il);w2.appendChild(il);w2.insertAdjacentHTML("beforeend",HAT.replace('class="noel-bonnet"','class="noel-bonnet" style="width:60%;height:auto;left:-22%;top:-30%"'));}
-  if(intro){var it=document.createElement("span");it.className="noel-intro-txt";it.textContent="Joyeux Noël !";intro.appendChild(it);}
+  if(intro&&il){intro.classList.add("noel-intro");var it=document.createElement("span");it.className="noel-intro-txt";it.textContent="Joyeux Noël !";intro.appendChild(it);}
 
   // 3. Hero : sol enneigé, boules, bonhomme, badge
   var h1=document.querySelector("main h1"),sec=h1&&h1.closest("section"),hero=sec&&sec.firstElementChild;

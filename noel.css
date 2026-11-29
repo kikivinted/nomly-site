@@ -32,7 +32,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .noel-bonnet{position:absolute;left:-9px;top:-17px;width:38px;height:34px;transform:rotate(-18deg);pointer-events:none}
 
 /* Intro rouge */
-.intro{background:var(--noel-rouge-fonce)!important}
+.noel-intro{background:var(--noel-rouge-fonce)!important}
 .noel-intro-txt{display:block;margin-top:18px;text-align:center;font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(26px,4vw,44px);color:#F6DA94;opacity:0;animation:noelFade .6s ease .9s forwards}
 @keyframes noelFade{to{opacity:1}}
 
@@ -79,6 +79,6 @@ footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
 @media (prefers-reduced-motion:reduce){.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
 @media (max-width:1100px){.noel-sapin,.noel-cadeaux{display:none}}
 @media (max-width:900px){.noel-boules{display:none}.noel-bonhomme.hero{width:96px!important;height:auto!important}}
-.intro{flex-direction:column}
+.noel-intro{flex-direction:column}
 @media (max-width:900px){.noel-bonhomme.hero{display:none}}
-.intro .arch{fill:#F6DA94}.intro .dot{fill:#C0392B}
+.noel-intro .arch{fill:#F6DA94}.noel-intro .dot{fill:#C0392B}
