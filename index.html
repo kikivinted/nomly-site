@@ -6,18 +6,18 @@
 <title>Nomly — Sites internet pour les artisans à Nantes et en Loire-Atlantique</title>
 <meta name="description" content="Nomly crée des sites internet qui aident les artisans de la région nantaise à développer leur activité : trouvés sur Google, plus de demandes de devis. Prix fixes dès 490 €, en ligne en 1 à 3 semaines.">
 <link rel="canonical" href="https://nomly.fr/">
-<meta name="theme-color" content="#1F4D3F">
+<meta name="theme-color" content="#173F2E">
 <meta property="og:url" content="https://nomly.fr/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Nomly — Le site internet qui fait grandir votre entreprise artisanale">
 <meta property="og:description" content="Sites internet pour les artisans de la région nantaise. Prix affichés, devis gratuit.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M4 36V20a16 16 0 0 1 32 0v16Z' fill='%23EC6A33'/%3E%3Ccircle cx='20' cy='22' r='6' fill='%23FFE6A3'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M4 36V20a16 16 0 0 1 32 0v16Z' fill='%23E0574A'/%3E%3Ccircle cx='20' cy='22' r='6' fill='%23F6DA94'/%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F7F1E3}
+body{margin:0;background:#FBF7EF}
 a{color:#2E1A14}a:hover{color:#5A3A2E}
 button{font:inherit;cursor:pointer}
 .d{font-family:'Bagel Fat One',system-ui,sans-serif;font-weight:400}
@@ -37,14 +37,14 @@ input:focus,select:focus,textarea:focus{outline:3px solid #2E1A14;outline-offset
 html{scroll-behavior:smooth}
 *{box-sizing:border-box}
 img,svg{max-width:100%}
-.skip{position:absolute;left:-999px;top:8px;background:#2E1A14;color:#FFE6A3;padding:10px 16px;border-radius:999px;z-index:10}
+.skip{position:absolute;left:-999px;top:8px;background:#2E1A14;color:#F6DA94;padding:10px 16px;border-radius:999px;z-index:10}
 .skip:focus{left:8px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E1A14;outline-offset:3px;border-radius:12px}
 .faq{background:#FFFBF0;border:2px solid #2E1A14;border-radius:26px}
-.faq[open]{background:#FFE6A3}
+.faq[open]{background:#F6DA94}
 .faq summary{list-style:none;cursor:pointer;padding:22px 26px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;font-size:18px}
 .faq summary::-webkit-details-marker{display:none}
-.faq-sign{flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#2E1A14;color:#FFE6A3;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
+.faq-sign{flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#2E1A14;color:#F6DA94;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
 .faq-sign::before{content:"+"}
 .faq[open] .faq-sign::before{content:"\2212"}
 .faq p{margin:0;padding:0 26px 24px;font-size:17px;line-height:1.6}
@@ -52,11 +52,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 </style>
 <style>
 /* ===== interactions ===== */
-.hdr{position:sticky;top:0;z-index:50;background:#F7F1E3;transition:box-shadow .25s ease,padding .25s ease}
+.hdr{position:sticky;top:0;z-index:50;background:#FBF7EF;transition:box-shadow .25s ease,padding .25s ease}
 .hdr.scrolled{box-shadow:0 8px 24px rgba(46,26,20,.10)}
 .nav-i{transition:background-color .2s ease,color .2s ease,transform .2s ease}
-.nav-i:hover{background-color:#FFE6A3!important}
-.nav-i.active{background-color:#EC6A33!important;color:#2E1A14}
+.nav-i:hover{background-color:#F6DA94!important}
+.nav-i.active{background-color:#E0574A!important;color:#2E1A14}
 .nav-i:not(.active)[href="#top"]{background-color:transparent!important}
 .btn-i{position:relative;transition:transform .2s ease,filter .2s ease,opacity .2s ease}
 .btn-i:hover{transform:translateY(-1px);filter:brightness(1.06)}
@@ -67,7 +67,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 .card-i:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:6px 8px 0 #2E1A14}
 .card-i:hover span[aria-hidden="true"]{transform:rotate(90deg) scale(1.1)}
 .card-i span[aria-hidden="true"]{transition:transform .5s cubic-bezier(.3,1.6,.6,1)}
-.banner-i:hover{box-shadow:6px 8px 0 #EC6A33;transform:translateY(-4px)}
+.banner-i:hover{box-shadow:6px 8px 0 #E0574A;transform:translateY(-4px)}
 .plan-i{transition:transform .35s cubic-bezier(.3,1.4,.6,1)}
 .plan-i:hover{transform:translateY(-10px) rotate(-1deg)}
 .arch-i{transition:transform .4s cubic-bezier(.3,1.6,.6,1)}
@@ -94,12 +94,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 </style>
 <style>
 /* ===== intro ===== */
-.intro{position:fixed;inset:0;z-index:200;background:#1F4D3F;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:introUp .7s cubic-bezier(.75,0,.25,1) 1.8s forwards}
+.intro{position:fixed;inset:0;z-index:200;background:#173F2E;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:introUp .7s cubic-bezier(.75,0,.25,1) 1.8s forwards}
 .intro-in{display:flex;align-items:center;gap:14px}
 .intro-logo{width:clamp(56px,7vw,84px);height:auto;overflow:visible}
 .intro-logo .arch{transform-origin:20px 36px;transform:scaleY(0);animation:archUp .65s cubic-bezier(.3,1.5,.5,1) .2s forwards}
 .intro-logo .dot{transform-origin:20px 22px;transform:scale(0);animation:pop .45s cubic-bezier(.3,1.8,.5,1) .7s forwards}
-.intro-word{font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(3rem,7vw,5.5rem);color:#FFE6A3;display:flex;overflow:hidden;line-height:1.1}
+.intro-word{font-family:'Bagel Fat One',system-ui,sans-serif;font-size:clamp(3rem,7vw,5.5rem);color:#F6DA94;display:flex;overflow:hidden;line-height:1.1}
 .intro-word span{display:inline-block;transform:translateY(110%);animation:letterUp .55s cubic-bezier(.2,.9,.3,1.2) forwards}
 .intro-word span:nth-child(1){animation-delay:.6s}.intro-word span:nth-child(2){animation-delay:.7s}.intro-word span:nth-child(3){animation-delay:.8s}.intro-word span:nth-child(4){animation-delay:.9s}.intro-word span:nth-child(5){animation-delay:1s}
 @keyframes archUp{to{transform:scaleY(1)}}
@@ -112,20 +112,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <link rel="stylesheet" href="noel.css">
 </head>
 <body>
-<div class="intro" aria-hidden="true"><div class="intro-in"><svg class="intro-logo" viewBox="0 0 40 40"><path class="arch" d="M4 36V20a16 16 0 0 1 32 0v16Z" fill="#EC6A33"></path><circle class="dot" cx="20" cy="22" r="6" fill="#FFE6A3"></circle></svg><span class="intro-word"><span>n</span><span>o</span><span>m</span><span>l</span><span>y</span></span></div></div>
+<div class="intro" aria-hidden="true"><div class="intro-in"><svg class="intro-logo" viewBox="0 0 40 40"><path class="arch" d="M4 36V20a16 16 0 0 1 32 0v16Z" fill="#E0574A"></path><circle class="dot" cx="20" cy="22" r="6" fill="#F6DA94"></circle></svg><span class="intro-word"><span>n</span><span>o</span><span>m</span><span>l</span><span>y</span></span></div></div>
 
-<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #2E1A14; background: #F7F1E3; min-width: 0; overflow: hidden">
+<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #2E1A14; background: #FBF7EF; min-width: 0; overflow: hidden">
 
 <a href="#contenu" class="skip">Aller au contenu</a>
 <!-- HEADER -->
 <header id="top" class="hdr" style="padding: 16px clamp(16px, 3vw, 40px)">
 <nav aria-label="Navigation principale" style="max-width: 1360px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px">
 <a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
-<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 36V20a16 16 0 0 1 32 0v16Z" fill="#EC6A33"></path><circle cx="20" cy="22" r="6" fill="#FFE6A3"></circle></svg>
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 36V20a16 16 0 0 1 32 0v16Z" fill="#E0574A"></path><circle cx="20" cy="22" r="6" fill="#F6DA94"></circle></svg>
 <span class="d" style="font-size: 34px; letter-spacing: -0.01em; color: #2E1A14">nomly</span>
 </a>
 <div class="nm-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 600; font-size: 16px">
-<a class="nav-i" href="#top" style="background: #EC6A33; color: #2E1A14; text-decoration: none; padding: 11px 20px; border-radius: 999px">Accueil</a>
+<a class="nav-i" href="#top" style="background: #E0574A; color: #2E1A14; text-decoration: none; padding: 11px 20px; border-radius: 999px">Accueil</a>
 <a class="nav-i" href="#services" style="text-decoration: none; padding: 11px 16px; border-radius: 999px">Services</a>
 <a class="nav-i" href="#realisations" style="text-decoration: none; padding: 11px 16px; border-radius: 999px">Réalisations</a>
 <a class="nav-i" href="demo.html" style="text-decoration: none; padding: 11px 16px; border-radius: 999px; border: 2px dashed #2E1A14">Créer ma démo</a>
@@ -139,41 +139,41 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <main id="contenu">
 <!-- HERO -->
 <section style="padding: 8px clamp(12px, 2vw, 24px) 0">
-<div style="max-width: 1400px; margin: 0 auto; background: #1F4D3F; color: #F7F1E3; border-radius: 44px; padding: clamp(36px, 5vw, 72px) clamp(24px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center; position: relative; overflow: hidden">
-<span aria-hidden="true" style="position: absolute; left: -90px; bottom: -90px; width: 220px; height: 220px; border-radius: 50%; background: #8A8C2E; opacity: 0.55"></span>
+<div style="max-width: 1400px; margin: 0 auto; background: #173F2E; color: #FBF7EF; border-radius: 44px; padding: clamp(36px, 5vw, 72px) clamp(24px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center; position: relative; overflow: hidden">
+<span aria-hidden="true" style="position: absolute; left: -90px; bottom: -90px; width: 220px; height: 220px; border-radius: 50%; background: #A62B23; opacity: 0.55"></span>
 <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px; position: relative">
-<p style="margin: 0; align-self: flex-start; background: #F7F1E3; color: #2E1A14; font-weight: 600; font-size: 15px; padding: 9px 16px; border-radius: 999px">Sites internet pour les artisans de la région nantaise</p>
-<h1 class="d" style="margin: 0; font-size: clamp(3rem, 6.6vw, 6.75rem); line-height: 0.95; color: #FFE6A3; letter-spacing: -0.01em">Vos clients vous cherchent en ligne. <span style="color: #EC6A33">Soyez-y.</span></h1>
+<p style="margin: 0; align-self: flex-start; background: #FBF7EF; color: #2E1A14; font-weight: 600; font-size: 15px; padding: 9px 16px; border-radius: 999px">Sites internet pour les artisans de la région nantaise</p>
+<h1 class="d" style="margin: 0; font-size: clamp(3rem, 6.6vw, 6.75rem); line-height: 0.95; color: #F6DA94; letter-spacing: -0.01em">Vos clients vous cherchent en ligne. <span style="color: #F2C14E">Soyez-y.</span></h1>
 <p style="margin: 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55; max-width: 520px; color: #E8E1CF">Nomly crée des sites internet qui aident les artisans à développer leur activité : être trouvé sur Google, rassurer vos futurs clients et recevoir plus de demandes de devis. Prix fixe, en ligne en 1 à 3 semaines.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a class="btn-i" href="#contact" style="background: #EC6A33; color: #2E1A14; text-decoration: none; font-weight: 700; font-size: 17px; padding: 18px 30px; border-radius: 999px">Demander un devis gratuit</a>
-<a class="btn-i" href="#tarifs" style="color: #F7F1E3; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 28px; border-radius: 999px; border: 2px solid #F7F1E3">Voir les tarifs</a>
+<a class="btn-i" href="#contact" style="background: #E0574A; color: #2E1A14; text-decoration: none; font-weight: 700; font-size: 17px; padding: 18px 30px; border-radius: 999px">Demander un devis gratuit</a>
+<a class="btn-i" href="#tarifs" style="color: #FBF7EF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 28px; border-radius: 999px; border: 2px solid #FBF7EF">Voir les tarifs</a>
 </div>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 15px; font-weight: 500; color: #E8E1CF">
-<li style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFE6A3"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#1F4D3F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Devis gratuit et sans engagement</li>
-<li style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFE6A3"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#1F4D3F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Prix affichés</li>
-<li style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFE6A3"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#1F4D3F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Basé près de Nantes</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#F6DA94"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#173F2E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Devis gratuit et sans engagement</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#F6DA94"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#173F2E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Prix affichés</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#F6DA94"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#173F2E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Basé près de Nantes</li>
 </ul>
 </div>
 
 <!-- collage -->
 <div class="nm-collage" id="collage" style="flex: 1 1 440px; min-width: 0; position: relative; height: 560px">
-<span aria-hidden="true" style="position: absolute; right: 4%; top: 2%; width: 62%; aspect-ratio: 2 / 1; border-radius: 999px 999px 0 0; background: #FFE6A3"></span>
-<span aria-hidden="true" style="position: absolute; left: 6%; bottom: 4%; width: 34%; aspect-ratio: 1; border-radius: 0 0 0 100%; background: #EC6A33"></span>
-<span aria-hidden="true" style="position: absolute; right: 2%; bottom: 10%; width: 22%; aspect-ratio: 1; border-radius: 50%; background: #CFE2FF"></span>
+<span aria-hidden="true" style="position: absolute; right: 4%; top: 2%; width: 62%; aspect-ratio: 2 / 1; border-radius: 999px 999px 0 0; background: #F6DA94"></span>
+<span aria-hidden="true" style="position: absolute; left: 6%; bottom: 4%; width: 34%; aspect-ratio: 1; border-radius: 0 0 0 100%; background: #E0574A"></span>
+<span aria-hidden="true" style="position: absolute; right: 2%; bottom: 10%; width: 22%; aspect-ratio: 1; border-radius: 50%; background: #DCEBF0"></span>
 
 <!-- card plombier -->
 <div class="nm-bob" style="--r: -6deg; position: absolute; left: 0; top: 12%; width: 50%; background: #FFF8E8; color: #2E1A14; border-radius: 22px; padding: 16px; box-shadow: 0 18px 40px rgba(0,0,0,0.25); display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; justify-content: space-between; align-items: center"><span class="d" style="font-size: 18px">Martin Plomberie</span><span style="display: flex; gap: 5px"><span style="width: 18px; height: 3px; background: #2E1A14; border-radius: 2px"></span><span style="width: 18px; height: 3px; background: #2E1A14; border-radius: 2px"></span></span></div>
-<div style="background: #FFE6A3; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 8px; position: relative; overflow: hidden">
+<div style="background: #F6DA94; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 8px; position: relative; overflow: hidden">
 <span class="d" style="font-size: 24px; line-height: 0.95">Dépannage et rénovation</span>
 <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C9772F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="align-self: flex-end"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"></path></svg>
 </div>
-<span style="align-self: flex-start; background: #EC6A33; font-weight: 700; font-size: 12px; padding: 7px 12px; border-radius: 999px">Demander un devis</span>
+<span style="align-self: flex-start; background: #E0574A; font-weight: 700; font-size: 12px; padding: 7px 12px; border-radius: 999px">Demander un devis</span>
 </div>
 
 <!-- card demandes -->
-<div class="nm-bob2" style="--r: 5deg; position: absolute; right: 2%; top: 6%; width: 46%; background: #EC6A33; color: #2E1A14; border-radius: 22px; padding: 18px; box-shadow: 0 18px 40px rgba(0,0,0,0.25); display: flex; flex-direction: column; gap: 8px">
+<div class="nm-bob2" style="--r: 5deg; position: absolute; right: 2%; top: 6%; width: 46%; background: #E0574A; color: #2E1A14; border-radius: 22px; padding: 18px; box-shadow: 0 18px 40px rgba(0,0,0,0.25); display: flex; flex-direction: column; gap: 8px">
 <span class="d" style="font-size: 36px; line-height: 0.9">devis</span>
 <strong style="font-size: 11px; letter-spacing: 0.08em">NOUVELLES DEMANDES</strong>
 <span style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; border-bottom: 1.5px dotted #2E1A14; padding-bottom: 4px"><span>Salle de bain</span><span>Rezé</span></span>
@@ -183,12 +183,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 </div>
 
 <!-- card zone -->
-<div class="nm-bob3" style="--r: -3deg; position: absolute; right: 8%; bottom: 6%; width: 54%; background: #CFE2FF; color: #2E1A14; border-radius: 22px; padding: 16px; box-shadow: 0 18px 40px rgba(0,0,0,0.25); display: flex; flex-direction: column; gap: 10px">
+<div class="nm-bob3" style="--r: -3deg; position: absolute; right: 8%; bottom: 6%; width: 54%; background: #DCEBF0; color: #2E1A14; border-radius: 22px; padding: 16px; box-shadow: 0 18px 40px rgba(0,0,0,0.25); display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; justify-content: space-between; align-items: center"><span class="d" style="font-size: 18px">Bois &amp; Co</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E1A14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></div>
 <strong style="font-size: 13px">Menuiserie — zone d’intervention</strong>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #2E1A14; color: #FFE6A3; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Nantes</span><span style="background: #FFFFFF; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Saint-Herblain</span><span style="background: #FFFFFF; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Rezé</span><span style="background: #FFFFFF; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Carquefou</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="background: #2E1A14; color: #F6DA94; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Nantes</span><span style="background: #FFFFFF; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Saint-Herblain</span><span style="background: #FFFFFF; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Rezé</span><span style="background: #FFFFFF; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px">Carquefou</span></div>
 </div>
-<svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" style="position: absolute; left: 44%; top: 0"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#FFE6A3"></path></svg>
+<svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" style="position: absolute; left: 44%; top: 0"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#F6DA94"></path></svg>
 </div>
 </div>
 </section>
@@ -197,35 +197,35 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <div style="padding: 28px 0 0; overflow: hidden">
 <div class="nm-track" id="track" style="display: flex; width: max-content; gap: 28px; align-items: center">
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #EC6A33">Plombiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #F2C14E">Plombiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #1F4D3F">Électriciens</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #173F2E">Électriciens</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #8A8C2E">Menuisiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #A62B23">Menuisiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
 <span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #2E1A14">Peintres</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #EC6A33">Maçons</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #F2C14E">Maçons</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #1F4D3F">Couvreurs</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #173F2E">Couvreurs</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #8A8C2E">Paysagistes</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #A62B23">Paysagistes</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
 <span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #2E1A14">Carreleurs</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #EC6A33">Plombiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #F2C14E">Plombiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #1F4D3F">Électriciens</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #173F2E">Électriciens</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #8A8C2E">Menuisiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #A62B23">Menuisiers</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
 <span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #2E1A14">Peintres</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #EC6A33">Maçons</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #F2C14E">Maçons</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #1F4D3F">Couvreurs</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #173F2E">Couvreurs</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
-<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #8A8C2E">Paysagistes</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
+<span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #A62B23">Paysagistes</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
 <span style="display: inline-flex; align-items: center; gap: 28px; white-space: nowrap"><span class="d" style="font-size: 34px; color: #2E1A14">Carreleurs</span><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.2 7.8L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2z" fill="#2E1A14"></path></svg></span>
 
@@ -236,7 +236,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <section id="apropos" style="padding: clamp(80px, 9vw, 130px) clamp(16px, 3vw, 40px) 0">
 <div style="max-width: 1360px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px">
 <p class="d" style="margin: 0; font-size: clamp(1.5rem, 2.4vw, 2.25rem)">Nomly, c’est</p>
-<h2 class="d rv" style="margin: 0; font-size: clamp(2.75rem, 6vw, 6rem); line-height: 0.95; max-width: 1000px">un site pro, <span style="color: #EC6A33">sans le prix</span> d’une agence.</h2>
+<h2 class="d rv" style="margin: 0; font-size: clamp(2.75rem, 6vw, 6rem); line-height: 0.95; max-width: 1000px">un site pro, <span style="color: #F2C14E">sans le prix</span> d’une agence.</h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 620px">Mon objectif : vous aider à trouver plus de clients. Avec deux principes : la transparence (des prix fixes, affichés ici) et la proximité (je suis près de Nantes et je peux passer vous voir à l’atelier ou sur un chantier).</p>
 </div>
 <div style="max-width: 1360px; margin: 56px auto 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px">
@@ -246,17 +246,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <span style="font-size: 17px; font-weight: 600; max-width: 220px">pour un site complet, prix affiché</span>
 </div>
 
-<div class="arch-i rv" style="background: #FFE6A3; color: #2E1A14; border-radius: 200px 200px 28px 28px / 130px 130px 28px 28px; padding: 72px 24px 40px; min-height: 280px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px">
+<div class="arch-i rv" style="background: #F6DA94; color: #2E1A14; border-radius: 200px 200px 28px 28px / 130px 130px 28px 28px; padding: 72px 24px 40px; min-height: 280px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px">
 <span class="d" style="font-size: clamp(3rem, 4.6vw, 4.5rem); line-height: 0.9">1 à 3</span>
 <span style="font-size: 17px; font-weight: 600; max-width: 220px">semaines pour être en ligne</span>
 </div>
 
-<div class="arch-i rv" style="background: #CFE2FF; color: #2E1A14; border-radius: 200px 200px 28px 28px / 130px 130px 28px 28px; padding: 72px 24px 40px; min-height: 280px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px">
+<div class="arch-i rv" style="background: #DCEBF0; color: #2E1A14; border-radius: 200px 200px 28px 28px / 130px 130px 28px 28px; padding: 72px 24px 40px; min-height: 280px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px">
 <span class="d" style="font-size: clamp(3rem, 4.6vw, 4.5rem); line-height: 0.9">1</span>
 <span style="font-size: 17px; font-weight: 600; max-width: 220px">seul interlocuteur, du devis à la mise en ligne</span>
 </div>
 
-<div class="arch-i rv" style="background: #EC6A33; color: #2E1A14; border-radius: 200px 200px 28px 28px / 130px 130px 28px 28px; padding: 72px 24px 40px; min-height: 280px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px">
+<div class="arch-i rv" style="background: #E0574A; color: #2E1A14; border-radius: 200px 200px 28px 28px / 130px 130px 28px 28px; padding: 72px 24px 40px; min-height: 280px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px">
 <span class="d" style="font-size: clamp(3rem, 4.6vw, 4.5rem); line-height: 0.9">0</span>
 <span style="font-size: 17px; font-weight: 600; max-width: 220px">engagement sur la maintenance</span>
 </div>
@@ -274,28 +274,28 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px">
 
 <article class="card-i rv" style="background: #FFFBF0; border: 2px solid #2E1A14; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
-<span aria-hidden="true" style="width: 72px; height: 72px; background: #EC6A33; border-radius: 50%"></span>
+<span aria-hidden="true" style="width: 72px; height: 72px; background: #E0574A; border-radius: 50%"></span>
 <h3 class="d" style="margin: 0; font-size: 30px; line-height: 1">Site internet</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; flex-grow: 1">Vos prestations, vos réalisations, votre zone d’intervention et vos coordonnées. Parfait sur téléphone, là où vos clients vous cherchent.</p>
 <span style="display: flex; justify-content: space-between; align-items: center; border-top: 2px dashed #2E1A14; padding-top: 14px; font-weight: 700"><span>dès 490 €</span><a href="#tarifs" style="font-size: 15px">En savoir plus →</a></span>
 </article>
 
 <article class="card-i rv" style="background: #FFFBF0; border: 2px solid #2E1A14; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
-<span aria-hidden="true" style="width: 72px; height: 72px; background: #1F4D3F; border-radius: 999px 999px 0 0"></span>
+<span aria-hidden="true" style="width: 72px; height: 72px; background: #173F2E; border-radius: 999px 999px 0 0"></span>
 <h3 class="d" style="margin: 0; font-size: 30px; line-height: 1">Visible sur Google</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; flex-grow: 1">Quand quelqu’un cherche « plombier à Rezé » ou « menuisier à Nantes », il tombe sur vous. Fiche Google incluse.</p>
 <span style="display: flex; justify-content: space-between; align-items: center; border-top: 2px dashed #2E1A14; padding-top: 14px; font-weight: 700"><span>inclus dès Pro</span><a href="#tarifs" style="font-size: 15px">En savoir plus →</a></span>
 </article>
 
 <article class="card-i rv" style="background: #FFFBF0; border: 2px solid #2E1A14; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
-<span aria-hidden="true" style="width: 72px; height: 72px; background: #CFE2FF; border-radius: 0 0 0 100%"></span>
+<span aria-hidden="true" style="width: 72px; height: 72px; background: #DCEBF0; border-radius: 0 0 0 100%"></span>
 <h3 class="d" style="margin: 0; font-size: 30px; line-height: 1">Devis et rendez-vous</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; flex-grow: 1">Vos clients décrivent leur projet, envoient leurs photos ou réservent un créneau, même le soir après votre journée.</p>
 <span style="display: flex; justify-content: space-between; align-items: center; border-top: 2px dashed #2E1A14; padding-top: 14px; font-weight: 700"><span>avec Sur-mesure</span><a href="#tarifs" style="font-size: 15px">En savoir plus →</a></span>
 </article>
 
 <article class="card-i rv" style="background: #FFFBF0; border: 2px solid #2E1A14; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 16px; min-height: 340px; box-sizing: border-box">
-<span aria-hidden="true" style="width: 72px; height: 72px; background: #8A8C2E; border-radius: 50% 50% 0 50%"></span>
+<span aria-hidden="true" style="width: 72px; height: 72px; background: #A62B23; border-radius: 50% 50% 0 50%"></span>
 <h3 class="d" style="margin: 0; font-size: 30px; line-height: 1">Maintenance</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; flex-grow: 1">Hébergement, sauvegardes, sécurité et petites modifs. Vous n’avez plus à y penser.</p>
 <span style="display: flex; justify-content: space-between; align-items: center; border-top: 2px dashed #2E1A14; padding-top: 14px; font-weight: 700"><span>dès 29 € / mois</span><a href="#tarifs" style="font-size: 15px">En savoir plus →</a></span>
@@ -307,13 +307,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 
 <!-- PROCESS -->
 <section style="padding: clamp(100px, 10vw, 150px) clamp(12px, 2vw, 24px) 0">
-<div style="max-width: 1400px; margin: 0 auto; background: #EC6A33; border-radius: 44px; padding: clamp(36px, 5vw, 72px); display: flex; flex-direction: column; gap: 48px; position: relative; overflow: hidden">
-<span aria-hidden="true" style="position: absolute; right: -60px; top: -60px; width: 240px; height: 240px; border-radius: 50%; background: #FFE6A3; opacity: 0.6"></span>
+<div style="max-width: 1400px; margin: 0 auto; background: #E0574A; border-radius: 44px; padding: clamp(36px, 5vw, 72px); display: flex; flex-direction: column; gap: 48px; position: relative; overflow: hidden">
+<span aria-hidden="true" style="position: absolute; right: -60px; top: -60px; width: 240px; height: 240px; border-radius: 50%; background: #F6DA94; opacity: 0.6"></span>
 <h2 class="d" style="margin: 0; font-size: clamp(2.5rem, 5vw, 5rem); line-height: 0.95; max-width: 760px; position: relative">Comment ça se passe ?</h2>
 <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; position: relative">
-<li style="background: #F7F1E3; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="width: 64px; height: 64px; border-radius: 50%; background: #1F4D3F; color: #FFE6A3; display: flex; align-items: center; justify-content: center; font-size: 32px">1</span><h3 class="d" style="margin: 0; font-size: 28px">On se parle</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Un appel de 15 minutes ou un passage à votre atelier. Vous me parlez de votre activité, je vous propose la bonne formule.</p></li>
-<li style="background: #F7F1E3; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="width: 64px; height: 64px; border-radius: 50%; background: #1F4D3F; color: #FFE6A3; display: flex; align-items: center; justify-content: center; font-size: 32px">2</span><h3 class="d" style="margin: 0; font-size: 28px">Je crée votre site</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Vous m’envoyez vos photos et vos infos, je m’occupe du reste. Vous validez, on ajuste : deux séries de retouches incluses.</p></li>
-<li style="background: #F7F1E3; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="width: 64px; height: 64px; border-radius: 50%; background: #1F4D3F; color: #FFE6A3; display: flex; align-items: center; justify-content: center; font-size: 32px">3</span><h3 class="d" style="margin: 0; font-size: 28px">Il est en ligne</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Votre site est publié, votre fiche Google est à jour, et vos clients vous trouvent. Le site est à votre nom.</p></li>
+<li style="background: #FBF7EF; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="width: 64px; height: 64px; border-radius: 50%; background: #173F2E; color: #F6DA94; display: flex; align-items: center; justify-content: center; font-size: 32px">1</span><h3 class="d" style="margin: 0; font-size: 28px">On se parle</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Un appel de 15 minutes ou un passage à votre atelier. Vous me parlez de votre activité, je vous propose la bonne formule.</p></li>
+<li style="background: #FBF7EF; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="width: 64px; height: 64px; border-radius: 50%; background: #173F2E; color: #F6DA94; display: flex; align-items: center; justify-content: center; font-size: 32px">2</span><h3 class="d" style="margin: 0; font-size: 28px">Je crée votre site</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Vous m’envoyez vos photos et vos infos, je m’occupe du reste. Vous validez, on ajuste : deux séries de retouches incluses.</p></li>
+<li style="background: #FBF7EF; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="width: 64px; height: 64px; border-radius: 50%; background: #173F2E; color: #F6DA94; display: flex; align-items: center; justify-content: center; font-size: 32px">3</span><h3 class="d" style="margin: 0; font-size: 28px">Il est en ligne</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Votre site est publié, votre fiche Google est à jour, et vos clients vous trouvent. Le site est à votre nom.</p></li>
 </ol>
 </div>
 </section>
@@ -328,26 +328,26 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px">
 
 <a class="demo-i rv" href="demo.html" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
-<div style="background: #FFE6A3; border-radius: 32px; height: 380px; padding: 28px 28px 0; box-sizing: border-box; overflow: hidden; display: flex; align-items: flex-end">
+<div style="background: #F6DA94; border-radius: 32px; height: 380px; padding: 28px 28px 0; box-sizing: border-box; overflow: hidden; display: flex; align-items: flex-end">
 <div style="width: 100%; height: 88%; background: #FFFBF0; border-radius: 20px 20px 0 0; border: 2px solid #2E1A14; border-bottom: 0; padding: 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<span style="display: flex; gap: 5px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #EC6A33"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #FFE6A3"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #CFE2FF"></span></span>
+<span style="display: flex; gap: 5px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #E0574A"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #F6DA94"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #DCEBF0"></span></span>
 <span class="d" style="font-size: 30px; line-height: 0.95">Martin Plomberie</span>
 <span style="font-size: 14px; line-height: 1.5">Dépannage, rénovation, zone d’intervention, demande de devis.</span>
-<span style="flex: 1; border-radius: 14px; background: #FFE6A3; opacity: 0.55"></span>
-<span style="align-self: flex-start; background: #2E1A14; color: #FFE6A3; font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 999px">Demander un devis</span>
+<span style="flex: 1; border-radius: 14px; background: #F6DA94; opacity: 0.55"></span>
+<span style="align-self: flex-start; background: #2E1A14; color: #F6DA94; font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 999px">Demander un devis</span>
 </div>
 </div>
 <span style="display: flex; justify-content: space-between; align-items: center; padding: 0 8px"><strong class="d" style="font-size: 24px">Plombier</strong><span style="font-weight: 700; font-size: 15px">Voir la démo →</span></span>
 </a>
 
 <a class="demo-i rv" href="demo.html" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
-<div style="background: #CFE2FF; border-radius: 32px; height: 380px; padding: 28px 28px 0; box-sizing: border-box; overflow: hidden; display: flex; align-items: flex-end">
+<div style="background: #DCEBF0; border-radius: 32px; height: 380px; padding: 28px 28px 0; box-sizing: border-box; overflow: hidden; display: flex; align-items: flex-end">
 <div style="width: 100%; height: 88%; background: #FFFBF0; border-radius: 20px 20px 0 0; border: 2px solid #2E1A14; border-bottom: 0; padding: 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<span style="display: flex; gap: 5px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #EC6A33"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #FFE6A3"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #CFE2FF"></span></span>
+<span style="display: flex; gap: 5px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #E0574A"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #F6DA94"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #DCEBF0"></span></span>
 <span class="d" style="font-size: 30px; line-height: 0.95">Bois &amp; Co</span>
 <span style="font-size: 14px; line-height: 1.5">Réalisations sur mesure, galerie de chantiers, prise de rendez-vous.</span>
-<span style="flex: 1; border-radius: 14px; background: #CFE2FF; opacity: 0.55"></span>
-<span style="align-self: flex-start; background: #2E1A14; color: #FFE6A3; font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 999px">Voir les réalisations</span>
+<span style="flex: 1; border-radius: 14px; background: #DCEBF0; opacity: 0.55"></span>
+<span style="align-self: flex-start; background: #2E1A14; color: #F6DA94; font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 999px">Voir les réalisations</span>
 </div>
 </div>
 <span style="display: flex; justify-content: space-between; align-items: center; padding: 0 8px"><strong class="d" style="font-size: 24px">Menuisier</strong><span style="font-weight: 700; font-size: 15px">Voir la démo →</span></span>
@@ -356,19 +356,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <a class="demo-i rv" href="demo.html" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
 <div style="background: #F4B394; border-radius: 32px; height: 380px; padding: 28px 28px 0; box-sizing: border-box; overflow: hidden; display: flex; align-items: flex-end">
 <div style="width: 100%; height: 88%; background: #FFFBF0; border-radius: 20px 20px 0 0; border: 2px solid #2E1A14; border-bottom: 0; padding: 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<span style="display: flex; gap: 5px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #EC6A33"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #FFE6A3"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #CFE2FF"></span></span>
+<span style="display: flex; gap: 5px"><span style="width: 9px; height: 9px; border-radius: 50%; background: #E0574A"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #F6DA94"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #DCEBF0"></span></span>
 <span class="d" style="font-size: 30px; line-height: 0.95">Jardins d’Erdre</span>
 <span style="font-size: 14px; line-height: 1.5">Création, entretien, photos avant / après, rappel gratuit.</span>
 <span style="flex: 1; border-radius: 14px; background: #F4B394; opacity: 0.55"></span>
-<span style="align-self: flex-start; background: #2E1A14; color: #FFE6A3; font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 999px">Être rappelé</span>
+<span style="align-self: flex-start; background: #2E1A14; color: #F6DA94; font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 999px">Être rappelé</span>
 </div>
 </div>
 <span style="display: flex; justify-content: space-between; align-items: center; padding: 0 8px"><strong class="d" style="font-size: 24px">Paysagiste</strong><span style="font-weight: 700; font-size: 15px">Voir la démo →</span></span>
 </a>
 
-<a class="card-i banner-i" href="demo.html" style="text-decoration: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: #1F4D3F; color: #F7F1E3; border-radius: 32px; padding: clamp(24px, 4vw, 44px)">
-<span style="display: flex; flex-direction: column; gap: 8px; max-width: 640px"><span class="d" style="font-size: clamp(1.8rem, 3.4vw, 3rem); line-height: 0.95; color: #FFE6A3">Et votre site, il ressemblerait à quoi ?</span><span style="font-size: 17px; line-height: 1.5; color: #E8E1CF">Répondez à 5 questions et voyez votre site se construire en direct. Gratuit, sans inscription, 1 minute.</span></span>
-<span style="background: #EC6A33; color: #2E1A14; font-weight: 700; font-size: 17px; padding: 18px 28px; border-radius: 999px">Créer mon aperçu →</span>
+<a class="card-i banner-i" href="demo.html" style="text-decoration: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: #173F2E; color: #FBF7EF; border-radius: 32px; padding: clamp(24px, 4vw, 44px)">
+<span style="display: flex; flex-direction: column; gap: 8px; max-width: 640px"><span class="d" style="font-size: clamp(1.8rem, 3.4vw, 3rem); line-height: 0.95; color: #F6DA94">Et votre site, il ressemblerait à quoi ?</span><span style="font-size: 17px; line-height: 1.5; color: #E8E1CF">Répondez à 5 questions et voyez votre site se construire en direct. Gratuit, sans inscription, 1 minute.</span></span>
+<span style="background: #E0574A; color: #2E1A14; font-weight: 700; font-size: 17px; padding: 18px 28px; border-radius: 999px">Créer mon aperçu →</span>
 </a>
 </div>
 </div>
@@ -376,10 +376,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 
 <!-- TARIFS -->
 <section id="tarifs" style="padding: clamp(100px, 10vw, 150px) clamp(12px, 2vw, 24px) 0">
-<div style="max-width: 1400px; margin: 0 auto; background: #1F4D3F; color: #F7F1E3; border-radius: 44px; padding: clamp(36px, 5vw, 72px); display: flex; flex-direction: column; gap: 48px">
+<div style="max-width: 1400px; margin: 0 auto; background: #173F2E; color: #FBF7EF; border-radius: 44px; padding: clamp(36px, 5vw, 72px); display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
-<h2 class="d rv" style="margin: 0; font-size: clamp(2.5rem, 5vw, 5rem); line-height: 0.95; color: #FFE6A3">Des prix clairs, affichés.</h2>
-<p style="margin: 0; font-size: 18px; color: #E8E1CF">Payés une seule fois. Pas d’abonnement caché. Essentiel et Pro utilisent nos 4 styles : <a href="demo.html" style="color: #FFE6A3; font-weight: 700">essayez-les ici</a>.</p>
+<h2 class="d rv" style="margin: 0; font-size: clamp(2.5rem, 5vw, 5rem); line-height: 0.95; color: #F6DA94">Des prix clairs, affichés.</h2>
+<p style="margin: 0; font-size: 18px; color: #E8E1CF">Payés une seule fois. Pas d’abonnement caché. Essentiel et Pro utilisent nos 4 styles : <a href="demo.html" style="color: #F6DA94; font-weight: 700">essayez-les ici</a>.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; align-items: end">
 
@@ -393,20 +393,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 </div>
 <ul style="margin: 0; padding: 16px 0 0; list-style: none; display: flex; flex-direction: column; gap: 10px; border-top: 2px dashed #2E1A14">
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Une page complète</li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>1 des 4 styles Nomly, à vos couleurs</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Une page complète</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>1 des 4 styles Nomly, à vos couleurs</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Présentation, horaires, contact, plan</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Présentation, horaires, contact, plan</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Adapté au téléphone</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Adapté au téléphone</li>
 
 </ul>
-<a class="btn-i" href="#contact" style="text-align: center; text-decoration: none; background: #2E1A14; color: #FFE6A3; font-weight: 700; font-size: 16px; padding: 16px; border-radius: 999px">Choisir Essentiel</a>
+<a class="btn-i" href="#contact" style="text-align: center; text-decoration: none; background: #2E1A14; color: #F6DA94; font-weight: 700; font-size: 16px; padding: 16px; border-radius: 999px">Choisir Essentiel</a>
 </article>
 
-<article class="plan-i rv" style="background: #FFE6A3; color: #2E1A14; border-radius: 200px 200px 28px 28px / 110px 110px 28px 28px; padding: 72px 28px 28px; display: flex; flex-direction: column; gap: 16px">
+<article class="plan-i rv" style="background: #F6DA94; color: #2E1A14; border-radius: 200px 200px 28px 28px / 110px 110px 28px 28px; padding: 72px 28px 28px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px">
-<span style="background: #2E1A14; color: #FFE6A3; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px">Le plus complet pour démarrer</span>
+<span style="background: #2E1A14; color: #F6DA94; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px">Le plus complet pour démarrer</span>
 <h3 class="d" style="margin: 0; font-size: 32px">Pro</h3>
 <span style="font-size: 14px; font-weight: 600">à partir de</span>
 <span class="d" style="font-size: clamp(3.25rem, 4.6vw, 4.5rem); line-height: 0.9">890 €</span>
@@ -414,19 +414,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 </div>
 <ul style="margin: 0; padding: 16px 0 0; list-style: none; display: flex; flex-direction: column; gap: 10px; border-top: 2px dashed #2E1A14">
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Jusqu’à 5 pages</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Jusqu’à 5 pages</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Style au choix, adapté à votre image</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Style au choix, adapté à votre image</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Référencement local</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Référencement local</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Fiche Google créée ou optimisée</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Fiche Google créée ou optimisée</li>
 
 </ul>
-<a class="btn-i" href="#contact" style="text-align: center; text-decoration: none; background: #2E1A14; color: #FFE6A3; font-weight: 700; font-size: 16px; padding: 16px; border-radius: 999px">Choisir Pro</a>
+<a class="btn-i" href="#contact" style="text-align: center; text-decoration: none; background: #2E1A14; color: #F6DA94; font-weight: 700; font-size: 16px; padding: 16px; border-radius: 999px">Choisir Pro</a>
 </article>
 
-<article class="plan-i rv" style="background: #CFE2FF; color: #2E1A14; border-radius: 200px 200px 28px 28px / 110px 110px 28px 28px; padding: 56px 28px 28px; display: flex; flex-direction: column; gap: 16px">
+<article class="plan-i rv" style="background: #DCEBF0; color: #2E1A14; border-radius: 200px 200px 28px 28px / 110px 110px 28px 28px; padding: 56px 28px 28px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px">
 
 <h3 class="d" style="margin: 0; font-size: 32px">Sur-mesure</h3>
@@ -436,24 +436,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 </div>
 <ul style="margin: 0; padding: 16px 0 0; list-style: none; display: flex; flex-direction: column; gap: 10px; border-top: 2px dashed #2E1A14">
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Design 100 % unique, créé pour vous</li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Jusqu’à 8 pages</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Design 100 % unique, créé pour vous</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Jusqu’à 8 pages</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Galerie de vos chantiers</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Galerie de vos chantiers</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Devis détaillé ou prise de RDV en ligne</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Devis détaillé ou prise de RDV en ligne</li>
 
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#FFE6A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Textes rédigés pour vous</li>
+<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#2E1A14"></circle><path d="M7 12.5l3 3 7-7" fill="none" stroke="#F6DA94" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Textes rédigés pour vous</li>
 
 </ul>
-<a class="btn-i" href="#contact" style="text-align: center; text-decoration: none; background: #2E1A14; color: #FFE6A3; font-weight: 700; font-size: 16px; padding: 16px; border-radius: 999px">Choisir Sur-mesure</a>
+<a class="btn-i" href="#contact" style="text-align: center; text-decoration: none; background: #2E1A14; color: #F6DA94; font-weight: 700; font-size: 16px; padding: 16px; border-radius: 999px">Choisir Sur-mesure</a>
 </article>
 
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: stretch">
-<div style="flex: 1 1 260px; display: flex; flex-direction: column; justify-content: center; gap: 6px"><strong class="d" style="font-size: 28px; color: #FFE6A3">Et après ?</strong><span style="font-size: 15px; color: #E8E1CF">Maintenance sans engagement, préavis d’un mois.</span></div>
-<div style="flex: 1 1 240px; border: 2px solid #F7F1E3; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="display: flex; justify-content: space-between; align-items: baseline"><strong class="d" style="font-size: 22px">Sérénité</strong><strong style="font-size: 18px">29 € / mois</strong></span><span style="font-size: 14px; line-height: 1.5; color: #E8E1CF">Hébergement, domaine, sauvegardes, sécurité, 1 petite modif par mois.</span></div>
-<div style="flex: 1 1 240px; border: 2px solid #F7F1E3; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="display: flex; justify-content: space-between; align-items: baseline"><strong class="d" style="font-size: 22px">Croissance</strong><strong style="font-size: 18px">59 € / mois</strong></span><span style="font-size: 14px; line-height: 1.5; color: #E8E1CF">Tout Sérénité + 1 h de modifs par mois + rapport de visites.</span></div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; justify-content: center; gap: 6px"><strong class="d" style="font-size: 28px; color: #F6DA94">Et après ?</strong><span style="font-size: 15px; color: #E8E1CF">Maintenance sans engagement, préavis d’un mois.</span></div>
+<div style="flex: 1 1 240px; border: 2px solid #FBF7EF; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="display: flex; justify-content: space-between; align-items: baseline"><strong class="d" style="font-size: 22px">Sérénité</strong><strong style="font-size: 18px">29 € / mois</strong></span><span style="font-size: 14px; line-height: 1.5; color: #E8E1CF">Hébergement, domaine, sauvegardes, sécurité, 1 petite modif par mois.</span></div>
+<div style="flex: 1 1 240px; border: 2px solid #FBF7EF; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="display: flex; justify-content: space-between; align-items: baseline"><strong class="d" style="font-size: 22px">Croissance</strong><strong style="font-size: 18px">59 € / mois</strong></span><span style="font-size: 14px; line-height: 1.5; color: #E8E1CF">Tout Sérénité + 1 h de modifs par mois + rapport de visites.</span></div>
 </div>
 <p style="margin: 0; text-align: center; font-size: 14px; line-height: 1.6; color: #E8E1CF">Acompte de 30 % à la signature, solde à la mise en ligne · Modification ponctuelle : 40 € / h · Boutique en ligne, logo, photos : sur devis</p>
 </div>
@@ -464,9 +464,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <div style="max-width: 1360px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 <h2 class="d rv" style="margin: 0; font-size: clamp(2.5rem, 5vw, 5rem); line-height: 0.95; text-align: center">Mes 3 engagements</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px">
-<div style="display: flex; gap: 18px; align-items: flex-start"><span aria-hidden="true" style="flex-shrink: 0; width: 60px; height: 60px; border-radius: 50% 50% 0 50%; background: #EC6A33"></span><div style="display: flex; flex-direction: column; gap: 8px"><h3 class="d" style="margin: 0; font-size: 26px">Le prix annoncé est le prix payé</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Pas de frais surprise. Ce qui est sur le devis est ce que vous payez.</p></div></div>
-<div style="display: flex; gap: 18px; align-items: flex-start"><span aria-hidden="true" style="flex-shrink: 0; width: 60px; height: 60px; border-radius: 50%; background: #CFE2FF"></span><div style="display: flex; flex-direction: column; gap: 8px"><h3 class="d" style="margin: 0; font-size: 26px">Votre site vous appartient</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Le nom de domaine est à votre nom. Vous restez libre, toujours.</p></div></div>
-<div style="display: flex; gap: 18px; align-items: flex-start"><span aria-hidden="true" style="flex-shrink: 0; width: 60px; height: 60px; border-radius: 999px 999px 0 0; background: #8A8C2E"></span><div style="display: flex; flex-direction: column; gap: 8px"><h3 class="d" style="margin: 0; font-size: 26px">Un seul interlocuteur</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Vous parlez directement à celui qui fait votre site. Pas de standard, pas de sous-traitance.</p></div></div>
+<div style="display: flex; gap: 18px; align-items: flex-start"><span aria-hidden="true" style="flex-shrink: 0; width: 60px; height: 60px; border-radius: 50% 50% 0 50%; background: #E0574A"></span><div style="display: flex; flex-direction: column; gap: 8px"><h3 class="d" style="margin: 0; font-size: 26px">Le prix annoncé est le prix payé</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Pas de frais surprise. Ce qui est sur le devis est ce que vous payez.</p></div></div>
+<div style="display: flex; gap: 18px; align-items: flex-start"><span aria-hidden="true" style="flex-shrink: 0; width: 60px; height: 60px; border-radius: 50%; background: #DCEBF0"></span><div style="display: flex; flex-direction: column; gap: 8px"><h3 class="d" style="margin: 0; font-size: 26px">Votre site vous appartient</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Le nom de domaine est à votre nom. Vous restez libre, toujours.</p></div></div>
+<div style="display: flex; gap: 18px; align-items: flex-start"><span aria-hidden="true" style="flex-shrink: 0; width: 60px; height: 60px; border-radius: 999px 999px 0 0; background: #A62B23"></span><div style="display: flex; flex-direction: column; gap: 8px"><h3 class="d" style="margin: 0; font-size: 26px">Un seul interlocuteur</h3><p style="margin: 0; font-size: 16px; line-height: 1.55">Vous parlez directement à celui qui fait votre site. Pas de standard, pas de sous-traitance.</p></div></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: center; border: 2px dashed #2E1A14; border-radius: 999px; padding: 18px 28px; font-size: 16px; text-align: center">
 <span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 50%; background: #E8DFC9; border: 2px solid #2E1A14; display: flex; align-items: center; justify-content: center; font-size: 10px">[PHOTO]</span>
@@ -510,8 +510,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 
 <!-- CONTACT -->
 <section id="contact" style="padding: clamp(100px, 10vw, 150px) clamp(12px, 2vw, 24px) 0">
-<div style="max-width: 1400px; margin: 0 auto; background: #EC6A33; border-radius: 44px; padding: clamp(36px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 40px 56px; position: relative; overflow: hidden">
-<span aria-hidden="true" style="position: absolute; left: -70px; bottom: -70px; width: 220px; height: 220px; border-radius: 50%; background: #FFE6A3; opacity: 0.6"></span>
+<div style="max-width: 1400px; margin: 0 auto; background: #E0574A; border-radius: 44px; padding: clamp(36px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 40px 56px; position: relative; overflow: hidden">
+<span aria-hidden="true" style="position: absolute; left: -70px; bottom: -70px; width: 220px; height: 220px; border-radius: 50%; background: #F6DA94; opacity: 0.6"></span>
 <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px; position: relative">
 <h2 class="d rv" style="margin: 0; font-size: clamp(2.75rem, 5.6vw, 5.5rem); line-height: 0.92">Votre devis gratuit, sans engagement.</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.55">Deux minutes pour remplir le formulaire, et je vous rappelle pour en parler.</p>
@@ -521,7 +521,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <span style="font-weight: 500">Région nantaise</span>
 </div>
 </div>
-<form action="https://api.web3forms.com/submit" method="POST" style="flex: 1.3 1 520px; min-width: 0; background: #F7F1E3; border: 2px solid #2E1A14; border-radius: 32px; padding: clamp(24px, 3vw, 36px); display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; position: relative">
+<form action="https://api.web3forms.com/submit" method="POST" style="flex: 1.3 1 520px; min-width: 0; background: #FBF7EF; border: 2px solid #2E1A14; border-radius: 32px; padding: clamp(24px, 3vw, 36px); display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; position: relative">
 <input type="hidden" name="access_key" value="0ad4bbaf-2c34-49f8-b075-f9c4b1a5aee3"><input type="hidden" name="subject" value="Nouvelle demande de devis — nomly.fr"><input type="hidden" name="from_name" value="Site Nomly"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="v6-nom" style="font-size: 14px; font-weight: 700">Votre nom</label><input id="v6-nom" name="nom" required type="text" autocomplete="name" style="border: 2px solid #2E1A14; background: #FFFBF0; color: #2E1A14; border-radius: 16px; padding: 13px 16px; font-size: 16px; min-height: 50px; box-sizing: border-box"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="v6-com" style="font-size: 14px; font-weight: 700">Votre entreprise</label><input id="v6-com" name="commerce" type="text" placeholder="Plombier, menuisier, paysagiste…" style="border: 2px solid #2E1A14; background: #FFFBF0; color: #2E1A14; border-radius: 16px; padding: 13px 16px; font-size: 16px; min-height: 50px; box-sizing: border-box"></div>
@@ -530,7 +530,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 <div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="v6-msg" style="font-size: 14px; font-weight: 700">Votre projet en quelques mots</label><textarea id="v6-msg" name="message" rows="3" style="border: 2px solid #2E1A14; background: #FFFBF0; color: #2E1A14; border-radius: 16px; padding: 13px 16px; font-size: 16px; resize: vertical; box-sizing: border-box"></textarea></div>
 <div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px">
 <span id="form-msg" role="status" style="font-size: 13px; max-width: 320px">Vos informations servent uniquement à répondre à votre demande et sont conservées 3 ans. Vous pouvez y accéder ou les faire supprimer à tout moment : <a href="confidentialite.html">en savoir plus</a>.</span>
-<button class="btn-i" type="submit" style="border: 0; background: #2E1A14; color: #FFE6A3; font-weight: 700; font-size: 17px; padding: 17px 30px; border-radius: 999px; min-height: 52px">Recevoir mon devis →</button>
+<button class="btn-i" type="submit" style="border: 0; background: #2E1A14; color: #F6DA94; font-weight: 700; font-size: 17px; padding: 17px 30px; border-radius: 999px; min-height: 52px">Recevoir mon devis →</button>
 </div>
 </form>
 </div>
@@ -547,12 +547,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2E
 </main>
 <!-- FOOTER -->
 <footer style="padding: 0 clamp(12px, 2vw, 24px) clamp(12px, 2vw, 24px)">
-<div style="max-width: 1400px; margin: 0 auto; background: #2E1A14; color: #F7F1E3; border-radius: 44px; padding: clamp(36px, 5vw, 64px) clamp(28px, 5vw, 64px) 32px; display: flex; flex-direction: column; gap: 48px; overflow: hidden">
+<div style="max-width: 1400px; margin: 0 auto; background: #2E1A14; color: #FBF7EF; border-radius: 44px; padding: clamp(36px, 5vw, 64px) clamp(28px, 5vw, 64px) 32px; display: flex; flex-direction: column; gap: 48px; overflow: hidden">
 <div style="display: flex; flex-wrap: wrap; gap: 36px 64px; justify-content: space-between">
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="font-size: 40px; color: #FFE6A3">nomly</span><span style="font-size: 16px; line-height: 1.55; color: #E8E1CF; max-width: 320px">Des sites internet qui aident les artisans à développer leur activité.</span></div>
-<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong style="color: #FFE6A3">Menu</strong><a href="#services" style="color: #F7F1E3; text-decoration: none">Services</a><a href="#realisations" style="color: #F7F1E3; text-decoration: none">Réalisations</a><a href="#tarifs" style="color: #F7F1E3; text-decoration: none">Tarifs</a><a href="#faq" style="color: #F7F1E3; text-decoration: none">FAQ</a></div>
-<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong style="color: #FFE6A3">Contact</strong><span>[TÉLÉPHONE]</span><a href="mailto:contact@nomly.fr" style="color: inherit">contact@nomly.fr</a><span>Vertou (44120)</span></div>
-<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong style="color: #FFE6A3">Légal</strong><a href="mentions-legales.html" style="color: #F7F1E3; text-decoration: none">Mentions légales</a><a href="confidentialite.html" style="color: #F7F1E3; text-decoration: none">Confidentialité</a><a href="cgv.html" style="color: #F7F1E3; text-decoration: none">Conditions de vente</a><span>SIRET [À VENIR]</span></div>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 14px"><span class="d" style="font-size: 40px; color: #F6DA94">nomly</span><span style="font-size: 16px; line-height: 1.55; color: #E8E1CF; max-width: 320px">Des sites internet qui aident les artisans à développer leur activité.</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong style="color: #F6DA94">Menu</strong><a href="#services" style="color: #FBF7EF; text-decoration: none">Services</a><a href="#realisations" style="color: #FBF7EF; text-decoration: none">Réalisations</a><a href="#tarifs" style="color: #FBF7EF; text-decoration: none">Tarifs</a><a href="#faq" style="color: #FBF7EF; text-decoration: none">FAQ</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong style="color: #F6DA94">Contact</strong><span>[TÉLÉPHONE]</span><a href="mailto:contact@nomly.fr" style="color: inherit">contact@nomly.fr</a><span>Vertou (44120)</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px"><strong style="color: #F6DA94">Légal</strong><a href="mentions-legales.html" style="color: #FBF7EF; text-decoration: none">Mentions légales</a><a href="confidentialite.html" style="color: #FBF7EF; text-decoration: none">Confidentialité</a><a href="cgv.html" style="color: #FBF7EF; text-decoration: none">Conditions de vente</a><span>SIRET [À VENIR]</span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid #5A3A2E; padding-top: 20px; font-size: 14px; color: #E8E1CF"><span>© <span id="annee">2026</span> Nomly</span><span>Fait près de Nantes, avec soin.</span></div>
 </div>

@@ -1,5 +1,5 @@
 /* ===== Nomly — thème de Noël (retirer ce fichier + noel.js pour revenir au site de base) ===== */
-:root{--noel-rouge:#B8352B;--noel-or:#E2B33C;--noel-sapin:#1F4D3F}
+:root{--noel-rouge:#A62B23;--noel-or:#E2B33C;--noel-sapin:#173F2E}
 
 /* Bandeau festif */
 .noel-bandeau{position:relative;z-index:51;background:var(--noel-rouge);color:#FFF6E6;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;font-size:15px;text-align:center;padding:11px 46px 11px 16px;line-height:1.4}
