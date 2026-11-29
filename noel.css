@@ -139,7 +139,7 @@ footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
 .noel-vif .noel-fenetre{fill:#FFF3C4;animation:none;filter:drop-shadow(0 0 3px #FFD36B)}
 @media (prefers-reduced-motion:reduce){.noel-vapeur,.noel-flamme,.noel-halo,.noel-chaussette,.noel-fenetre,.noel-iflocon,.noel-intro .noel-bonnet,.noel-ib,.noel-bokeh{animation:none}.noel-vapeur{opacity:.5}.noel-ib,.noel-bokeh{opacity:1}}
 
-.noel-bonnet-g{transform:rotate(-7deg);transform-origin:20px 14px}
+.noel-bonnet-g{transform:translateY(-2.5px) rotate(-7deg);transform-origin:20px 14px}
 .noel-logo-svg .noel-bonnet-g{filter:drop-shadow(0 1.5px 1px rgba(0,0,0,.2))}
 .noel-intro .noel-bonnet-in{animation:noelChapeau2 .7s cubic-bezier(.3,1.5,.5,1) .85s both;transform-box:fill-box;transform-origin:50% 100%}
 @keyframes noelChapeau2{0%{opacity:0;transform:translateY(-38px) rotate(-30deg)}60%{opacity:1}100%{opacity:1;transform:none}}
