@@ -62,6 +62,12 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 /* Neige sur les cartes : dessinée par noel.js selon la forme de chaque bloc */
 .plan-i,.card-i,.arch-i{position:relative}
 .noel-cap{position:absolute;pointer-events:none;z-index:3;overflow:visible;filter:drop-shadow(0 2px 0 rgba(46,26,20,.16))}
+.noel-cap-g{transform-box:fill-box;transform-origin:50% 100%}
+.noel-secoue{animation:noelSecoue .65s cubic-bezier(.3,1.6,.5,1)}
+@keyframes noelSecoue{0%{transform:scale(1,1)}22%{transform:scale(1.04,.78)}55%{transform:scale(.98,1.1)}100%{transform:scale(1,1)}}
+.noel-tombe{position:fixed;inset:0;pointer-events:none;z-index:149}
+.noel-tombe i{position:absolute;margin:-2px 0 0 -2px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(46,26,20,.2)}
+.btn-i{position:relative}
 
 /* Réalisations : bandeau démo en rouge */
 .banner-i{background:var(--noel-rouge-fonce)!important}
@@ -76,7 +82,7 @@ footer>div{background:var(--noel-sapin-fonce)!important;position:relative}
 /* Neige */
 #noel-neige{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:150}
 
-@media (prefers-reduced-motion:reduce){.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
+@media (prefers-reduced-motion:reduce){.noel-secoue{animation:none}.noel-ampoule,.noel-boule,.noel-bonhomme .bras{animation:none}#noel-neige{display:none}.noel-intro-txt{opacity:1;animation:none}}
 @media (max-width:1100px){.noel-sapin,.noel-cadeaux{display:none}}
 @media (max-width:900px){.noel-boules{display:none}.noel-bonhomme.hero{width:96px!important;height:auto!important}}
 .noel-intro{flex-direction:column}
